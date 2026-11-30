@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:53:59.860176+00:00",
+  "generated_at": "2026-11-30T15:06:51.815007+00:00",
   "items": [
     {
       "id": "3548d7f6cf97dad9",
@@ -9,7 +9,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 5.06,
+      "final_score": 4.96,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
@@ -20,7 +20,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 4.94,
+      "final_score": 4.83,
       "published_at": "2026-09-19T23:08:24+00:00"
     },
     {
@@ -31,7 +31,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 4.09,
+      "final_score": 3.98,
       "published_at": "2026-09-21T11:29:18+00:00"
     },
     {
@@ -42,7 +42,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.97,
+      "final_score": 3.86,
       "published_at": "2026-09-20T05:46:19+00:00"
     },
     {
@@ -53,7 +53,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.9,
+      "final_score": 3.79,
       "published_at": "2026-09-19T13:50:26+00:00"
     },
     {
@@ -64,7 +64,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.8,
+      "final_score": 3.7,
       "published_at": "2026-09-18T14:18:41+00:00"
     },
     {
@@ -75,7 +75,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.5,
+      "final_score": 3.39,
       "published_at": "2026-09-15T13:31:37+00:00"
     },
     {
@@ -86,7 +86,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.46,
+      "final_score": 3.35,
       "published_at": "2026-09-05T03:38:56+00:00"
     },
     {
@@ -97,7 +97,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.4,
+      "final_score": 3.3,
       "published_at": "2026-09-14T14:29:23+00:00"
     },
     {
@@ -108,7 +108,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 3.17,
+      "final_score": 3.07,
       "published_at": "2026-09-22T07:12:46+00:00"
     },
     {
@@ -119,30 +119,8 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 3.11,
+      "final_score": 3.01,
       "published_at": "2026-09-21T16:22:06+00:00"
-    },
-    {
-      "id": "f07239c5823ee40e",
-      "title": "Python Workers are now generally available",
-      "summary_nl": "Python Workers zijn nu algemeen beschikbaar: Cloudflare laat je Python-code direct op zijn edge-netwerk draaien, zonder dat je een aparte server hoeft te beheren. Het werkt via een aangepaste runtime die Python vertaalt naar iets dat op de Cloudflare Workers-infrastructuur past, inclusief ondersteuning voor populaire pakketten zoals FastAPI, numpy en andere data-georiënteerde bibliotheken. De slimme vondst is dat je gewone Python blijft schrijven terwijl je toch profiteert van de snelheid en spreiding van een wereldwijd edge-netwerk, zonder de gebruikelijke cold-start problemen die serverless vaak plaagt. Wat je nodig hebt: een Cloudflare-account, basiskennis van Python en webverzoeken, en een uur of wat om de documentatie door te lopen en een eerste worker te deployen. Bron: https://blog.cloudflare.com/python-workers-ga/",
-      "url": "https://blog.cloudflare.com/python-workers-ga/",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 10,
-      "final_score": 3.1,
-      "published_at": "2026-09-21T13:38:19+00:00"
-    },
-    {
-      "id": "0858e483249d4d6c",
-      "title": "Show HN: Lossless-memory – a personal AI memory that never summarizes",
-      "summary_nl": "Show HN: Lossless-memory – a personal AI memory that never summarizes",
-      "url": "https://github.com/aru-labs/lossless-memory",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 10,
-      "final_score": 3.09,
-      "published_at": "2026-09-21T12:28:17+00:00"
     }
   ]
 }
