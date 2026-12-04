@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:03:49.464890+00:00",
+  "generated_at": "2026-12-04T05:40:15.689726+00:00",
   "items": [
     {
       "id": "3548d7f6cf97dad9",
@@ -20,7 +20,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 4.48,
+      "final_score": 4.47,
       "published_at": "2026-09-19T23:08:24+00:00"
     },
     {
@@ -31,7 +31,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.63,
+      "final_score": 3.62,
       "published_at": "2026-09-21T11:29:18+00:00"
     },
     {
@@ -53,7 +53,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.44,
+      "final_score": 3.43,
       "published_at": "2026-09-19T13:50:26+00:00"
     },
     {
@@ -75,7 +75,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.04,
+      "final_score": 3.03,
       "published_at": "2026-09-15T13:31:37+00:00"
     }
   ]
