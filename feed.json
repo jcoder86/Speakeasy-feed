@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:57:21.444250+00:00",
+  "generated_at": "2026-12-07T16:32:15.148832+00:00",
   "items": [
     {
       "id": "3548d7f6cf97dad9",
@@ -9,7 +9,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 4.26,
+      "final_score": 4.25,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
@@ -31,7 +31,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.29,
+      "final_score": 3.28,
       "published_at": "2026-09-21T11:29:18+00:00"
     },
     {
@@ -53,19 +53,8 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.1,
+      "final_score": 3.09,
       "published_at": "2026-09-19T13:50:26+00:00"
-    },
-    {
-      "id": "b713bf2029c69622",
-      "title": "Cloudflare Quick Tunnels",
-      "summary_nl": "Zonder poortforwarding of ingewikkelde netwerkconfiguratie toch je lokale server aan de wereld tonen: dat belooft Cloudflare Quick Tunnels. Met één commando in de terminal (cloudflared tunnel) leg je een tijdelijke, beveiligde verbinding tussen je eigen machine en een publiek toegankelijke URL, zonder dat je een account hoeft aan te maken of iets hoeft te installeren op een server. Inspirerend omdat het drempel voor het delen van een demo, prototype of lokaal draaiend project radicaal verlaagt, ook als je zelf geen eigen domein of hosting hebt geregeld. Wat je nodig hebt: een terminal, de cloudflared-tool (gratis te downloaden) en een paar minuten, meer technische kennis dan \"hoe start ik een lokale server\" is niet vereist. Meer details en installatie-instructies staan op https://try.cloudflare.com/.",
-      "url": "https://try.cloudflare.com/",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 11,
-      "final_score": 3.0,
-      "published_at": "2026-09-18T14:18:41+00:00"
     }
   ]
 }
