@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:32:15.148832+00:00",
+  "generated_at": "2026-12-08T15:20:20.670218+00:00",
   "items": [
     {
       "id": "3548d7f6cf97dad9",
@@ -9,7 +9,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 4.25,
+      "final_score": 4.16,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
@@ -20,7 +20,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 4.13,
+      "final_score": 4.03,
       "published_at": "2026-09-19T23:08:24+00:00"
     },
     {
@@ -31,7 +31,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.28,
+      "final_score": 3.18,
       "published_at": "2026-09-21T11:29:18+00:00"
     },
     {
@@ -42,19 +42,8 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.16,
+      "final_score": 3.06,
       "published_at": "2026-09-20T05:46:19+00:00"
-    },
-    {
-      "id": "c2d6d0e188be4a54",
-      "title": "mizorewww/laya-mlx",
-      "summary_nl": "Snelle beslissingen zonder de omweg van tekstgeneratie: laya-mlx laat zien dat het anders kan. Deze native MLX-runtime is speciaal gebouwd voor Laya's typed decision models en draait op een M3 Max beslissingen in slechts 7 tot 14 milliseconden af, zonder gebruik te maken van PyTorch of een cloud-API. De vondst zit in de focus: door bewust geen tekstgeneratie te ondersteunen en alles native op Apple's MLX-framework te laten draaien, wordt de latency drastisch teruggebracht voor toepassingen waar snelheid cruciaal is. Inspirerend omdat het laat zien dat je met een gerichte, minimalistische aanpak soms meer wint dan met een алles-kunnende oplossing. Wat je nodig hebt: een Mac met Apple Silicon (bij voorkeur M3 of v",
-      "url": "https://github.com/mizorewww/laya-mlx",
-      "source": "github",
-      "category": "ai_usecase",
-      "score": 11,
-      "final_score": 3.09,
-      "published_at": "2026-09-19T13:50:26+00:00"
     }
   ]
 }
