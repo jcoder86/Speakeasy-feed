@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:07:07.274586+00:00",
+  "generated_at": "2026-12-09T17:46:05.236281+00:00",
   "items": [
     {
       "id": "3548d7f6cf97dad9",
@@ -9,7 +9,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 4.15,
+      "final_score": 4.05,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
@@ -20,7 +20,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 4.03,
+      "final_score": 3.92,
       "published_at": "2026-09-19T23:08:24+00:00"
     },
     {
@@ -31,19 +31,8 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 3.18,
+      "final_score": 3.07,
       "published_at": "2026-09-21T11:29:18+00:00"
-    },
-    {
-      "id": "e24999e6b0519dfc",
-      "title": "Orchestrating Claude Code Agents: The Chief of Staff Pattern",
-      "summary_nl": "Slimme werkverdeling: hoe je Claude Code laat managen in plaats van alleen laat coderen. Het idee achter dit patroon is dat je één AI-agent de rol van \"chief of staff\" geeft, die vervolgens andere Claude Code sessies aanstuurt, taken verdeelt en de voortgang bewaakt, in plaats van dat je als mens alle losse sessies zelf blijft coördineren. Zo ontstaat een soort gelaagde structuur waarin de orchestrator context en prioriteiten bewaakt terwijl de onderliggende agents de daadwerkelijke code schrijven. Inspirerend omdat het laat zien hoe je AI-tools niet alleen als losse hulpjes inzet, maar als een klein team met een eigen hiërarchie en taakverdeling. Wat je nodig heb je concreet voor nodig: ervaring met Claude Code of vergelijkbare agent-tools, gevoel voor het opdelen van projecten in deeltaken, en tijd om het orchestratiepatroon zelf op te zetten en te testen, al gauw een paar uur experimenteren. Bron: https://asyncdot.com/blog/chief-of-staff-pattern-orchestrating-claude-code-sessions/",
-      "url": "https://asyncdot.com/blog/chief-of-staff-pattern-orchestrating-claude-code-sessions/",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 11,
-      "final_score": 3.06,
-      "published_at": "2026-09-20T05:46:19+00:00"
     }
   ]
 }
