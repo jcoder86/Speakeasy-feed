@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:36:05.463680+00:00",
+  "generated_at": "2026-12-10T19:26:05.216174+00:00",
   "items": [
     {
       "id": "3548d7f6cf97dad9",
@@ -9,7 +9,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 4.04,
+      "final_score": 3.94,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
@@ -20,19 +20,8 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.92,
+      "final_score": 3.82,
       "published_at": "2026-09-19T23:08:24+00:00"
-    },
-    {
-      "id": "4297b2f5c6884131",
-      "title": "Show HN: Local-coder – Build a team of coding agents with local models",
-      "summary_nl": "Show HN: Local-coder – Build a team of coding agents with local models",
-      "url": "https://github.com/gmarland/local-coder",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 11,
-      "final_score": 3.07,
-      "published_at": "2026-09-21T11:29:18+00:00"
     }
   ]
 }
