@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:26:05.216174+00:00",
+  "generated_at": "2026-12-10T20:27:54.911157+00:00",
   "items": [
     {
       "id": "3548d7f6cf97dad9",
@@ -9,7 +9,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.94,
+      "final_score": 3.93,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
@@ -20,7 +20,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.82,
+      "final_score": 3.81,
       "published_at": "2026-09-19T23:08:24+00:00"
     }
   ]
