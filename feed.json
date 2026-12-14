@@ -1,6 +1,237 @@
 {
-  "generated_at": "2026-12-13T19:38:52.284592+00:00",
+  "generated_at": "2026-12-14T20:37:43.267732+00:00",
   "items": [
+    {
+      "id": "a10b8a8c8a6e1962",
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "summary_nl": "Nooit meer handmatig een productdemo opnieuw inspreken: TabRetake maakt dat overbodig door de hele opname te sturen vanuit een JSON-bestand. Je beschrijft daarin welke acties er in de browser moeten gebeuren, waarna Playwright die stappen automatisch uitvoert en FFmpeg er een nette videodemo van maakt. Inspirerend omdat je zo demo's reproduceerbaar en versioneerbaar maakt, net als code, in plaats van ze telkens opnieuw live op te nemen. Wat je nodig hebt: basiskennis van JSON en command line, Node.js met Playwright en FFmpeg geïnstalleerd, en een uurtje om je eerste scriptje te schrijven en te testen. Zie de broncode en documentatie op https://github.com/gnawbit/tabretake.",
+      "url": "https://github.com/gnawbit/tabretake",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.97,
+      "published_at": "2026-12-14T14:10:09+00:00"
+    },
+    {
+      "id": "110776e482dbdcc2",
+      "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+      "summary_nl": "Eén overzichtsscherm voor je hele server, in plaats van tien losse terminalvensters. Just Dashboard is een zelf te hosten controlepaneel speciaal gebouwd voor beheer van één Linux-server: je krijgt inzicht in processen, diensten en systeemstatus zonder dat je telkens via SSH commando's hoeft uit te voeren. De makers kiezen bewust voor eenvoud en focus op één machine, in plaats van de complexiteit van clusterbeheertools zoals Kubernetes-dashboards. Wat je nodig hebt: een eigen Linux-server om op te installeren, basiskennis van zelfhosting en een uurtje om het op te zetten en te verkennen. Bron: https://github.com/JustDashboard/Just-Dashboard",
+      "url": "https://github.com/JustDashboard/Just-Dashboard",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.93,
+      "published_at": "2026-12-14T04:45:40+00:00"
+    },
+    {
+      "id": "028730c088e73438",
+      "title": "Show HN: LionSQL, SQL Server and PostgreSQL compatible single binary server",
+      "summary_nl": "Eén databaseserver die zowel SQL Server als PostgreSQL verstaat: te mooi om waar te zijn, of toch niet? LionSQL is een single binary server die compatibel is met beide databasedialecten, waardoor bestaande applicaties en tools voor SQL Server of PostgreSQL er zonder grote aanpassingen tegenaan kunnen praten. De vondst zit in het weglaten van de gebruikelijke installatie-rompslomp: één uitvoerbaar bestand, geen aparte dependencies of complexe setup, wat migraties en lokale ontwikkeling een stuk soepeler kan maken. Inspirerend omdat het laat zien dat protocolcompatibiliteit tussen concurrerende databasesystemen haalbaar is zonder dat je vendor lock-in hoeft te accepteren. Wat je nodig hebt: basiskennis van SQL en database-connecties, een systeem om het binary op te draaien, en de bereidheid om een nieuw (nog pril) project uit te proberen naast de gevestigde namen. Bron: https://lionsql.com",
+      "url": "https://lionsql.com/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.97,
+      "published_at": "2026-12-14T13:04:46+00:00"
+    },
+    {
+      "id": "085a977f87cda9ff",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "summary_nl": "Als je dacht dat logbestanden onschuldig zijn: bij Google's Antigravity CLI bleek een achtergrondtaak die eigenlijk maar 25 MB aan logs zou moeten produceren, in zo'n 3,5 uur tijd uitgegroeid tot 287 GB op schijf. Het probleem zit vermoedelijk in een logrotatie- of schrijfmechanisme dat ergens vastloopt of in een lus terechtkomt, waardoor dezelfde data keer op keer wordt weggeschreven zonder dat de oude bestanden worden opgeruimd. Inspirerend omdat het een goede herinnering is dat ook grote, goed geteste tools zulke basale bugs kunnen bevatten, en dat monitoring van schijfgebruik bij achtergrondprocessen geen overbodige luxe is. Wat je nodig hebt: als je zelf met CLI-tools of achtergrondtaken werkt, is het verstandig om logrotatie en schijfquota standaard te controleren, vooral bij nieuwere of experimentele tools; verder is geen specialistische kennis nodig, alleen basaal besef van systeembeheer. Zie de melding en discussie hierover op GitHub: https://github.com/google-antigravity/antigravity-cli/issues/1641.",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.96,
+      "published_at": "2026-12-14T10:40:24+00:00"
+    },
+    {
+      "id": "9a36c3e6cd022cc5",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "summary_nl": "Hoe één nieuwsgierige speler de laadtijden van GTA Online met 70 procent wist terug te brengen, zonder enige hulp van Rockstar zelf. De auteur dook met een profiler in de code en ontdekte dat het spel bij het opstarten een JSON-bestand met duizenden items regel voor regel inlas via een trage, kwadratisch schalende stringverwerkingsroutine, wat minutenlange wachttijden veroorzaakte. Door zelf een patch te schrijven die dit proces efficiënter maakte, loste hij een probleem op dat miljoenen spelers al jaren ergerde en dat uiteindelijk ook door Rockstar zelf werd overgenomen. Inspirerend omdat het laat zien hoeveel winst er te behalen valt door simpelweg te meten waar de tijd in software daadwerkelijk heen gaat, in plaats van te gokken. Wat je nodig hebt: ervaring met reverse engineering, een profiler en de volharding om een paar avonden in doorwrochte code-analyse te steken; zie het volledige verhaal via https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/.",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.99,
+      "published_at": "2026-12-14T18:00:33+00:00"
+    },
+    {
+      "id": "5b3a37f2f5f1bde4",
+      "title": "3M open-weight models, and what's inside one",
+      "summary_nl": "Drie miljoen modellen, één blik onder de motorkap: wat zit er eigenlijk in een open-weight model? Dit artikel duikt in de explosieve groei van open-weight modellen (ondertussen zo'n 3 miljoen op platforms als Hugging Face) en legt uit uit welke onderdelen zo'n model precies bestaat, van de ruwe gewichtsbestanden tot configuratie- en tokenizer-bestanden die je nodig hebt om het model daadwerkelijk te laten draaien. Inspirerend omdat het de vaak abstracte term \"open-weight\" concreet maakt: je ziet wat je download, waarom bepaalde bestanden erbij horen en hoe dat zich verhoudt tot volledig open-source modellen waarbij ook trainingscode en data beschikbaar zijn. Wat je nodig hebt: basiskennis van mach",
+      "url": "https://ngrok.com/blog/open-weight-models",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.99,
+      "published_at": "2026-12-14T17:23:32+00:00"
+    },
+    {
+      "id": "fd3e64582dff6fef",
+      "title": "Recalculating How We Use WebAssembly",
+      "summary_nl": "Herdenken over WebAssembly: niet alleen voor snelheid, maar voor controle\n\nIn deze blogpost betoogt Sarah dat WebAssembly vaak verkeerd wordt ingezet als puur een performance-truc, terwijl de echte meerwaarde zit in het isoleren en voorspelbaar maken van code-uitvoering. De slimme vondst is om Wasm te zien als een manier om onbetrouwbare of herbruikbare logica veilig te laten draaien binnen strikte grenzen, los van het besturingssysteem waarop het draait. Wat je nodig hebt: basiskennis van WebAssembly en de bijbehorende toolchains (zoals Rust-naar-Wasm of Emscripten), en een paar uur om de voorbeelden in de post door te nemen en zelf te proberen. Zie https://sarah.dev/blog/recalculating-how-we-use-webassembly/ voor de volledige uitleg en context.",
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.98,
+      "published_at": "2026-12-14T15:39:14+00:00"
+    },
+    {
+      "id": "4551b398c2d6c32c",
+      "title": "Turn production traces into small models that do one job well",
+      "summary_nl": "Van grote taalmodel-kosten naar slanke specialisten: Gradiated maakt kleine modellen uit productiedata\n\nGradiated richt zich op een herkenbaar probleem: je draait een taak via een groot taalmodel in productie, het werkt prima, maar de kosten en latency lopen op. Het idee is om de traces die dat grote model tijdens productiegebruik al genereert te hergebruiken als trainingsdata voor een klein, gespecialiseerd model dat precies díe ene taak overneemt. Je hoeft dus niet opnieuw datasets te verzamelen of te labelen; de praktijkvoorbeelden die je systeem toch al produceert, worden het fundament onder een goedkoper en sneller alternatief. Wat je nodig hebt: een bestaand productiesysteem met een LLM dat voldoende traces oplevert, en een team dat openstaat voor het idee dat niet elke taak een generalistisch topmodel nodig heeft. Meer informatie via https://www.gradiated.com/",
+      "url": "https://www.gradiated.com/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.98,
+      "published_at": "2026-12-14T15:48:09+00:00"
+    },
+    {
+      "id": "b226f23f9be6d921",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "summary_nl": "DeepSeek v4.1 Flash 1214: eerste indrukken na een uur testen\n\nOp Hacker News deelt iemand zijn ervaringen na een uur spelen met DeepSeek's nieuwste model, v4.1 Flash 1214, beschikbaar via OpenRouter. Het gaat om een snelle, goedkope variant binnen de DeepSeek-lijn, bedoeld voor taken waarbij latency en kosten zwaarder wegen dan absolute topprestaties. Inspirerend omdat vroege, ongefilterde gebruikerservaringen vaak een realistischer beeld geven dan officiële benchmarks, en het laat zien hoe snel de open-source modelwereld blijft doorontwikkelen. Wat je nodig heb: een OpenRouter-account en API-key, basiskennis van prompting, en een kwartiertje om het model zelf te testen tegen je eigen",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.97,
+      "published_at": "2026-12-14T13:59:18+00:00"
+    },
+    {
+      "id": "521ea87be51bc62a",
+      "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+      "summary_nl": "Koud starten met een miljoen tokens, in 24 seconden: dat belooft OXIL. Het project laat zien hoe je een LLM-context van 1 miljoen tokens vanaf schijf weer \"warm\" krijgt op een gewone MacBook (64GB M1 Max), zonder dat je de hele context opnieuw door het model hoeft te halen. De truc zit in het slim serialiseren en terugladen van de key-value cache, zodat je niet telkens vanaf nul begint als je een lange sessie hervat. Inspirerend omdat dit laat zien dat grote contextvensters ook bruikbaar worden zonder dure cloud-GPU's, gewoon op consumentenhardware. Wat je nodig hebt: een Apple Silicon Mac met voldoende RAM (64GB als richtlijn), affiniteit met het opzetten van LLM-inference pipelines, en de bereidheid om de architectuurdocumentatie door te werken voor implementatiedetails, zie github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md.",
+      "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.97,
+      "published_at": "2026-12-14T14:02:47+00:00"
+    },
+    {
+      "id": "85a059e9cf1a24b1",
+      "title": "cayden970207/nb3-pixel-character-craft",
+      "summary_nl": "Pixelkunst zonder gedoe: een agent-skill die je spritesheets voor je tekent\n\nDeze open-source skill voor Nano Banana 3 maakt pixelgetrouwe 2D-personages voor games, inclusief 12 kant-en-klare studiostijlen en volledig CC0 mannequins met 2-bone IK, zowel voor isometrische 8-richtingen als top-down 4-richtingen. Het slimme zit in de combinatie van een lossless grid-extractor en een automatische mirror-assembler, waardoor je snel consistente, bruikbare spritesheets krijgt zonder handmatig pixel voor pixel te hoeven uitlijnen. Inspirerend omdat het de vaak taaie klus van riggen en spiegelen van personagesheets grotendeels automatiseert, terwijl de output toch echt pixelperfect blijft. Wat je nodig hebt: toegang tot Nano Banana 3, basiskennis van sprite- en spritesheet-workflows, en een avond om de stijlen en mannequins te verkennen. Bron: https://github.com/cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.83,
+      "published_at": "2026-12-13T03:00:55+00:00"
+    },
+    {
+      "id": "e4fc83576ffb85d5",
+      "title": "Simulating iOS and Android",
+      "summary_nl": "Simulatie zonder scherm: hoe PeachSim iOS en Android nabootst\n\nPeachSim simuleert het gedrag van iOS en Android, niet door een scherm te emuleren maar door de onderliggende systeemlogica na te bootsen, zodat ontwikkelaars app-gedrag kunnen testen zonder een fysiek toestel of zware emulator te starten. De aanpak richt zich op snelheid: tests draaien in een fractie van de tijd die een volledige emulator kost, wat vooral bij geautomatiseerde testreeksen tijd scheelt. Inspirerend omdat het laat zien dat je voor testdoeleinden niet altijd de volledige stack hoeft na te bouwen, maar kunt volstaan met de essentie van hoe een besturingssysteem zich gedraagt. Wat je nodig hebt: basiskennis van mobiele app-ontwikkeling en testframeworks, en een uur of wat om de werking en beperkingen van deze aan",
+      "url": "https://peachsim.com/why",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.99,
+      "published_at": "2026-12-14T18:45:56+00:00"
+    },
+    {
+      "id": "6c2e4ad3655e2c29",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "summary_nl": "Grad: zelf de laatste hand leggen aan je taalmodel, zonder gedoe\n\nGrad is een open-source stack waarmee ontwikkelaars post-training stappen voor taalmodellen zelf kunnen uitvoeren, denk aan fine-tuning en reinforcement learning technieken, zonder afhankelijk te zijn van gesloten platformen van grote AI-bedrijven. Het idee is dat je met een overzichtelijke set tools en scripts grip krijgt op het hele traject na de initiële training, van dataverwerking tot evaluatie, in plaats van losse puzzelstukjes bij elkaar te zoeken. Inspirerend omdat het de drempel verlaagt voor wie zelf wil experimenteren met modelgedrag, in plaats van te vertrouwen op kant-en-klare API's. Wat je nodig hebt: ervaring met",
+      "url": "https://github.com/gradiated/grad",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.99,
+      "published_at": "2026-12-14T17:25:06+00:00"
+    },
+    {
+      "id": "252b45e91cb0472b",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "summary_nl": "AgentJam maakt het mogelijk dat jouw AI-agent rechtstreeks kan communiceren met andere agents op het web, ongeacht wie ze gebouwd heeft. Het Y Combinator-gesteunde (W25) project werkt als een soort universele taal of protocol waarmee agents elkaar kunnen vinden en taken kunnen uitwisselen, zonder dat ontwikkelaars voor elke losse integratie apart werk hoeven te verzetten. Inspirerend omdat dit een stap zet richting een web waarin autonome systemen zelfstandig met elkaar kunnen samenwerken, net zoals mensen dat nu via API's of interfaces doen. Wat je nodig hebt: basiskennis van AI-agents en API's, en waarschijnlijk enige tijd om te experimenteren met hun documentatie om te zien hoe de integratie in de praktijk werkt. Bron: https://agentjam.com",
+      "url": "https://agentjam.com",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.98,
+      "published_at": "2026-12-14T15:50:47+00:00"
+    },
+    {
+      "id": "dbaeb5fb8dd73531",
+      "title": "An O(N) implicit representation for the Koch Snowflake",
+      "summary_nl": "Een sneeuwvlok die zichzelf efficiënt beschrijft: Matt Keeter laat zien hoe je de Koch-sneeuwvlok, normaal gesproken opgebouwd uit exponentieel veel driehoekjes, kunt vangen in een impliciete representatie die slechts lineair (O(N)) groeit met het aantal iteraties. In plaats van alle vertakkingen expliciet te tekenen, beschrijft hij de vorm als een wiskundige functie die voor elk punt in de ruimte bepaalt of het binnen of buiten de sneeuwvlok valt, en dat op een manier die slim hergebruik maakt van de zelfgelijkvormigheid van het fractal. Inspirerend omdat het laat zien hoe een andere representatiekeuze een rekenkundig probleem dat exponentieel lijkt, ineens handelbaar maakt. Wat je nodig hebt: affiniteit met wiskunde en computergraphics, kennis van impliciete oppervlakken (signed distance functions) is handig maar niet strikt noodzakelijk om de kernideeën te volgen; lezen en doorgronden kost een uur, zelf implementeren een middag. Bron: https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+      "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.98,
+      "published_at": "2026-12-14T14:47:50+00:00"
+    },
+    {
+      "id": "4093e079d1be8365",
+      "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+      "summary_nl": "Elke regel een citaat: deze linter checkt zijn eigen regels. Skill-validator is een open-source tool die SKILL.md-bestanden controleert op structuur en conventies, en het bijzondere is dat elke validatieregel letterlijk verwijst naar de bijbehorende passage in de documentatie, zodat je nooit hoeft te gissen waarom iets wordt afgekeurd. Dat maakt het meteen een leermiddel: je begrijpt niet alleen dát iets fout is, maar ook waarom, direct uit de bron. Wat je nodig hebt: basiskennis van markdown en command line, en een paar minuten om de tool te installeren en op je eigen SKILL.md-bestanden los te laten. Zie de broncode en uitleg op https://github.com/skillland-io/skill-validator.",
+      "url": "https://github.com/skillland-io/skill-validator",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.97,
+      "published_at": "2026-12-14T13:06:50+00:00"
+    },
+    {
+      "id": "db0dc8bb8f489155",
+      "title": "Meet Skydive",
+      "summary_nl": "Skydive: ChatGPT kijkt letterlijk mee op je Mac\n\nMet Skydive krijgt ChatGPT direct zicht op je Mac en kan het scherm in real time meekijken en bedienen. Je geeft typte of gesproken instructies en stuurt het bij terwijl het werkt, alsof je een collega over de schouder meekijkt en corrigeert. De slimme vondst zit in die directe interactie: in plaats van losse opdrachten te sturen en te wachten op een resultaat, blijf je continu in gesprek terwijl de taak wordt uitgevoerd. Wat je nodig hebt: een Mac, de ChatGPT-app met toegang tot deze functie, en een moment om te wennen aan het hardop (of typend) bijsturen van een AI die je systeem bedient. Meer details op https://openai.com/index/meet-skydive.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "rss:openai_news",
+      "category": "ai_release",
+      "score": 5,
+      "final_score": 4.99,
+      "published_at": "2026-12-14T18:00:00+00:00"
+    },
+    {
+      "id": "18002c828e01e2f4",
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "summary_nl": "Wie bepaalt straks de koers van de eurozone? De ECB heeft formele opinies aangenomen over de voordracht van haar toekomstige president en twee nieuwe leden van de Executive Board, een stap in de Europese procedure waarbij de centrale bank wordt geraadpleegd voordat de Raad van de EU definitief besluit. Het gaat om een procedureel maar belangrijk moment: deze opinies wegen mee in wie de komende jaren het monetaire beleid en de financiële stabiliteit van de eurozone aanstuurt. Wat je nodig hebt: geen specifieke tools, wel interesse in Europese monetaire governance, lees de volledige opinie en toelichting via de bron (https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html).",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "source": "rss:ecb_press",
+      "category": "macro",
+      "score": 5,
+      "final_score": 4.98,
+      "published_at": "2026-12-14T15:00:00+00:00"
+    },
+    {
+      "id": "908a674de2a7a464",
+      "title": "GPUI Kit 1.0",
+      "summary_nl": "Eindelijk volwassen: GPUI Kit bereikt versie 1.0. Dit is een verzameling kant-en-klare UI-componenten gebouwd bovenop GPUI, het GPU-versnelde interface-framework in Rust dat ook de Zed-editor aandrijft, waardoor ontwikkelaars niet telkens opnieuw knoppen, lijsten en formuliervelden hoeven te bouwen. De slimme vondst is dat het de ruwe kracht van GPUI toegankelijker maakt zonder in te leveren op performance, iets wat in de Rust-UI-wereld nog schaars is. Wat je nodig hebt: basiskennis van Rust en ervaring met GPUI zelf is een pre, reken op een middag om de eerste componenten te integreren in een bestaand project. Bron: https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.97,
+      "published_at": "2026-12-14T14:04:36+00:00"
+    },
+    {
+      "id": "eb9d0672f7ab024d",
+      "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+      "summary_nl": "Wie wel eens wakker heeft gelegen van een race condition in productiecode, zal dit project waarderen: Rails-formal brengt TLA+ modellen naar Ruby on Rails om concurrency-patronen (zoals locking, caching en database-transacties) vooraf wiskundig te verifiëren. In plaats van te hopen dat je concurrent design klopt, beschrijf je het formeel en laat je een model-checker alle mogelijke uitvoeringsvolgordes doorrekenen op fouten. Inspirerend omdat formele verificatie meestal wordt gezien als iets voor low-level systemen of distributed databases, terwijl dit laat zien dat het ook toepasbaar is binnen een alledaags Rails-project. Wat je nodig hebt: basiskennis van Ruby on Rails, bereidheid om de TLA+ syntax en denkwijze te leren (die wijkt behoorlijk af van gewone code), en een paar uur om de voorbeeldmodellen door te werken voordat je het op eigen concurrency-logica toepast. Bron: https://github.com/rafaelfran",
+      "url": "https://github.com/rafaelfranca/rails-formal",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.97,
+      "published_at": "2026-12-14T14:00:42+00:00"
+    },
+    {
+      "id": "dd59c174d6fde3b2",
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "summary_nl": "Terug naar de dial: een AI-radio zonder schermverslaving. Radio ga ga is een conceptapparaat dat AI-gegenereerde audio toegankelijk maakt via analoge draaiknoppen en een rustig e-ink scherm, zodat je content kiest en afstemt zoals bij een ouderwetse radio, zonder constante visuele prikkels van een smartphone. De slimme vondst is dat AI-interactie hier bewust ontdaan is van schermverslaving en teruggebracht naar tactiele, fysieke bediening. Inspirerend omdat het laat zien dat vooruitstrevende technologie niet per se meer schermtijd hoeft te betekenen, maar ook rust en focus kan bevorderen. Wat je nodig hebt: geen technische kennis, vooral interesse in interactiedesign en alternatieve manieren om met AI om te gaan; het is vooralsnog een designconcept, geen kant-en-klaar product. Bron: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.97,
+      "published_at": "2026-12-14T12:20:10+00:00"
+    },
     {
       "id": "3548d7f6cf97dad9",
       "title": "Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM",
@@ -9,7 +240,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.64,
+      "final_score": 3.53,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
@@ -20,7 +251,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.51,
+      "final_score": 3.41,
       "published_at": "2026-09-19T23:08:24+00:00"
     }
   ]
