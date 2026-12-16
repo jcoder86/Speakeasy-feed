@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:51:21.628208+00:00",
+  "generated_at": "2026-12-16T15:14:19.002155+00:00",
   "items": [
     {
       "id": "cad4f5fcfae54223",
@@ -9,8 +9,30 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.95,
+      "final_score": 10.89,
       "published_at": "2026-12-15T13:09:15+00:00"
+    },
+    {
+      "id": "089a033dc6dd18cc",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "summary_nl": "Praten zonder wifi: berichten versturen via geluid dat je niet hoort. Undertone is een experimenteel project dat versleutelde tekstberichten verstuurt via bijna-ultrasoon geluid, zodat twee telefoons of laptops met elkaar kunnen communiceren zonder internetverbinding, bluetooth of wifi, puur via de speaker en microfoon. De berichten worden end-to-end versleuteld voordat ze als geluidssignaal de lucht in gaan, wat het interessant maakt voor situaties waarin netwerken uitvallen of bewust vermeden moeten worden. Inspirerend omdat het laat zien hoe een vrij ouderwetse technologie zoals akoestische datatransmissie gecombineerd kan worden met moderne encryptie tot iets bruikbaars voor noodcommunicatie of privacybewuste toepassingen. Wat je nodig hebt: geen speciale hardware, een moderne browser met toegang tot microfoon en speaker volstaat, en enige nieuwsgierigheid naar hoe het protocol technisch in elkaar steekt is handig maar niet noodzakelijk om het uit te proberen (https://sparkyniner.github.io/undertone/).",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 10,
+      "final_score": 9.96,
+      "published_at": "2026-12-16T04:43:43+00:00"
+    },
+    {
+      "id": "b4df39cab1b621dd",
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "summary_nl": "Je eigen ChatGPT, maar dan zonder dat OpenAI meekijkt: LocalGPT is een app voor iOS en Android die werkt als vertrouwde chatbot-interface, alleen praat hij niet met een cloudserver maar met een taalmodel dat jij zelf draait. Je zet dus bijvoorbeeld Ollama of een andere lokale LLM-server op je eigen machine aan, en de app verbindt daarmee, zodat gesprekken, data en kosten bij jou blijven in plaats van bij een Amerikaans techbedrijf. De vondst zit in het samenbrengen van een vertrouwde, soepele mobiele ervaring met de controle en privacy van zelf-hosten, iets wat tot nu toe vooral weggelegd was voor mensen die genoegen namen met een kale terminal of webinterface. Wat je nodig hebt: een computer of server waarop je al een lokaal LLM draait (zoals via Ollama), een beetje technische affiniteit om de verbinding tussen app en server goed in te stellen, en de app zelf op je telefoon; een avond prutswerk is voldoende om het werkend te krijgen. Bron: https://github.com/yazinsai/localgpt",
+      "url": "https://github.com/yazinsai/localgpt",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 10,
+      "final_score": 9.96,
+      "published_at": "2026-12-16T04:35:52+00:00"
     },
     {
       "id": "f3745232613f149d",
@@ -20,8 +42,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.96,
+      "final_score": 9.9,
       "published_at": "2026-12-15T16:19:24+00:00"
+    },
+    {
+      "id": "e0789e499d26e6f4",
+      "title": "icodehq/icode-dive",
+      "summary_nl": "Praat gewoon tegen je terminal: icode-dive brengt stem naar je codeertools\n\nIcode-dive is een open-source tegenhanger van OpenAI Skydive: een voice-first, local-first harness waarmee je via gesproken opdrachten werkt met AI-codeerassistenten als Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode en Pi. De slimme vondst is dat het al deze verschillende tools onder één stemgestuurde laag samenbrengt, zodat je niet per assistent een ander werkproces hoeft te leren, en dat alles lokaal draait in plaats van afhankelijk te zijn van een clouddienst. Inspirerend omdat het laat zien hoe je met relatief eenvoudige middelen een laagdrempelige, systeembrede interface bouwt bovenop een hele reeks bestaande AI-tools, zonder dat je hun broncode hoeft aan te passen. Wat je nodig hebt: ervaring met het installeren en configureren van command-line tools, een werkende installatie van minstens één van de ondersteunde coding assistants",
+      "url": "https://github.com/icodehq/icode-dive",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 10,
+      "final_score": 9.87,
+      "published_at": "2026-12-15T07:17:07+00:00"
     },
     {
       "id": "39884e9e63e7a078",
@@ -31,7 +64,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.84,
+      "final_score": 9.78,
       "published_at": "2026-12-14T10:48:45+00:00"
     },
     {
@@ -42,8 +75,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.96,
+      "final_score": 8.9,
       "published_at": "2026-12-15T14:07:37+00:00"
+    },
+    {
+      "id": "a74171f04c816a3b",
+      "title": "The 'magical' Shell history: Atuin",
+      "summary_nl": "Nooit meer wanhopig zoeken in je terminalgeschiedenis: Atuin maakt van je shell history een doorzoekbare database. In plaats van de beperkte, lineaire geschiedenis die bash of zsh standaard bijhouden, slaat Atuin elk commando op in een lokale SQLite-database, inclusief context zoals werkmap, exitcode en tijdstip, zodat je kunt filteren en fuzzy-zoeken op precies wat je nodig hebt. Je kunt je geschiedenis zelfs versleuteld synchroniseren tussen meerdere machines, zodat dat ene ingewikkelde commando van drie weken geleden op je werklaptop ook beschikbaar is op je thuismachine. Wat je nodig hebt: een Unix-achtig systeem met bash, zsh of fish, een paar minuten om de installatie te draaien, en de bereidheid om je oude geschiedenis (eenmalig) te laten importeren. Zie swissmakers.ch/en/shell-history-atuin voor de installatie-instructies.",
+      "url": "https://swissmakers.ch/en/shell-history-atuin/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.85,
+      "published_at": "2026-12-15T02:48:19+00:00"
     },
     {
       "id": "a10b8a8c8a6e1962",
@@ -53,7 +97,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.86,
+      "final_score": 8.8,
       "published_at": "2026-12-14T14:10:09+00:00"
     },
     {
@@ -64,7 +108,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.82,
+      "final_score": 8.76,
       "published_at": "2026-12-14T04:45:40+00:00"
     },
     {
@@ -75,7 +119,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.97,
+      "final_score": 7.91,
       "published_at": "2026-12-15T16:42:00+00:00"
     },
     {
@@ -86,7 +130,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.9,
+      "final_score": 7.84,
       "published_at": "2026-12-15T01:24:02+00:00"
     },
     {
@@ -97,7 +141,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.86,
+      "final_score": 7.8,
       "published_at": "2026-12-14T16:01:18+00:00"
     },
     {
@@ -108,7 +152,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.85,
+      "final_score": 7.79,
       "published_at": "2026-12-14T13:04:46+00:00"
     },
     {
@@ -119,8 +163,30 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.84,
+      "final_score": 7.78,
       "published_at": "2026-12-14T10:40:24+00:00"
+    },
+    {
+      "id": "ce4bd012a7fda554",
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "summary_nl": "Je digitale geschiedenis in één overzicht: Pwned Rewind. Troy Hunt, de man achter Have I Been Pwned, lanceert een nieuwe tool die jouw volledige datalekgeschiedenis in kaart brengt, compleet met tijdlijn van welke diensten wanneer gehackt werden en welke gegevens daarbij zijn gelekt. In plaats van losse meldingen krijg je nu één samenhangend overzicht van je digitale kwetsbaarheden door de jaren heen. Wat je nodig hebt: alleen je e-mailadres om te checken of en hoe vaak je voorkomt in bekende datalekken, verder geen technische kennis vereist. Bron: https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.98,
+      "published_at": "2026-12-16T10:19:51+00:00"
+    },
+    {
+      "id": "f79771a8cc487be1",
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "summary_nl": "Gaat de browser ten onder aan de chatbox? Deze livedemo laat zien hoe MCP Apps stukjes interactieve interface (denk: formulieren, widgets, mini-dashboards) rechtstreeks in een AI-gesprek kunnen tonen, zonder dat je naar een losse website hoeft te schakelen. De slimme vondst is dat het Model Context Protocol zo niet alleen data en acties doorgeeft, maar ook stukjes UI, waardoor de grens tussen \"chatten met een assistent\" en \"een webapp gebruiken\" vervaagt. Inspirerend omdat het een concreet, werkend voorbeeld geeft van hoe interfaces er over een paar jaar uit kunnen zien, in plaats van alleen een theoretische discussie. Wat je nodig hebt: basiskennis van MCP en webontwikkeling, en wat tijd om de demo te bekijken en zelf te proberen natellen, zie dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2.",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.97,
+      "published_at": "2026-12-16T08:37:07+00:00"
     },
     {
       "id": "31d16ae865d1418f",
@@ -130,8 +196,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 7.0,
+      "final_score": 6.94,
       "published_at": "2026-12-15T23:47:48+00:00"
+    },
+    {
+      "id": "15c0b4cb70ffa8d6",
+      "title": "Way faster lossless compression with LLMs",
+      "summary_nl": "Compressie met taalmodellen, maar dan zonder het gebruikelijke geduld. LLM's kunnen uitstekend voorspellen welk woord of teken waarschijnlijk volgt, en die voorspelling is de basis voor lossless compressie: hoe beter de voorspelling, hoe minder bits je nodig hebt om de data te coderen. Het probleem tot nu toe was snelheid, want een taalmodel raadplegen voor elk volgend teken is traag, terwijl Voyage AI laat zien hoe dat proces aanzienlijk te versnellen is zonder in te leveren op compressieratio. Inspirerend omdat het een vaak over het hoofd geziene toepassing van LLM's laat zien, namelijk niet als tekstgenerator",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.94,
+      "published_at": "2026-12-16T01:42:12+00:00"
     },
     {
       "id": "2d5558ab263fa0b6",
@@ -141,7 +218,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.98,
+      "final_score": 6.92,
       "published_at": "2026-12-15T19:40:08+00:00"
     },
     {
@@ -152,7 +229,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.96,
+      "final_score": 6.9,
       "published_at": "2026-12-15T15:21:50+00:00"
     },
     {
@@ -163,7 +240,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.96,
+      "final_score": 6.9,
       "published_at": "2026-12-15T15:13:59+00:00"
     },
     {
@@ -174,7 +251,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.9,
+      "final_score": 6.84,
       "published_at": "2026-12-15T00:03:35+00:00"
     },
     {
@@ -185,7 +262,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.87,
+      "final_score": 6.81,
       "published_at": "2026-12-14T18:00:33+00:00"
     },
     {
@@ -196,7 +273,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.87,
+      "final_score": 6.81,
       "published_at": "2026-12-14T17:23:32+00:00"
     },
     {
@@ -207,7 +284,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.86,
+      "final_score": 6.8,
       "published_at": "2026-12-14T15:48:09+00:00"
     },
     {
@@ -218,19 +295,8 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.86,
+      "final_score": 6.8,
       "published_at": "2026-12-14T15:39:14+00:00"
-    },
-    {
-      "id": "b226f23f9be6d921",
-      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "summary_nl": "DeepSeek v4.1 Flash 1214: eerste indrukken na een uur testen\n\nOp Hacker News deelt iemand zijn ervaringen na een uur spelen met DeepSeek's nieuwste model, v4.1 Flash 1214, beschikbaar via OpenRouter. Het gaat om een snelle, goedkope variant binnen de DeepSeek-lijn, bedoeld voor taken waarbij latency en kosten zwaarder wegen dan absolute topprestaties. Inspirerend omdat vroege, ongefilterde gebruikerservaringen vaak een realistischer beeld geven dan officiële benchmarks, en het laat zien hoe snel de open-source modelwereld blijft doorontwikkelen. Wat je nodig heb: een OpenRouter-account en API-key, basiskennis van prompting, en een kwartiertje om het model zelf te testen tegen je eigen",
-      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 7,
-      "final_score": 6.85,
-      "published_at": "2026-12-14T13:59:18+00:00"
     },
     {
       "id": "521ea87be51bc62a",
@@ -240,8 +306,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.85,
+      "final_score": 6.8,
       "published_at": "2026-12-14T14:02:47+00:00"
+    },
+    {
+      "id": "b226f23f9be6d921",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "summary_nl": "DeepSeek v4.1 Flash 1214: eerste indrukken na een uur testen\n\nOp Hacker News deelt iemand zijn ervaringen na een uur spelen met DeepSeek's nieuwste model, v4.1 Flash 1214, beschikbaar via OpenRouter. Het gaat om een snelle, goedkope variant binnen de DeepSeek-lijn, bedoeld voor taken waarbij latency en kosten zwaarder wegen dan absolute topprestaties. Inspirerend omdat vroege, ongefilterde gebruikerservaringen vaak een realistischer beeld geven dan officiële benchmarks, en het laat zien hoe snel de open-source modelwereld blijft doorontwikkelen. Wat je nodig heb: een OpenRouter-account en API-key, basiskennis van prompting, en een kwartiertje om het model zelf te testen tegen je eigen",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.79,
+      "published_at": "2026-12-14T13:59:18+00:00"
     },
     {
       "id": "85a059e9cf1a24b1",
@@ -251,7 +328,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.71,
+      "final_score": 6.65,
       "published_at": "2026-12-13T03:00:55+00:00"
     },
     {
@@ -262,7 +339,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.96,
+      "final_score": 5.9,
       "published_at": "2026-12-15T15:10:39+00:00"
     },
     {
@@ -273,7 +350,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.91,
+      "final_score": 5.85,
       "published_at": "2026-12-15T02:43:15+00:00"
     },
     {
@@ -284,7 +361,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.89,
+      "final_score": 5.83,
       "published_at": "2026-12-14T22:23:08+00:00"
     },
     {
@@ -295,7 +372,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.87,
+      "final_score": 5.81,
       "published_at": "2026-12-14T18:45:56+00:00"
     },
     {
@@ -306,7 +383,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.87,
+      "final_score": 5.81,
       "published_at": "2026-12-14T17:25:06+00:00"
     },
     {
@@ -317,7 +394,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.86,
+      "final_score": 5.8,
       "published_at": "2026-12-14T15:50:47+00:00"
     },
     {
@@ -328,7 +405,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.86,
+      "final_score": 5.8,
       "published_at": "2026-12-14T14:47:50+00:00"
     },
     {
@@ -339,7 +416,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.85,
+      "final_score": 5.79,
       "published_at": "2026-12-14T13:06:50+00:00"
     },
     {
@@ -350,8 +427,30 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.85,
+      "final_score": 5.79,
       "published_at": "2026-12-14T12:55:19+00:00"
+    },
+    {
+      "id": "11a94563aec9dbf1",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "summary_nl": "Wolken uit code: realtime volumetrische rendering in je browser\n\nDit is een demo waarin volumetrische wolken volledig in WebGL 2 worden berekend en getoond, zonder plugins of losse software, gewoon in de browsertab. De slimme vondst zit in het combineren van raymarching-technieken met shaders die lichtverstrooiing door de wolkenmassa simuleren, waardoor de wolken een realistisch, driedimensionaal volume krijgen in plaats van platte textures. Inspirerend omdat het laat zien hoeveel grafische kracht inmiddels standaard in een browser beschikbaar is, zonder dat je een game-engine hoeft te installeren. Wat je nodig hebt: een moderne browser met WebGL 2-ondersteuning en een beetje geduld als je de shadercode zelf wilt doorgronden, kennis van lineaire algebra en GLSL is wel handig als je verder wilt bouwen op dit werk. Bron: https://cloud-lab-lovis.vercel.app",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.98,
+      "published_at": "2026-12-16T10:14:21+00:00"
+    },
+    {
+      "id": "0f4cb50c9708b6a5",
+      "title": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP",
+      "summary_nl": "Eerst het gedrag van je programma vastleggen, dan pas de code: dat is het uitgangspunt van Ocelot, een nieuwe compiled programmeertaal die draait om Finite State Processes (FSP). In plaats van direct in implementatiedetails te duiken, modelleer je met Ocelot eerst de toestanden en overgangen van een systeem, waarna de taal dit vertaalt naar uitvoerbare code, wat vooral handig is voor concurrency en protocollen waar de volgorde van acties cruciaal is. De vondst zit in het samenbrengen van formele procesmodellering en een praktische compiler, iets wat normaal gescheiden werelden zijn van academisch modelleren en productiecode. Wat je nodig hebt: ervaring met programmeertalen en idealiter enige kennis van process algebra of state machines, plus tijd om de syntax en documentatie op GitHub door te nemen, want dit is geen taal die je in een avond onder de knie hebt. Zie de broncode en uitleg op https",
+      "url": "https://github.com/ocelotlang/ocelot",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.92,
+      "published_at": "2026-12-15T20:18:04+00:00"
     },
     {
       "id": "b56d6877563cbbc3",
@@ -361,7 +460,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.97,
+      "final_score": 4.91,
       "published_at": "2026-12-15T18:36:08+00:00"
     },
     {
@@ -372,7 +471,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.96,
+      "final_score": 4.9,
       "published_at": "2026-12-15T15:44:26+00:00"
     },
     {
@@ -383,7 +482,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.96,
+      "final_score": 4.9,
       "published_at": "2026-12-15T14:53:59+00:00"
     },
     {
@@ -394,7 +493,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.94,
+      "final_score": 4.88,
       "published_at": "2026-12-15T11:35:41+00:00"
     },
     {
@@ -405,7 +504,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.88,
+      "final_score": 4.82,
       "published_at": "2026-12-14T20:43:21+00:00"
     },
     {
@@ -416,7 +515,7 @@
       "source": "rss:openai_news",
       "category": "ai_release",
       "score": 5,
-      "final_score": 4.87,
+      "final_score": 4.81,
       "published_at": "2026-12-14T18:00:00+00:00"
     },
     {
@@ -427,7 +526,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.86,
+      "final_score": 4.8,
       "published_at": "2026-12-14T15:00:00+00:00"
     },
     {
@@ -438,7 +537,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.86,
+      "final_score": 4.8,
       "published_at": "2026-12-14T14:04:36+00:00"
     },
     {
@@ -449,7 +548,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.85,
+      "final_score": 4.79,
       "published_at": "2026-12-14T14:00:42+00:00"
     },
     {
@@ -460,7 +559,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.85,
+      "final_score": 4.79,
       "published_at": "2026-12-14T12:20:10+00:00"
     },
     {
@@ -471,7 +570,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.84,
+      "final_score": 4.78,
       "published_at": "2026-12-14T11:12:09+00:00"
     },
     {
@@ -482,7 +581,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.42,
+      "final_score": 3.36,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
@@ -493,7 +592,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.29,
+      "final_score": 3.23,
       "published_at": "2026-09-19T23:08:24+00:00"
     }
   ]
