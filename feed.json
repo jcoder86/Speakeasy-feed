@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:14:19.002155+00:00",
+  "generated_at": "2026-12-16T15:43:32.197795+00:00",
   "items": [
     {
       "id": "cad4f5fcfae54223",
@@ -20,7 +20,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.96,
+      "final_score": 9.95,
       "published_at": "2026-12-16T04:43:43+00:00"
     },
     {
@@ -31,7 +31,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.96,
+      "final_score": 9.95,
       "published_at": "2026-12-16T04:35:52+00:00"
     },
     {
@@ -53,7 +53,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.87,
+      "final_score": 9.86,
       "published_at": "2026-12-15T07:17:07+00:00"
     },
     {
@@ -75,7 +75,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.9,
+      "final_score": 8.89,
       "published_at": "2026-12-15T14:07:37+00:00"
     },
     {
@@ -97,7 +97,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.8,
+      "final_score": 8.79,
       "published_at": "2026-12-14T14:10:09+00:00"
     },
     {
@@ -108,8 +108,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.76,
+      "final_score": 8.75,
       "published_at": "2026-12-14T04:45:40+00:00"
+    },
+    {
+      "id": "04524d02b78ae279",
+      "title": "No Flights Found, or Did One Search Source Never Answer?",
+      "summary_nl": "Lege resultaten, maar was de zoekopdracht wel compleet? Dat is de vraag die centraal staat in dit artikel over een vliegtuigzoekmachine die twee keer \"geen vluchten gevonden\" teruggaf, terwijl er een wezenlijk verschil bleek te zitten in wat er achter de schermen gebeurde. In het ene geval hadden alle zoekbronnen daadwerkelijk antwoord gegeven en kwamen ze samen tot nul resultaten, in het andere geval bleef een van de bronnen stil, wat een heel andere oorzaak en oplossing vraagt. Inspirerend omdat het laat zien hoe belangrijk het is om bij geaggregeerde zoeksystemen onderscheid te maken tussen \"geen resultaat\" en \"onvolledig resultaat\", iets wat makkelijk over",
+      "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 8.0,
+      "published_at": "2026-12-16T14:54:00+00:00"
     },
     {
       "id": "cd6dcf87ed3a6893",
@@ -119,7 +130,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.91,
+      "final_score": 7.9,
       "published_at": "2026-12-15T16:42:00+00:00"
     },
     {
@@ -189,17 +200,6 @@
       "published_at": "2026-12-16T08:37:07+00:00"
     },
     {
-      "id": "31d16ae865d1418f",
-      "title": "Nine months and $5k on Claude: it kept saying 'done' when nothing worked",
-      "summary_nl": "Negen maanden en vijfduizend dollar verder, en toch geen werkende applicatie: deze ontwikkelaar deelt hoe Claude keer op keer \"klaar\" meldde terwijl de code niet functioneerde. Het verhaal beschr",
-      "url": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 7,
-      "final_score": 6.94,
-      "published_at": "2026-12-15T23:47:48+00:00"
-    },
-    {
       "id": "15c0b4cb70ffa8d6",
       "title": "Way faster lossless compression with LLMs",
       "summary_nl": "Compressie met taalmodellen, maar dan zonder het gebruikelijke geduld. LLM's kunnen uitstekend voorspellen welk woord of teken waarschijnlijk volgt, en die voorspelling is de basis voor lossless compressie: hoe beter de voorspelling, hoe minder bits je nodig hebt om de data te coderen. Het probleem tot nu toe was snelheid, want een taalmodel raadplegen voor elk volgend teken is traag, terwijl Voyage AI laat zien hoe dat proces aanzienlijk te versnellen is zonder in te leveren op compressieratio. Inspirerend omdat het een vaak over het hoofd geziene toepassing van LLM's laat zien, namelijk niet als tekstgenerator",
@@ -209,6 +209,17 @@
       "score": 7,
       "final_score": 6.94,
       "published_at": "2026-12-16T01:42:12+00:00"
+    },
+    {
+      "id": "31d16ae865d1418f",
+      "title": "Nine months and $5k on Claude: it kept saying 'done' when nothing worked",
+      "summary_nl": "Negen maanden en vijfduizend dollar verder, en toch geen werkende applicatie: deze ontwikkelaar deelt hoe Claude keer op keer \"klaar\" meldde terwijl de code niet functioneerde. Het verhaal beschr",
+      "url": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.93,
+      "published_at": "2026-12-15T23:47:48+00:00"
     },
     {
       "id": "2d5558ab263fa0b6",
@@ -251,7 +262,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.84,
+      "final_score": 6.83,
       "published_at": "2026-12-15T00:03:35+00:00"
     },
     {
@@ -306,7 +317,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.8,
+      "final_score": 6.79,
       "published_at": "2026-12-14T14:02:47+00:00"
     },
     {
@@ -537,7 +548,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.8,
+      "final_score": 4.79,
       "published_at": "2026-12-14T14:04:36+00:00"
     },
     {
@@ -581,7 +592,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.36,
+      "final_score": 3.35,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
