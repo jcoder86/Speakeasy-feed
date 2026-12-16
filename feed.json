@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-14T21:52:59.727646+00:00",
+  "generated_at": "2026-12-16T00:09:14.890114+00:00",
   "items": [
+    {
+      "id": "cad4f5fcfae54223",
+      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+      "summary_nl": "Veertig aanvalspogingen op je eigen AI-systeem loslaten, en dan verbaasd zijn dat een derde ervan slaagt. De auteur bouwde een AI-SRE (een AI die als site reliability engineer meekijkt op AWS) en testte systematisch of prompt injection-aanvallen de tool konden misleiden om verkeerde root causes aan te wijzen, ondanks dat de toegang read-only was. Twaalf van de veertig pogingen bleken effectief, waarna een Well-Architected review de zwakke plek blootlegde en een gerichte fix werd doorgevoerd die alle twaalf aanvallen neutraliseerde zonder dat dit extra latency kostte. Inspirerend omdat het laat zien dat beveiliging van AI-agents niet alleen theoretisch is maar met concrete, meetbare tests en fixes aan te pakken valt. Wat je nodig hebt: ervaring met AWS-infrastructuur, basiskennis van prompt injection en LLM-beveiliging, en tijd om zelf aanvalsscenario's te ontwerpen en te testen, zoals beschreven op dev.to (https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl).",
+      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 11,
+      "final_score": 10.95,
+      "published_at": "2026-12-15T13:09:15+00:00"
+    },
+    {
+      "id": "f3745232613f149d",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "summary_nl": "Wanneer een SDK zwaarder weegt dan je eigen applicatie: deze ontwikkelaar ontdekte dat het simpelweg importeren van de Anthropic en OpenAI Go SDK's zijn binary met maar liefst 75 MB deed groeien. De oorzaak bleek niet bij de AI-functionaliteit zelf te liggen, maar bij meegesleepte dependencies en gegenereerde code die veel meer meebrengen dan je zou verwachten van een simpele API-client. Het stuk ontleedt precies welke pakketten en patronen verantwoordelijk zijn voor de opgeblazen omvang, en laat zien hoe je met tools als Go's eigen build-analyse de boosdoeners kunt opsporen. Inspirerend omdat het een goede herinnering is dat \"even een package toevoegen\" in de praktijk grote onzichtbare kosten kan hebben, zeker bij cloud-functies of edge-deployments waar binary-grootte er echt toe doet. Wat je nodig heb je: basiskennis van Go en diens build-tooling (bijvoorbeeld go build -ldflags of tools als goweight/bloaty), en een uur om je eigen dependencies eens door te lichten. Bron: https://jo3-l.dev/posts/chonky-sdk/",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 10,
+      "final_score": 9.97,
+      "published_at": "2026-12-15T16:19:24+00:00"
+    },
+    {
+      "id": "39884e9e63e7a078",
+      "title": "RitOnchain/awesome-free-fable",
+      "summary_nl": "Een eigen codeerassistent, zonder maandelijks abonnement of API-sleutel: dat belooft awesome-free-fable. Het is een stappenplan om lokaal een gratis coding AI te draaien die gedistilleerd is uit de coderingstraces van Fable 5, met configuratie voor llama.cpp, VS Code en OpenCode. Inspirerend omdat je hiermee volledige controle krijgt over je AI-assistent en niet afhankelijk bent van externe diensten of data die de deur uitgaan. Wat je nodig hebt: een computer met voldoende rekenkracht om een lokaal taalmodel te draaien, basiskennis van de command line, en een paar uur om llama.cpp te installeren en VS Code of OpenCode te koppelen. Zie de volledige handleiding op https://github.com/RitOnchain/awesome-free-fable.",
+      "url": "https://github.com/RitOnchain/awesome-free-fable",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 10,
+      "final_score": 9.84,
+      "published_at": "2026-12-14T10:48:45+00:00"
+    },
+    {
+      "id": "500f6ac2ce6a105d",
+      "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+      "summary_nl": "Klein programma, groot statement: een Rust-ontwikkelaar bouwde DeskDive als compact alternatief voor OpenAI's Skydive, en wist de hele applicatie terug te brengen tot 16 MB. Het is een open-source tool die vergelijkbare functionaliteit belooft zonder de overhead van grotere, vaak Electron-gebaseerde desktopapplicaties, dankzij de efficiëntie van Rust als programmeertaal. Inspirerend omdat het laat zien dat je met de juiste taalkeuze en architectuur fors kunt besparen op resourcegebruik zonder in te leveren op werking. Wat je nodig heb je: basiskennis van Rust als je mee wilt bouwen of de code wilt doorgronden, en anders volstaat het om de broncode te clonen en te compileren, wat met de juiste toolchain een kwestier van minuten is. Bron: https://github.com/lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.96,
+      "published_at": "2026-12-15T14:07:37+00:00"
+    },
     {
       "id": "a10b8a8c8a6e1962",
       "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
@@ -9,7 +53,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.97,
+      "final_score": 8.86,
       "published_at": "2026-12-14T14:10:09+00:00"
     },
     {
@@ -20,8 +64,41 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.93,
+      "final_score": 8.82,
       "published_at": "2026-12-14T04:45:40+00:00"
+    },
+    {
+      "id": "cd6dcf87ed3a6893",
+      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "summary_nl": "Live data zonder gedoe: Kyber maakt van Postgres een realtime machine. Dit open-source project bouwt reactiviteit direct in de database, zodat queries automatisch worden bijgewerkt zodra onderliggende data verandert, zonder dat je zelf polling of ingewikkelde pub/sub-constructies hoeft op te zetten. De slimme vondst is dat de reactiviteit op databaseniveau zit in plaats van in de applicatielaag, wat live dashboards, collaboratieve tools of realtime notificaties een stuk eenvoudiger maakt om te bouwen. Wat je nodig hebt: een werkende Postgres-opstelling, ervaring met database-architectuur en de bereidheid om een nieuwe laag in je stack te introduceren, dus reken op een middagje verdieping voordat je het praktisch inzet. Meer details in het whitepaper op https://kybersql.com/whitepaper.",
+      "url": "https://kybersql.com/whitepaper",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.97,
+      "published_at": "2026-12-15T16:42:00+00:00"
+    },
+    {
+      "id": "15dd2ae9f3a29928",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "summary_nl": "Nubank zet de deur open voor AI-agents: de Braziliaanse digitale bank, een van de grootste ter wereld in haar soort, lanceert een MCP-server waarmee AI-assistenten rechtstreeks kunnen communiceren met bankdiensten. MCP (Model Context Protocol) is de open standaard die het mogelijk maakt dat taalmodellen op een veilige, gestructureerde manier taken uitvoeren bij externe systemen, en Nubank behoort daarmee tot de eerste grote banken die dit protocol praktisch toepast. De slimme vondst is dat klanten straks via een AI-agent bankzaken kunnen laten regelen zonder zelf door menu's te klikken, wat de stap van chatbots naar actieve digitale assistenten concreet maakt. Wat je nodig hebt: geen technische kennis als consument, maar ontwikkelaars die hiermee willen experimenteren hebben basiskennis van MCP en API-integraties nodig, met een tijdsinvestering van een paar uur om de documentatie door te nemen. Bron: https://nu-mcp.nubank.com.br/?lang=en",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.91,
+      "published_at": "2026-12-15T01:24:02+00:00"
+    },
+    {
+      "id": "ba3064d3d35bae9d",
+      "title": "LLM Memory Calculator",
+      "summary_nl": "Rekenen voordat je het risico neemt: hoeveel GPU-geheugen heeft jouw volgende LLM-project eigenlijk nodig? Sebastian Raschka's LLM Memory Calculator laat je op basis van modelarchitectuur, aantal parameters, batchgrootte en precisie (fp16, fp32, kwantisatie) inschatten hoeveel VRAM je nodig hebt voor training of inference, nog voordat je een duur cloud-instance aanzet of je lokale kaart laat vastlopen. De vondst zit in de eenvoud: in plaats van losse formules uit papers bij elkaar te zoeken, krijg je één overzichtelijke tool die de rekensommen voor je doet en meteen laat zien waar het geheugen naartoe gaat, zoals modelgewichten, optimizer states of activaties. Wat je nodig hebt: geen installatie, alleen een browser en een ruw idee van het model en de setup die je voor ogen hebt; enige bekendheid met LLM-termen als parameters en precisie helpt om de uitkomst goed te interpreteren. Bron: https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.87,
+      "published_at": "2026-12-14T16:01:18+00:00"
     },
     {
       "id": "028730c088e73438",
@@ -31,7 +108,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.96,
+      "final_score": 7.85,
       "published_at": "2026-12-14T13:04:46+00:00"
     },
     {
@@ -42,8 +119,52 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.95,
+      "final_score": 7.84,
       "published_at": "2026-12-14T10:40:24+00:00"
+    },
+    {
+      "id": "2d5558ab263fa0b6",
+      "title": "A Public Acme CA That Signs with ML-DSA – Smallstep",
+      "summary_nl": "Post-kwantumcertificaten in de praktijk: Smallstep laat zien hoe het moet\n\nSmallstep heeft een publieke ACME-certificaatautoriteit gebouwd die certificaten ondertekent met ML-DSA, de post-kwantumhandtekeningstandaard die NIST heeft vastgesteld als opvolger van RSA en ECDSA. Het bijzondere is dat deze CA gewoon via het bestaande ACME-protocol werkt, hetzelfde protocol dat Let's Encrypt gebruikt, waardoor ontwikkelaars nu concreet kunnen testen hoe hun systemen omgaan met post-kwantumcertificaten zonder hun hele certificaatketen om te hoeven bouwen. Inspirerend omdat het een abstract dreigingsbeeld (quantum computers die huidige encryptie kunnen kraken) omzet in iets tastbaars waar je vandaag al mee kunt experimenteren. Wat je nodig hebt: basiskennis van TLS/certificaten en ACME-clients zoals certbot; het testen zelf kost een paar uur, vooral om te zien of je software-stack (browsers, libraries) al overweg kan met de grotere ML-DSA-sleutels en -handtekeningen. Bron: https://pqc.step.toys/",
+      "url": "https://pqc.step.toys/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.98,
+      "published_at": "2026-12-15T19:40:08+00:00"
+    },
+    {
+      "id": "186f727486d615ea",
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "summary_nl": "CUDA zonder ROCm-installatie: AMDA vertaalt CUDA-binaries rechtstreeks naar AMD-GPU's, in een pakketje van slechts 10 MB en volledig geschreven in Rust. De tool omzeilt daarmee de omslachtige ROCm-stack, die vaak lastig te installeren en te onderhouden is, en biedt een lichtgewicht alternatief om bestaande CUDA-software ook op AMD-hardware te draaien. Inspirerend omdat het laat zien dat een kleine, gefocuste codebase soms meer doet dan een zware officiële toolchain. Wat je nodig hebt: een AMD-GPU, basiskennis van CUDA-workflows en de bereidheid om een jong, experimenteel project uit te proberen. Bron: https://github.com/cleett/amda",
+      "url": "https://github.com/cleett/amda",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.96,
+      "published_at": "2026-12-15T15:21:50+00:00"
+    },
+    {
+      "id": "494ff3fa69b1c0af",
+      "title": "Browser in the Agent API",
+      "summary_nl": "Een browser die voor je werkt, niet andersom\n\nPerplexity heeft de Comet-browser toegankelijk gemaakt via de Agent API, waardoor ontwikkelaars nu een AI-agent kunnen laten websites bezoeken, formulieren invullen en taken uitvoeren alsof er een mens achter het toetsenbord zit. De slimme vondst is dat de agent niet werkt met losse API-aanroepen per website, maar met een echte browseromgeving die inlogsessies, cookies en interactieve elementen net zo behandelt als een mens dat zou doen, waardoor veel meer taken op bestaande websites automatiseerbaar worden zonder dat die sites eerst een eigen API hoeven te bouwen. Wat je nodig hebt: toegang tot de Perplexity Agent API, basiskennis van API-integratie en een concreet idee van de taak die je wilt automatiseren, bijvoorbeeld het invullen van formulieren of het verzamelen van informatie van meerdere pagina's. Meer details staan op de blog van Perplexity (https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api).",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.96,
+      "published_at": "2026-12-15T15:13:59+00:00"
+    },
+    {
+      "id": "44160f617ac5c8ce",
+      "title": "walidboulanouar/freefall",
+      "summary_nl": "Freefall: praten tegen je Mac en het gebeurt gewoon\n\nFreefall is een open-source voice- en screen-agent voor macOS die zichzelf presenteert als alternatief voor OpenAI's Skydive. Je spreekt een opdracht uit, de agent interpreteert wat er op je scherm gebeurt en voert de bijbehorende acties uit, zonder dat je gebonden bent aan één specifiek taalmodel. De slimme vondst zit in die model-onafhankelijkheid: je kunt zelf kiezen welk AI-model de interpretatie en besturing voor zijn rekening neemt, wat flexibiliteit geeft die bij gesloten alternatieven ontbreekt. Wat je nodig hebt: een Mac, enige affiniteit met het installeren van open-source software via GitHub, en een API-sleutel voor het taalmodel van je keuze om de agent daadwerkelijk aan de praat te krijgen. Zie github.com/walidboulanouar/freefall voor code en documentatie.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.9,
+      "published_at": "2026-12-15T00:03:35+00:00"
     },
     {
       "id": "9a36c3e6cd022cc5",
@@ -53,7 +174,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.98,
+      "final_score": 6.87,
       "published_at": "2026-12-14T18:00:33+00:00"
     },
     {
@@ -64,19 +185,8 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.98,
+      "final_score": 6.87,
       "published_at": "2026-12-14T17:23:32+00:00"
-    },
-    {
-      "id": "fd3e64582dff6fef",
-      "title": "Recalculating How We Use WebAssembly",
-      "summary_nl": "Herdenken over WebAssembly: niet alleen voor snelheid, maar voor controle\n\nIn deze blogpost betoogt Sarah dat WebAssembly vaak verkeerd wordt ingezet als puur een performance-truc, terwijl de echte meerwaarde zit in het isoleren en voorspelbaar maken van code-uitvoering. De slimme vondst is om Wasm te zien als een manier om onbetrouwbare of herbruikbare logica veilig te laten draaien binnen strikte grenzen, los van het besturingssysteem waarop het draait. Wat je nodig hebt: basiskennis van WebAssembly en de bijbehorende toolchains (zoals Rust-naar-Wasm of Emscripten), en een paar uur om de voorbeelden in de post door te nemen en zelf te proberen. Zie https://sarah.dev/blog/recalculating-how-we-use-webassembly/ voor de volledige uitleg en context.",
-      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 7,
-      "final_score": 6.97,
-      "published_at": "2026-12-14T15:39:14+00:00"
     },
     {
       "id": "4551b398c2d6c32c",
@@ -86,8 +196,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.97,
+      "final_score": 6.87,
       "published_at": "2026-12-14T15:48:09+00:00"
+    },
+    {
+      "id": "fd3e64582dff6fef",
+      "title": "Recalculating How We Use WebAssembly",
+      "summary_nl": "Herdenken over WebAssembly: niet alleen voor snelheid, maar voor controle\n\nIn deze blogpost betoogt Sarah dat WebAssembly vaak verkeerd wordt ingezet als puur een performance-truc, terwijl de echte meerwaarde zit in het isoleren en voorspelbaar maken van code-uitvoering. De slimme vondst is om Wasm te zien als een manier om onbetrouwbare of herbruikbare logica veilig te laten draaien binnen strikte grenzen, los van het besturingssysteem waarop het draait. Wat je nodig hebt: basiskennis van WebAssembly en de bijbehorende toolchains (zoals Rust-naar-Wasm of Emscripten), en een paar uur om de voorbeelden in de post door te nemen en zelf te proberen. Zie https://sarah.dev/blog/recalculating-how-we-use-webassembly/ voor de volledige uitleg en context.",
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.86,
+      "published_at": "2026-12-14T15:39:14+00:00"
     },
     {
       "id": "b226f23f9be6d921",
@@ -97,7 +218,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.97,
+      "final_score": 6.86,
       "published_at": "2026-12-14T13:59:18+00:00"
     },
     {
@@ -108,7 +229,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.97,
+      "final_score": 6.86,
       "published_at": "2026-12-14T14:02:47+00:00"
     },
     {
@@ -119,8 +240,41 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.82,
+      "final_score": 6.71,
       "published_at": "2026-12-13T03:00:55+00:00"
+    },
+    {
+      "id": "01d3261e1aeab97f",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "summary_nl": "Dedalus Machines: elastisch cloud-rekenwerk zoals het ooit bedoeld was\n\nDeze Show HN-post introduceert Dedalus Machines, een project dat de \"Elastic\" in EC2 weer serieus wil nemen door compute-instances razendsnel te laten opstarten en afschalen in plaats van de trage, logge VM's die we nu gewend zijn. De makers pakken dit waarschijnlijk aan met lichtgewicht virtualisatie of microVM-technieken, zodat je binnen seconden rekenkracht krijgt zonder te betalen voor stilstaande machines. Inspirerend omdat het laat zien dat je gevestigde cloudconcepten kunt he",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.96,
+      "published_at": "2026-12-15T15:10:39+00:00"
+    },
+    {
+      "id": "7c6d1311db6bdaed",
+      "title": "Vitals MCP: Your Coding Agent Can Check Your Pulse, With Your Consent",
+      "summary_nl": "Je hartslag als debugdata: Vitals MCP laat je coding agent meekijken met je lichaam. Dit project, ingezonden voor de Presage SmartSpectra SDK challenge, is een MCP-server die via de webcam pols, ademhaling, hartslagvariabiliteit, knipperfrequentie en gezichtsuitdrukkingen afleest, maar pas nadat de gebruiker expliciet toestemming heeft gegeven om de camera aan te zetten. De slimme vondst zit in de verwerking: de server berekent zelf alle tellingen en gemiddelden, zodat de AI-agent concrete cijfers citeert in plaats van ze te verzinnen of te interpreteren. Inspirerend omdat het laat zien hoe MCP niet alleen tekst en code kan koppelen aan een agent, maar ook live biometrische data, met respect voor consent als ingebouwd ontwerpprincipe. Wat je nodig heeft: een webcam, basiskennis van MCP-servers opzetten, en de Presage SmartSpectra SDK; een middagje experimenteren volstaat om het aan de praat te krijgen (bron: https://dev.to/xbill/vitals-mcp-your-coding-agent-can-check-your-pulse-with-your-consent-9nn).",
+      "url": "https://dev.to/xbill/vitals-mcp-your-coding-agent-can-check-your-pulse-with-your-consent-9nn",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.91,
+      "published_at": "2026-12-15T02:43:15+00:00"
+    },
+    {
+      "id": "d753bf71acade803",
+      "title": "saadkamal/opensky",
+      "summary_nl": "Je desktop bedienen met je stem, zonder dat een grote techpartij meeluistert: dat is de belofte van Opensky. Het is een experimenteel open-source project van ontwikkelaar saadkamal, bedoeld als alternatief voor OpenAI Skydive, waarmee je macOS, Windows en Linux kunt aansturen via spraak of tekst. Opvallend is dat de maker het zelf bouwde met GPT-6.3 Astra in Codex, wat laat zien hoe ver AI-ondersteunde ontwikkeling inmiddels reikt voor individuele developers. Wat je nodig hebt: basiskennis van het installeren van software vanaf GitHub, wat geduld omdat het nog experimenteel is, en een dag om ermee te experimenteren (bron: https://github.com/saadkamal/opensky).",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.89,
+      "published_at": "2026-12-14T22:23:08+00:00"
     },
     {
       "id": "e4fc83576ffb85d5",
@@ -130,7 +284,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.99,
+      "final_score": 5.88,
       "published_at": "2026-12-14T18:45:56+00:00"
     },
     {
@@ -141,7 +295,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.98,
+      "final_score": 5.87,
       "published_at": "2026-12-14T17:25:06+00:00"
     },
     {
@@ -152,7 +306,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.97,
+      "final_score": 5.87,
       "published_at": "2026-12-14T15:50:47+00:00"
     },
     {
@@ -163,7 +317,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.97,
+      "final_score": 5.86,
       "published_at": "2026-12-14T14:47:50+00:00"
     },
     {
@@ -174,8 +328,63 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.96,
+      "final_score": 5.85,
       "published_at": "2026-12-14T13:06:50+00:00"
+    },
+    {
+      "id": "86cbe07bc1d61071",
+      "title": "The 8 Claude Code mods I'm using right now",
+      "summary_nl": "Acht uitbreidingen die Claude Code echt bruikbaar maken\n\nWie dagelijks met Claude Code werkt, loopt al snel tegen de beperkingen van de standaardinstellingen aan, en deze auteur deelt de acht modificaties die bij hem dagelijks in gebruik zijn, zelfs met twee 49-inch monitoren boven elkaar. Het gaat om een verzameling praktische aanpassingen, van custom commands tot workflow-tweaks, die zijn ontstaan uit puur gebruiksgemak tijdens intensief programmeerwerk. Inspirerend omdat het laat zien hoe je een AI-codeertool stap voor stap naar je eigen werkproces toe kunt buigen, in plaats van de tool te laten dicteren hoe je werkt. Wat je nodig heb je: actieve ervaring met Claude Code, basiskennis van command-line configuratie, en een uur of wat om de mods door te nemen en te testen in je eigen setup. Bron: https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+      "url": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.85,
+      "published_at": "2026-12-14T12:55:19+00:00"
+    },
+    {
+      "id": "b56d6877563cbbc3",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary_nl": "Van muziekgenerator naar muzikale sparringpartner: Google DeepMind presenteert Lyria 4, de nieuwste versie van hun AI-muziekmodel. Waar eerdere versies vooral complete tracks op basis van een prompt produceerden, is Lyria 4 nadrukkelijk gebouwd voor co-productie: je kunt tussentijds bijsturen op stijl, instrumentatie of structuur, zodat het model meer een samenwerkingspartner wordt dan een eenmalige generator. Inspirerend omdat het laat zien hoe generatieve AI verschuift van \"druk op de knop en klaar\" naar een iteratief creatief proces waarin mens en model samen schaven aan het eindresultaat. Wat je nodig heeft: geen muzikale vooropleiding, wel wat geduld om met prompts en tussentijdse aanpassingen te experimenteren; toegang via de kanalen die Google voor Lyria beschikbaar stelt.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.98,
+      "published_at": "2026-12-15T18:36:08+00:00"
+    },
+    {
+      "id": "9f09ffaf35eea693",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "summary_nl": "Geheugen dat meegroeit met je gesprek: HarnessKG pakt een hardnekkig probleem bij LLM's aan, namelijk dat context na verloop van tijd verwatert of te groot wordt om bruikbaar te blijven. Het systeem gebruikt een hypergraph, een netwerkstructuur waarin verbindingen niet alleen tussen twee punten maar tussen meerdere concepten tegelijk kunnen bestaan, om informatie dynamisch te koppelen en bij te werken naarmate een interactie vordert. Inspirerend omdat het laat zien hoe je voorbij simpele chatgeschiedenis kunt denken en in plaats daarvan een levend kennisnetwerk opbouwt dat relevante verbanden onthoudt en irrelevante ruis afbouwt. Wat je nodig hebt: ervaring met LLM-architecturen en graafstructuren, en de bereidhe",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.96,
+      "published_at": "2026-12-15T15:44:26+00:00"
+    },
+    {
+      "id": "c457b41dfcbc5ac0",
+      "title": "A Programmable Firewall for Linux",
+      "summary_nl": "Grip op je netwerkverkeer zonder iptables-gedoe: pfw.sh is een programmeerbare firewall voor Linux waarmee je regels schrijft in een overzichtelijke, scriptbare taal in plaats van de cryptische syntax van iptables of nftables. Het idee is dat je firewall-logica net zo behandelt als gewone code: leesbaar, versioneerbaar en makkelijk aan te passen wanneer je infrastructuur verandert. Inspirerend omdat het laat zien hoe je een notoir ondoorzichtig stukje systeembeheer toegankelijker kunt maken zonder functionaliteit in te leveren. Wat je nodig hebt: een Linux-systeem met root-rechten, basiskennis van netwerkbeveiliging en firewallconcepten, en een uur of wat om de syntax en voorbeelden door te nemen (bron: https://pfw.sh/).",
+      "url": "https://pfw.sh/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.96,
+      "published_at": "2026-12-15T14:53:59+00:00"
+    },
+    {
+      "id": "3acaee064f26dab6",
+      "title": "Principles of Loop Engineering",
+      "summary_nl": "Loop Engineering: de kunst van herhalen die werkt\n\nDit stuk introduceert \"loop engineering\" als discipline: het doordacht ontwerpen van iteratieve cycli waarin je werk herhaalt, test en bijstelt, bijvoorbeeld bij het bouwen met AI-agents of in softwareontwikkeling. De auteur destilleert een aantal principes die bepalen of zo'n loop productief blijft of juist vastloopt in ruis en herhaling zonder voortgang. Inspirerend omdat het een abstract maar herkenbaar probleem (iteratief werken) concreet maakt met heldere vuistregels in plaats van vage adviezen. Wat je nodig hebt: ervaring met iteratieve workflows (coderen, AI-promptontwerp of procesverbetering) en een avond om de principes te doorgronden en toe te passen op je eigen werk. Bron: https://jonathannen.com/principles-of-loop-engineering/",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.95,
+      "published_at": "2026-12-15T11:35:41+00:00"
     },
     {
       "id": "706c871b252b9b07",
@@ -185,7 +394,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 5.0,
+      "final_score": 4.89,
       "published_at": "2026-12-14T20:43:21+00:00"
     },
     {
@@ -196,7 +405,7 @@
       "source": "rss:openai_news",
       "category": "ai_release",
       "score": 5,
-      "final_score": 4.98,
+      "final_score": 4.87,
       "published_at": "2026-12-14T18:00:00+00:00"
     },
     {
@@ -207,7 +416,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.97,
+      "final_score": 4.86,
       "published_at": "2026-12-14T15:00:00+00:00"
     },
     {
@@ -218,7 +427,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.97,
+      "final_score": 4.86,
       "published_at": "2026-12-14T14:04:36+00:00"
     },
     {
@@ -229,7 +438,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.97,
+      "final_score": 4.86,
       "published_at": "2026-12-14T14:00:42+00:00"
     },
     {
@@ -240,8 +449,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.96,
+      "final_score": 4.85,
       "published_at": "2026-12-14T12:20:10+00:00"
+    },
+    {
+      "id": "0537d719df320d35",
+      "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+      "summary_nl": "Vouwblaadjes die tot leven komen: deze tool toont uitslagen van veelvlakken die je met de muis kunt verslepen en daadwerkelijk kunt opvouwen tot 3D-vormen, puur in SVG en JavaScript. De maker heeft de wiskunde achter het netjes plaatsen en vouwen van polygonen opgelost zodat je bijvoorbeeld een cuboctaëder ziet overgaan van platte vorm naar volledig vouwbaar object, direct in de browser zonder plugins. Inspirerend omdat het een abstract wiskundig concept tastbaar en speels maakt, precies het soort project dat laat zien hoeveel plezier er nog zit in klassieke geometrie als je het net iets anders aanpakt. Wat je nodig hebt: geen installatie, alleen een browser; voor wie de code wil bekijken of aanpassen is basiskennis van SVG en JavaScript voldoende. Zie https://erdos.dev/polyhedra/#cuboctahedron",
+      "url": "https://erdos.dev/polyhedra/#cuboctahedron",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.85,
+      "published_at": "2026-12-14T11:12:09+00:00"
     },
     {
       "id": "3548d7f6cf97dad9",
@@ -251,7 +471,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.53,
+      "final_score": 3.42,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
@@ -262,7 +482,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.41,
+      "final_score": 3.3,
       "published_at": "2026-09-19T23:08:24+00:00"
     }
   ]
