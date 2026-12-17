@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-16T15:43:32.197795+00:00",
+  "generated_at": "2026-12-17T10:52:11.397742+00:00",
   "items": [
+    {
+      "id": "e2dbf49a37118aa3",
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "summary_nl": "Drie speelgoedmodellen die laten zien wat er écht gebeurt binnen een transformer. LoomNano bevat drie minimalistische transformer-implementaties die je vanaf nul kunt trainen, zonder de complexiteit van productieklare frameworks als PyTorch Lightning of Hugging Face eromheen. Het idee is dat je door de architectuur zelf op te bouwen en te trainen, echt begrijpt hoe attention, embeddings en de trainingsloop samenwerken, in plaats van alleen bestaande modellen te finetunen. Wat je nodig hebt: basiskennis van Python en lineaire algebra, een beetje ervaring met PyTorch of een vergelijkbare library, en een paar uur per model om de code door te nemen en te draaien; een GPU is handig maar niet strikt noodzakelijk gezien de kleine schaal. Zie de broncode op https://github.com/kaicianflone/LoomNano.",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 11,
+      "final_score": 10.93,
+      "published_at": "2026-12-16T17:40:07+00:00"
+    },
     {
       "id": "cad4f5fcfae54223",
       "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
@@ -9,8 +20,30 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.89,
+      "final_score": 10.81,
       "published_at": "2026-12-15T13:09:15+00:00"
+    },
+    {
+      "id": "0d340f4cbf19be2c",
+      "title": "I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. 🏰",
+      "summary_nl": "Een AI-agent die moet overleven in een pixel-art kerker, waarbij elke actie letterlijk tokens kost: dat is het experiment waarmee deze ontwikkelaar liet zien wat er gebeurt als een taalmodel met een hard budget moet rondkomen. Door monitoring met Sentry kwam een verborgen geheugenlek aan het licht, waarna het tokengebruik met 31,6 procent omlaag ging, en bleek bovendien dat prompt-caching niet altijd de voordelen oplevert die je zou verwachten. Inspirerend omdat het abstracte begrip \"tokenkosten\" concreet en speels maakbaar maakt, en meteen laat zien hoe debugging-tools als Sentry ook bruikbaar zijn voor het doorgronden van AI-agentgedrag. Wat je nodig hebt: basiskennis van werken met AI-agents en prompts, ervaring met een monitoringtool zoals Sentry, en een paar uur om zelf te experimenteren met budgettering en logging. Bron: https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7",
+      "url": "https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 10,
+      "final_score": 9.95,
+      "published_at": "2026-12-16T22:33:43+00:00"
+    },
+    {
+      "id": "23a02bb2f5d39d58",
+      "title": "TiElixir/blender-anything",
+      "summary_nl": "Blender, maar dan zonder gokwerk: film je ruimte, krijg het terug op schaal\n\nTiElixir/blender-anything is een agent skill die een telefoonopname van een ruimte omzet in een Blender-scene op werkelijke grootte. Het slimme zit in de aanpak: het systeem meet eerst daadwerkelijk af en plakt vervolgens labels op alles wat het moet inschatten, zodat je altijd weet wat gemeten is en wat een aanname is. Dat onderscheid tussen harde data en educated guess is precies wat dit soort tools vaak mist, en maakt het bruikbaar voor serieus werk zoals interieurontwerp of ruimtelijke planning in plaats van alleen een leuke demo. Wat je nodig hebt: een telefoon om op te nemen, Blender geïnstalleerd, en voldoende technische affiniteit om een agent skill te configureren en te koppelen. Zie github.com/TiElixir/blender-anything voor de broncode en documentatie.",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 10,
+      "final_score": 9.91,
+      "published_at": "2026-12-16T12:56:18+00:00"
     },
     {
       "id": "089a033dc6dd18cc",
@@ -20,7 +53,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.95,
+      "final_score": 9.87,
       "published_at": "2026-12-16T04:43:43+00:00"
     },
     {
@@ -31,7 +64,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.95,
+      "final_score": 9.87,
       "published_at": "2026-12-16T04:35:52+00:00"
     },
     {
@@ -42,7 +75,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.9,
+      "final_score": 9.82,
       "published_at": "2026-12-15T16:19:24+00:00"
     },
     {
@@ -53,7 +86,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.86,
+      "final_score": 9.79,
       "published_at": "2026-12-15T07:17:07+00:00"
     },
     {
@@ -64,8 +97,74 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.78,
+      "final_score": 9.7,
       "published_at": "2026-12-14T10:48:45+00:00"
+    },
+    {
+      "id": "1f4df1ec414b5809",
+      "title": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop",
+      "summary_nl": "Wanneer je AI-agent in productie draait, wil je niet achteraf gokken waarom de rekening plotseling door het dak gaat. Dit stuk beschrijft hoe de auteur met Sentry Agent Tracing een on-call agent doorlichtte en daarbij twee sluipende problemen blootlegde: een retry-loop die onopgemerkt bleef en een tokenverbruik dat met 99 procent explodeerde. Door de tracing laag voor laag te volgen werd zichtbaar waar de agent vastliep en zichzelf herhaalde zonder dat er een foutmelding verscheen, precies het soort bug dat normaal pas opvalt via de factuur. Inspirerend omdat het laat zien dat observability voor AI-agents geen nice-to-have is maar net zo essentieel als logging bij gewone applicaties. Wat je nodig heb je: een Sentry-account met Agent Tracing ingeschakeld, een werkende agent-pipeline om te instrumenteren, en basiskennis van tracing-concepten zoals spans en retries. Bron: https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
+      "url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.99,
+      "published_at": "2026-12-17T07:47:07+00:00"
+    },
+    {
+      "id": "4ae02245aa57ad60",
+      "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
+      "summary_nl": "Grip op je codebase zonder te betalen voor premium AI-tools. Het artikel laat zien hoe je gratis chatbots als ChatGPT of Claude toch bruikbaar maakt voor projecten met meerdere bestanden, een scenario waar deze tools standaard op vastlopen omdat ze de context tussen bestanden niet goed vasthouden. De truc zit hem in hoe je je codebase slim aanlevert en structureert, zodat de chatbot toch overzicht houdt zonder dat je hoeft te betalen voor een duurdere variant met groter contextvenster. Wat je nodig hebt: een gratis account bij een chatbot naar keuze, een beetje ervaring met het structureren van code, en een uur om de aanpak te testen op je eigen project. Bron: https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+      "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.97,
+      "published_at": "2026-12-17T04:37:23+00:00"
+    },
+    {
+      "id": "4562f75d3960fa15",
+      "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+      "summary_nl": "Je eigen AI-assistent, zonder dat je data het huis verlaten: Arden is een open-source, local-first persoonlijke agent voor Mac, gedeeld via Show HN. Het idee is dat de applicatie lokaal op je Mac draait en taken voor je uitvoert zonder dat alles naar een externe cloud wordt gestuurd, wat privacy en controle voorop zet. Inspirerend omdat het laat zien dat je niet per se afhankelijk hoeft te zijn van grote cloudgebaseerde AI-diensten om toch een bruikbare persoonlijke assistent te hebben. Wat je nodig hebt: een Mac, wat affiniteit met het installeren en configureren van open-source software, en de bereidheid om de broncode op GitHub te bekijken om te begrijpen hoe het precies werkt, zeker omdat het nog een vroege Show HN-release betreft. Bron: https://github.com/arden-hq/arden",
+      "url": "https://github.com/arden-hq/arden",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.95,
+      "published_at": "2026-12-16T22:18:39+00:00"
+    },
+    {
+      "id": "8d1e2aaeddb61190",
+      "title": "xzx34/PaperDraw",
+      "summary_nl": "Laat een AI-agent je onderzoeksfiguren tekenen: PaperDraw doet precies dat. Het is een harness waarmee agents zoals Claude Code en Codex de figuren en tabellen uit wetenschappelijke papers automatisch genereren, zonder dat je zelf met tekenprogramma's of LaTeX-code hoeft te stoeien. De slimme vondst is dat het de agent de context van een paper laat interpreteren en daar vervolgens zelf de juiste visuele output voor laat bouwen. Wat je nodig hebt: toegang tot Claude Code of Codex, basiskennis van Git om het project te clonen en draaien, en een uurtje om te experimenteren met je eigen paperteksten. Bron: https://github.com/xzx34/PaperDraw",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.95,
+      "published_at": "2026-12-16T21:50:17+00:00"
+    },
+    {
+      "id": "2800c572ac2f3a9c",
+      "title": "Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)",
+      "summary_nl": "Zoeken zonder internetverbinding, maar wel slim: Media Search laat je op betekenis in plaats van bestandsnaam door je foto's en video's spitten. De Android-app gebruikt EmbeddingGemma 2, een lichtgewicht taalmodel dat volledig op het toestel draait, om afbeeldingen om te zetten naar semantische representaties en die te matchen met je zoekopdracht in gewone taal. Alles blijft lokaal: geen cloud, geen dataverzameling, en het werkt dus ook zonder bereik. Inspirerend omdat het laat zien dat geavanceerde AI-zoekfuncties niet per se afhankelijk hoeven te zijn van serverkracht of privacygevoelige dataverzending. Wat je nodig hebt: een Android-toestel, basiskennis van het zelf compileren of installeren van een open-sourceproject (via GitHub), en voldoende opslagruimte voor het lokale model. Bron: https://github.com/sohamw03/media-search",
+      "url": "https://github.com/sohamw03/media-search",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.93,
+      "published_at": "2026-12-16T18:14:11+00:00"
+    },
+    {
+      "id": "e0af912ac5fc5730",
+      "title": "Summarizing 200 Discord Messages into One TL;DR: What Actually Works",
+      "summary_nl": "Tweehonderd berichten na de lunch, en toch binnen dertig seconden weer bij: dat is de belofte van /tldr, een Discord-bot die drukke kanalen samenvat tot een leesbare TL;DR. Het artikel laat zien hoe Volvox.Bot dit aanpakt en wat er in de praktijk wél en niet werkt bij het samenvatten van chaotische chatgesprekken met AI, zoals het omgaan met zijpaden, grapjes en meerdere gelijktijdige discussies. Inspirerend omdat het een concreet, herkenbaar probleem oplost voor iedereen die actief is in drukke Discord- of Slack-kanalen en het kaf van het koren wil scheiden zonder alles te lezen. Wat je nodig heb: geen diepe technische kennis, wel een Discord-server om de bot te testen en een half uurtje om te zien hoe de samenvattingen in jouw context uitpakken. Bron: https://dev.to/eleftheriabatsou/summarizing-200-discord-messages-into-one-tldr-what-actually-works-3050",
+      "url": "https://dev.to/eleftheriabatsou/summarizing-200-discord-messages-into-one-tldr-what-actually-works-3050",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.9,
+      "published_at": "2026-12-16T11:04:37+00:00"
     },
     {
       "id": "500f6ac2ce6a105d",
@@ -75,7 +174,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.89,
+      "final_score": 8.81,
       "published_at": "2026-12-15T14:07:37+00:00"
     },
     {
@@ -86,7 +185,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.85,
+      "final_score": 8.77,
       "published_at": "2026-12-15T02:48:19+00:00"
     },
     {
@@ -97,7 +196,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.79,
+      "final_score": 8.71,
       "published_at": "2026-12-14T14:10:09+00:00"
     },
     {
@@ -108,8 +207,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.75,
+      "final_score": 8.67,
       "published_at": "2026-12-14T04:45:40+00:00"
+    },
+    {
+      "id": "0a572194eb253719",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "summary_nl": "Een kwetsbaarheid die al jaren onder de radar vloog: elke Linux-kernel vanaf versie 4.20 blijkt vatbaar voor privilege escalation, waarmee een lokale gebruiker zich toegang tot rootrechten kan verschaffen. De bug zit diep in de kernel en is daarmee relevant voor vrijwel elk modern Linux-systeem, van servers tot embedded apparaten, ongeacht distributie. Details over de exacte aanvalsvector en een eventuele patch zijn te vinden in de oss-sec mailinglijst, waar beveiligingsonderzoekers dit soort kwetsbaarheden bespreken en coördineren. Wat je nodig hebt: basiskennis van Linux-systeembeheer om te beoordelen of je systemen risico lopen, en toegang tot je distributie se patchkanalen om tijdig te updaten zodra een fix beschikbaar is. Bron: https://seclists.org/oss-sec/2026/q4/1214",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.96,
+      "published_at": "2026-12-17T00:04:32+00:00"
     },
     {
       "id": "04524d02b78ae279",
@@ -119,8 +229,30 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 8.0,
+      "final_score": 7.92,
       "published_at": "2026-12-16T14:54:00+00:00"
+    },
+    {
+      "id": "99933177a919e62f",
+      "title": "Show HN: Helio – Low-latency game/desktop streaming over post-quantum WireGuard",
+      "summary_nl": "Je eigen cloud-gaming pc, maar dan versleuteld tegen de computers van morgen. Helio is een open-source tool waarmee je game- of desktopbeelden met lage latency streamt via een aangepaste versie van WireGuard die ook bestand is tegen post-quantum aanvallen, zodat snelheid en toekomstbestendige beveiliging samengaan in plaats van een compromis te vereisen. Inspirerend omdat het laat zien dat je niet hoeft te wachten tot quantum computers praktisch bruikbaar zijn om je netwerkverkeer daar nu al tegen te wapenen, zonder in te leveren op reactiesnelheid. Wat je nodig hebt: een machine om als server te draaien (bijvoorbeeld je gaming-pc), een client-apparaat om te streamen, en voldoende technische kennis om WireGuard-configuraties en zelfgehoste tools op te zetten; reken op een avond experimenteren om het werkend te krijgen. Bron: https://helio.mihaicristian.dev/",
+      "url": "https://helio.mihaicristian.dev/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.92,
+      "published_at": "2026-12-16T15:26:50+00:00"
+    },
+    {
+      "id": "3d8fcf42a5dd49f3",
+      "title": "Why my documenter agent starts from the diff, then checks its own draft",
+      "summary_nl": "Een documentatie-agent die eerst leest, dan pas schrijft\n\nDe meeste tools die documentatie automatiseren, vatten simpelweg een commit samen en leveren proza af. Deze aanpak draait de volgorde om: de agent begint bij de diff zelf, wacht tot QA is geslaagd, en gaat pas daarna schrijven. Vervolgens werkt hij elk document bij dat door de wijziging wordt geraakt, controleert zijn eigen concept tegen de code om feitelijke afwijkingen te vangen, en schaaft tot slot de tekst bij zodat het leesbaar blijft. Inspirerend omdat het laat zien dat betere documentatie niet draait om een slimmer taalmodel, maar om een zorgvuldiger proces met ingebouwde zelfcontrole. Wat je nodig hebt: affiniteit met CI/CD-workflows en QA-processen, en de bereidheid om te experimenteren met agent-architectuur in plaats van kant-en-klare documentatietools, bron: https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm.",
+      "url": "https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.86,
+      "published_at": "2026-12-16T00:47:17+00:00"
     },
     {
       "id": "cd6dcf87ed3a6893",
@@ -130,7 +262,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.9,
+      "final_score": 7.82,
       "published_at": "2026-12-15T16:42:00+00:00"
     },
     {
@@ -141,7 +273,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.84,
+      "final_score": 7.76,
       "published_at": "2026-12-15T01:24:02+00:00"
     },
     {
@@ -152,7 +284,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.8,
+      "final_score": 7.72,
       "published_at": "2026-12-14T16:01:18+00:00"
     },
     {
@@ -163,7 +295,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.79,
+      "final_score": 7.71,
       "published_at": "2026-12-14T13:04:46+00:00"
     },
     {
@@ -174,8 +306,74 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.78,
+      "final_score": 7.7,
       "published_at": "2026-12-14T10:40:24+00:00"
+    },
+    {
+      "id": "ac638d5326a9cc0d",
+      "title": "Show HN: Math 3.0 – Math textbooks with Lean",
+      "summary_nl": "Wiskundeboeken die zichzelf controleren: dat is het idee achter Math 3.0. Het project combineert klassieke wiskundige tekstboeken met Lean, een bewijsassistent waarmee elke stelling en elk bewijs formeel geverifieerd wordt door de computer, in plaats van dat je als lezer op goed vertrouwen aanneemt dat een bewijs klopt. Inspirerend omdat het de vaak abstracte wereld van formele verificatie toegankelijk maakt via een vertrouwd medium: het studieboek. Wat je nodig hebt: basis wiskundekennis op universitair niveau, affiniteit met programmeren of logica helpt, en de bereidheid om Lean te installeren en de syntax te leren, wat al snel enkele weken oefenen vraagt. Bron: https://math3.tamnd.com/",
+      "url": "https://math3.tamnd.com/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.99,
+      "published_at": "2026-12-17T08:01:56+00:00"
+    },
+    {
+      "id": "2786623d50990ac8",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "summary_nl": "",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.96,
+      "published_at": "2026-12-17T01:12:08+00:00"
+    },
+    {
+      "id": "8c3e034efc42cc5f",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "summary_nl": "Als 'Niet toestaan' toch gewoon toestaat: een iOS-lek in camerarechten\n\nEen beveiligingsonderzoeker ontdekte dat een app op iPhones alsnog toegang tot de camera kon krijgen, ook nadat de gebruiker expliciet op 'Don't Allow' had getikt bij de rechtenvraag. De kwetsbaarheid, gedocumenteerd als CVE-2026-86990, laat zien dat een foutje in hoe iOS permissiestatussen verwerkt en doorgeeft aan apps kan zorgen dat een geweigerde toestemming toch wordt genegeerd. Inspirerend omdat het een herinnering is dat ook grote techbedrijven met uitgebreide testprocessen fundamentele aannames over privacy-bescherming verkeerd kunnen implementeren, en dat onafhankelijk onderzoek dit soort gaten blootlegt voordat ze op grote schaal misbruikt worden. Wat je nodig hebt: geen speciale tools om het artikel te volgen, wel enige kennis",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.94,
+      "published_at": "2026-12-16T19:19:40+00:00"
+    },
+    {
+      "id": "c8c26da0c20664a3",
+      "title": "Upcoming Critical PHP Security Release",
+      "summary_nl": "Let op: er komt een kritieke beveiligingsupdate voor PHP aan, een moment om even stil te staan bij je serverbeheer. PHP publiceert periodiek security releases die kwetsbaarheden patchen in de kerntaal die miljoenen websites draait; deze aankondiging betreft zo'n aankomende kritieke patch, al is nog niet bekend welk specifiek lek wordt verholpen. Inspirerend omdat het een goede aanleiding is om je eigen update-discipline eens tegen het licht te houden, zeker als je sites of projecten op oudere PHP-versies draaien. Wat je nodig hebt: basiskennis van serverbeheer of hosting, toegang tot je PHP-configuratie (via hosting panel of command line), en een halfuurtje om na publicatie de release notes door te nemen en te plannen wanneer je update. Bron: https://www.php.net/archive/2026.php",
+      "url": "https://www.php.net/archive/2026.php",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.94,
+      "published_at": "2026-12-16T19:56:01+00:00"
+    },
+    {
+      "id": "350b77caa0bafbd7",
+      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "summary_nl": "ClickHouse praat nu ook kdb+: een nieuwe brug tussen twee werelden. Deze pull request voegt een KDB-table-engine en een bijbehorende kdb-tabelfunctie toe aan ClickHouse, waardoor je rechtstreeks vanuit ClickHouse queries kunt uitvoeren op kdb+ databases, de tijdreeksdatabase die veel gebruikt wordt in de financiële sector. De slimme vondst is dat je zo de analytische kracht en SQL-achtige interface van ClickHouse kunt combineren met bestaande kdb+-dataopslag, zonder dat je data hoeft te migreren. Inspirerend omdat dit twee gespecialiseerde databasewerelden met heel verschillende achtergronden (open-source analytics versus gesloten financiële infrastructuur) dichter bij elkaar brengt. Wat je nodig hebt: ervaring met ClickHouse en kdb+/q, en de",
+      "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.94,
+      "published_at": "2026-12-16T19:34:37+00:00"
+    },
+    {
+      "id": "2bee64f6b591aed7",
+      "title": "SDR32 – A Modern RTL-SDR Alternative",
+      "summary_nl": "Goedkope radio-ontvangst krijgt een modern alternatief: SDR32. Dit project herontwerpt het populaire RTL-SDR-concept met actuelere hardware, waarmee hobbyisten signalen kunnen ontvangen en analyseren voor toepassingen als radioamateurverkeer, luchtvaartcommunicatie of weerballonnen. De slimme vondst zit in het combineren van een modernere microcontroller met SDR-functionaliteit, wat potentieel meer rekenkracht en flexibiliteit oplevert dan de inmiddels wat gedateerde RTL-SDR-dongles. Wat je nodig hebt: basiskennis van elektronica en solderen, een microcontroller-ontwikkelomgeving, en interesse in radiotechniek; reken op een middagproject voor wie al met SDR heeft gewerkt. Meer details op https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative.",
+      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.93,
+      "published_at": "2026-12-16T17:54:12+00:00"
     },
     {
       "id": "ce4bd012a7fda554",
@@ -185,7 +383,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.98,
+      "final_score": 6.9,
       "published_at": "2026-12-16T10:19:51+00:00"
     },
     {
@@ -196,7 +394,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.97,
+      "final_score": 6.89,
       "published_at": "2026-12-16T08:37:07+00:00"
     },
     {
@@ -207,7 +405,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.94,
+      "final_score": 6.86,
       "published_at": "2026-12-16T01:42:12+00:00"
     },
     {
@@ -218,7 +416,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.93,
+      "final_score": 6.85,
       "published_at": "2026-12-15T23:47:48+00:00"
     },
     {
@@ -229,7 +427,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.92,
+      "final_score": 6.84,
       "published_at": "2026-12-15T19:40:08+00:00"
     },
     {
@@ -240,7 +438,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.9,
+      "final_score": 6.82,
       "published_at": "2026-12-15T15:21:50+00:00"
     },
     {
@@ -251,7 +449,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.9,
+      "final_score": 6.82,
       "published_at": "2026-12-15T15:13:59+00:00"
     },
     {
@@ -262,7 +460,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.83,
+      "final_score": 6.75,
       "published_at": "2026-12-15T00:03:35+00:00"
     },
     {
@@ -273,7 +471,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.81,
+      "final_score": 6.73,
       "published_at": "2026-12-14T18:00:33+00:00"
     },
     {
@@ -284,7 +482,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.81,
+      "final_score": 6.73,
       "published_at": "2026-12-14T17:23:32+00:00"
     },
     {
@@ -295,7 +493,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.8,
+      "final_score": 6.72,
       "published_at": "2026-12-14T15:48:09+00:00"
     },
     {
@@ -306,7 +504,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.8,
+      "final_score": 6.72,
       "published_at": "2026-12-14T15:39:14+00:00"
     },
     {
@@ -317,7 +515,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.79,
+      "final_score": 6.71,
       "published_at": "2026-12-14T14:02:47+00:00"
     },
     {
@@ -328,7 +526,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.79,
+      "final_score": 6.71,
       "published_at": "2026-12-14T13:59:18+00:00"
     },
     {
@@ -339,8 +537,63 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.65,
+      "final_score": 6.57,
       "published_at": "2026-12-13T03:00:55+00:00"
+    },
+    {
+      "id": "3d390c18efc3bce3",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "summary_nl": "Censuur met een politiek randje: waarom Opus 5.5 dichtklapt bij vragen over Huawei-GPU's. Op Hacker News wordt gemeld dat Anthropics Claude Opus 5.5 zijn veiligheidsfilters activeert zodra gebruikers vragen stellen over Huawei-chips of het lokaal draaien van open modellen, alsof dergelijke onderwerpen automatisch als risicovol worden bestempeld. De discussie raakt een gevoelige snaar: in hoeverre sturen Amerikaanse AI-bedrijven hun modellen om geopolitiek beladen technologie te vermijden, ook als de vraag puur technis",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.99,
+      "published_at": "2026-12-17T09:18:12+00:00"
+    },
+    {
+      "id": "bae759d1b1362378",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "summary_nl": "",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.93,
+      "published_at": "2026-12-16T18:45:47+00:00"
+    },
+    {
+      "id": "8ebf857ef3d57ad4",
+      "title": "Show HN: A relief map you can pour water on",
+      "summary_nl": "Water over de bergen: een reliëfkaart die regen simuleert\n\nOp Tactile Earth laat een maker zien hoe je een fysieke reliëfkaart van terrein kunt maken waar je letterlijk water overheen giet, zodat je ziet hoe regenval over bergen, dalen en rivieren stroomt. Het idee combineert 3D-geprinte of gefreesde hoogtekaarten met een doordachte afwatering, zodat het patroon van stroomgebieden tastbaar en zichtbaar wordt in plaats van alleen op een scherm. Inspirerend omdat het abstracte geodata omzet in iets dat je met je handen kunt begrijpen, wat vooral waardevol is voor onderwijs over waterhuishouding en landschapsvorming. Wat je nodig hebt: toegang tot een 3D-printer of CNC-frees, hoogtedata van een gebied (bijvoorbeeld via open GIS-bronnen), en wat experimenteertijd om de afwatering goed te laten werken; een middag tot een weekend, afhankelijk van de scha",
+      "url": "https://tactile.earth/cloudburst/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.93,
+      "published_at": "2026-12-16T19:01:09+00:00"
+    },
+    {
+      "id": "276c02a08aa1f760",
+      "title": "Show HN: Snowman- Local AI, running on wllama spreading through WebTorrent",
+      "summary_nl": "Sneeuwpop als AI-drager: lokale taalmodellen die zichzelf verspreiden via WebTorrent\n\nSnowman combineert wllama, een WebAssembly-poort van llama.cpp, met WebTorrent om AI-modellen rechtstreeks in de browser te laden en te delen zonder centrale server. Je bezoekt de pagina, het model wordt via peer-to-peer gedownload van andere gebruikers die het al hebben, en vervolgens draait de inferentie volledig lokaal op je eigen apparaat. Inspirerend omdat het laat zien hoe je serverkosten en censuurgevoeligheid kunt omzeilen door distributie en rekenkracht allebei naar de gebruiker te verplaatsen. Wat je nodig hebt: een moderne browser die WebAssembly en WebRTC ondersteunt, geduld tijdens het eerste model-downloaden via torrent, en geen diepgaande technische kennis om het zelf te proberen. Bron: https://adoptasnowman.vercel.app",
+      "url": "https://adoptasnowman.vercel.app",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.91,
+      "published_at": "2026-12-16T12:38:48+00:00"
+    },
+    {
+      "id": "7e7045cf7d103581",
+      "title": "naklecha/caramel-2",
+      "summary_nl": "Een stemmodel dat gewoon lokaal draait, zonder cloud of API-sleutels: dat is Caramel-2. Het project biedt een voice-model dat volledig op je eigen MacBook kan draaien, waardoor spraakverwerking of -generatie los staat van externe servers en dus privé en offline beschikbaar blijft. Inspirerend omdat het laat zien dat geavanceerde voice-AI niet per se zware clouddiensten nodig heeft, maar ook op consumentenhardware kan draaien. Wat je nodig heb: een MacBook (vermoedelijk met Apple Silicon voor optimale prestaties), basiskennis van het draaien van open source modellen via de command line, en een uur of wat om de repository te clonen en op te zetten. Meer details en de code vind je op https://github.com/naklecha/caramel-2.",
+      "url": "https://github.com/naklecha/caramel-2",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.86,
+      "published_at": "2026-12-16T01:37:29+00:00"
     },
     {
       "id": "01d3261e1aeab97f",
@@ -350,8 +603,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.9,
+      "final_score": 5.82,
       "published_at": "2026-12-15T15:10:39+00:00"
+    },
+    {
+      "id": "58f6d46b1bb7ff65",
+      "title": "os6/nocamera",
+      "summary_nl": "Kleur lezen zonder dat er één camera aan te pas komt: kan dat? Nocamera van os6 laat je de kleur bepalen van een voorwerp dat je tegen het scherm van je MacBook houdt, puur door gebruik te maken van de ingebouwde omgevingslichtsensor in plaats van de webcam. De slimme vondst zit in het combineren van verschillende schermkleuren met de sensordata, waardoor je alsnog een betrouwbare kleurmeting krijgt zonder enige camera-activiteit. Inspirerend omdat het laat zien hoe je privacygevoelige functionaliteit (zoals kleurherkenning) kunt bouwen zonder gevoelige hardware zoals een camera te gebruiken. Wat je nodig hebt: een MacBook met omgev",
+      "url": "https://github.com/os6/nocamera",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.81,
+      "published_at": "2026-12-15T13:41:54+00:00"
     },
     {
       "id": "7c6d1311db6bdaed",
@@ -361,7 +625,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.85,
+      "final_score": 5.77,
       "published_at": "2026-12-15T02:43:15+00:00"
     },
     {
@@ -372,7 +636,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.83,
+      "final_score": 5.75,
       "published_at": "2026-12-14T22:23:08+00:00"
     },
     {
@@ -383,7 +647,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.81,
+      "final_score": 5.73,
       "published_at": "2026-12-14T18:45:56+00:00"
     },
     {
@@ -394,7 +658,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.81,
+      "final_score": 5.73,
       "published_at": "2026-12-14T17:25:06+00:00"
     },
     {
@@ -405,7 +669,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.8,
+      "final_score": 5.72,
       "published_at": "2026-12-14T15:50:47+00:00"
     },
     {
@@ -416,7 +680,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.8,
+      "final_score": 5.72,
       "published_at": "2026-12-14T14:47:50+00:00"
     },
     {
@@ -427,7 +691,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.79,
+      "final_score": 5.71,
       "published_at": "2026-12-14T13:06:50+00:00"
     },
     {
@@ -438,8 +702,52 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.79,
+      "final_score": 5.71,
       "published_at": "2026-12-14T12:55:19+00:00"
+    },
+    {
+      "id": "82c960500bae17b2",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "summary_nl": "Gemini Live 1 en Gemini Live Duplex 1: Google's volgende stap in spraak-AI die écht meeluistert\n\nGoogle introduceert twee nieuwe modellen die voortbouwen op zijn Live-technologie voor realtime gesprekken met AI. Gemini Live 1 richt zich op vloeiende, onderbreekbare spraakinteractie, terwijl Gemini Live Duplex 1 de bekende Duplex-aanpak combineert met Gemini's taalbegrip, waardoor de AI nam",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.94,
+      "published_at": "2026-12-16T20:07:25+00:00"
+    },
+    {
+      "id": "b96f1bd055bbb07c",
+      "title": "Show HN: ColoTycoon – build and run a hosting datacenter in the browser",
+      "summary_nl": "Een datacenter runnen zonder dat je stroomrekening er echt onder lijdt\n\nColoTycoon is een browsergame waarin je een hostingbedrijf opbouwt: je zet servers neer, regelt koeling en stroom, en probeert klanten tevreden te houden terwijl je bedrijf groeit. Het idee komt duidelijk voort uit ervaring in de hostingwereld, want de details rond capaciteit, uptime en kosten voelen herkenbaar echt aan voor wie ooit zelf infrastructuur heeft beheerd. Wat je nodig hebt: een browser en een half uurtje nieuwsgierigheid, verder geen installatie of voorkennis. Zie https://colotycoon.com voor de link naar het Show HN-bericht.",
+      "url": "https://colotycoon.com",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.92,
+      "published_at": "2026-12-16T14:40:51+00:00"
+    },
+    {
+      "id": "7a61aea33387e604",
+      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+      "summary_nl": "Twintig keer testen voordat je een AI-agent vertrouwt: wat levert dat op? Deze devto-bijdrage beschrijft hoe de auteur de researcher-, judge- en content builder-agents uit Google's multi-agent codelab evalueert met adk eval, waarbij elke testcase twintig keer wordt gedraaid op google-adk 2.16.1. Het slimme zit in de aanpak: alle tellingen worden in code berekend en elke slagingspercentage krijgt een 95%-betrouwbaarheidsinterval, zodat je niet afgaat op één toevallige run maar op statistisch onderbouwde resultaten. Wat je nodig hebt: ervaring met Google's Agent Development Kit (ADK), basiskennis van statistiek voor het interpreteren van betrouwbaarheidsintervallen, en tijd om evalsets op te zetten en herhaalde testruns te analyseren. Bron: https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid",
+      "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.92,
+      "published_at": "2026-12-16T15:30:02+00:00"
+    },
+    {
+      "id": "ea06e13c45f3bd55",
+      "title": "SirilLM/siri-llm",
+      "summary_nl": "Siri krijgt een eigen brein: deze tool laat je de standaard vraag-en-antwoordfunctie en beeldgeneratie van Apple's Siri vervangen door een large language model naar keuze. Het project haakt in op Siri's bestaande interface, maar stuurt verzoeken onder de hood door naar je eigen model, zodat je niet langer afhankelijk bent van Apple's eigen antwoorden of Image Playground. Inspirerend omdat het laat zien hoe je gesloten systeemfuncties kunt openbreken en vervangen door open alternatieven, zonder de vertrouwde gebruikerservaring te verliezen. Wat je nodig hebt: een Mac of iOS-apparaat, basiskennis van het koppelen van API's of lokale modellen, en enige tijd om de installatie en configuratie uit te voeren, zoals beschreven op https://github.com/SirilLM/siri-llm.",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.91,
+      "published_at": "2026-12-16T14:01:50+00:00"
     },
     {
       "id": "11a94563aec9dbf1",
@@ -449,7 +757,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.98,
+      "final_score": 4.9,
       "published_at": "2026-12-16T10:14:21+00:00"
     },
     {
@@ -460,7 +768,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.92,
+      "final_score": 4.84,
       "published_at": "2026-12-15T20:18:04+00:00"
     },
     {
@@ -471,7 +779,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.91,
+      "final_score": 4.83,
       "published_at": "2026-12-15T18:36:08+00:00"
     },
     {
@@ -482,7 +790,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.9,
+      "final_score": 4.82,
       "published_at": "2026-12-15T15:44:26+00:00"
     },
     {
@@ -493,7 +801,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.9,
+      "final_score": 4.82,
       "published_at": "2026-12-15T14:53:59+00:00"
     },
     {
@@ -504,7 +812,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.88,
+      "final_score": 4.8,
       "published_at": "2026-12-15T11:35:41+00:00"
     },
     {
@@ -515,7 +823,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.82,
+      "final_score": 4.74,
       "published_at": "2026-12-14T20:43:21+00:00"
     },
     {
@@ -526,7 +834,7 @@
       "source": "rss:openai_news",
       "category": "ai_release",
       "score": 5,
-      "final_score": 4.81,
+      "final_score": 4.73,
       "published_at": "2026-12-14T18:00:00+00:00"
     },
     {
@@ -537,7 +845,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.8,
+      "final_score": 4.72,
       "published_at": "2026-12-14T15:00:00+00:00"
     },
     {
@@ -548,7 +856,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.79,
+      "final_score": 4.71,
       "published_at": "2026-12-14T14:04:36+00:00"
     },
     {
@@ -559,7 +867,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.79,
+      "final_score": 4.71,
       "published_at": "2026-12-14T14:00:42+00:00"
     },
     {
@@ -570,7 +878,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.79,
+      "final_score": 4.71,
       "published_at": "2026-12-14T12:20:10+00:00"
     },
     {
@@ -581,7 +889,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.78,
+      "final_score": 4.7,
       "published_at": "2026-12-14T11:12:09+00:00"
     },
     {
@@ -592,7 +900,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.35,
+      "final_score": 3.27,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
@@ -603,7 +911,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.23,
+      "final_score": 3.15,
       "published_at": "2026-09-19T23:08:24+00:00"
     }
   ]
