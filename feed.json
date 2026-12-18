@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:26:15.851189+00:00",
+  "generated_at": "2026-12-18T10:53:37.976391+00:00",
   "items": [
     {
       "id": "e2dbf49a37118aa3",
@@ -53,7 +53,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.78,
+      "final_score": 9.77,
       "published_at": "2026-12-16T04:43:43+00:00"
     },
     {
@@ -64,7 +64,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.78,
+      "final_score": 9.77,
       "published_at": "2026-12-16T04:35:52+00:00"
     },
     {
@@ -86,7 +86,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.69,
+      "final_score": 9.68,
       "published_at": "2026-12-15T07:17:07+00:00"
     },
     {
@@ -108,7 +108,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.99,
+      "final_score": 8.98,
       "published_at": "2026-12-18T07:13:02+00:00"
     },
     {
@@ -174,7 +174,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.88,
+      "final_score": 8.87,
       "published_at": "2026-12-17T04:37:23+00:00"
     },
     {
@@ -229,7 +229,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.72,
+      "final_score": 8.71,
       "published_at": "2026-12-15T14:07:37+00:00"
     },
     {
@@ -251,7 +251,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.62,
+      "final_score": 8.61,
       "published_at": "2026-12-14T14:10:09+00:00"
     },
     {
@@ -262,7 +262,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.58,
+      "final_score": 8.57,
       "published_at": "2026-12-14T04:45:40+00:00"
     },
     {
@@ -284,7 +284,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.94,
+      "final_score": 7.93,
       "published_at": "2026-12-17T19:02:31+00:00"
     },
     {
@@ -332,17 +332,6 @@
       "published_at": "2026-12-17T13:15:00+00:00"
     },
     {
-      "id": "2a26ba02543d4e69",
-      "title": "web-casa/divemakeup",
-      "summary_nl": "Een kleine assistent die meekijkt op je scherm zonder zich ermee te bemoeien: divemakeup. Dit is een open-source Go-applicatie van amper 30 MB, bedoeld als alternatief voor OpenAI Skydive, die draait op macOS 14+, Windows en Linux. Het biedt real-time spraakinteractie en click-through annotaties op je scherm, waarbij het systeem standaard read-only is, zodat er niets wijzigt zonder jouw toestemming. Je kunt zelf kiezen welk taalmodel eronder zit via BYOK (Qwen, Gemini Live, OpenAI of Ollama) en het werkt samen met MCP voor uitbreidbaarheid. Wat je nodig hebt: basiskennis van het installeren van command-line tools, een API-key van een van de ondersteunde modellen, en een halfuurtje om het te configureren naar eigen werkproces. Bron: https://github.com/web-casa/divemakeup",
-      "url": "https://github.com/web-casa/divemakeup",
-      "source": "github",
-      "category": "ai_usecase",
-      "score": 8,
-      "final_score": 7.88,
-      "published_at": "2026-12-17T04:27:51+00:00"
-    },
-    {
       "id": "0085abd4a4a168ba",
       "title": "jd-opensource/AnyDive",
       "summary_nl": "Diep duiken in apparaten die naar je luisteren: AnyDive van Joy Future Academy (onderdeel van JD) is een open-source framework waarmee je met je stem computers, telefoons en zelfs robots kunt aansturen, en dat in real-time en onderbreekbaar. Het bijzondere zit in die onderbreekbaarheid: je kunt een lopende actie zomaar stilleggen met een nieuwe spraakopdracht, wat deze \"Anything-Use Agent\"-aanpak praktischer maakt dan starre, lineaire voice-control systemen. Inspirerend omdat het laat zien hoe spraakbesturing zich ontwikkelt van simpele commando's naar een vloeiende, onderbreekbare dialoog met je apparaten. Wat je nodig hebt: ervaring met Python en agent-frameworks, affiniteit met voice-AI en robotica, en tijd om de documentatie en voorbeeldintegraties door te nemen voordat je het op eigen hardware aansluit. Bron: https://github.com/jd-opensource/AnyDive",
@@ -354,6 +343,17 @@
       "published_at": "2026-12-17T05:47:05+00:00"
     },
     {
+      "id": "2a26ba02543d4e69",
+      "title": "web-casa/divemakeup",
+      "summary_nl": "Een kleine assistent die meekijkt op je scherm zonder zich ermee te bemoeien: divemakeup. Dit is een open-source Go-applicatie van amper 30 MB, bedoeld als alternatief voor OpenAI Skydive, die draait op macOS 14+, Windows en Linux. Het biedt real-time spraakinteractie en click-through annotaties op je scherm, waarbij het systeem standaard read-only is, zodat er niets wijzigt zonder jouw toestemming. Je kunt zelf kiezen welk taalmodel eronder zit via BYOK (Qwen, Gemini Live, OpenAI of Ollama) en het werkt samen met MCP voor uitbreidbaarheid. Wat je nodig hebt: basiskennis van het installeren van command-line tools, een API-key van een van de ondersteunde modellen, en een halfuurtje om het te configureren naar eigen werkproces. Bron: https://github.com/web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.87,
+      "published_at": "2026-12-17T04:27:51+00:00"
+    },
+    {
       "id": "0a572194eb253719",
       "title": "Linux privilege escalation on every kernel from v4.20",
       "summary_nl": "Een kwetsbaarheid die al jaren onder de radar vloog: elke Linux-kernel vanaf versie 4.20 blijkt vatbaar voor privilege escalation, waarmee een lokale gebruiker zich toegang tot rootrechten kan verschaffen. De bug zit diep in de kernel en is daarmee relevant voor vrijwel elk modern Linux-systeem, van servers tot embedded apparaten, ongeacht distributie. Details over de exacte aanvalsvector en een eventuele patch zijn te vinden in de oss-sec mailinglijst, waar beveiligingsonderzoekers dit soort kwetsbaarheden bespreken en coördineren. Wat je nodig hebt: basiskennis van Linux-systeembeheer om te beoordelen of je systemen risico lopen, en toegang tot je distributie se patchkanalen om tijdig te updaten zodra een fix beschikbaar is. Bron: https://seclists.org/oss-sec/2026/q4/1214",
@@ -361,7 +361,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.86,
+      "final_score": 7.85,
       "published_at": "2026-12-17T00:04:32+00:00"
     },
     {
@@ -383,7 +383,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.83,
+      "final_score": 7.82,
       "published_at": "2026-12-16T16:47:29+00:00"
     },
     {
@@ -449,7 +449,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.73,
+      "final_score": 7.72,
       "published_at": "2026-12-15T16:42:00+00:00"
     },
     {
@@ -636,7 +636,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.76,
+      "final_score": 6.75,
       "published_at": "2026-12-15T23:47:48+00:00"
     },
     {
@@ -680,7 +680,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.66,
+      "final_score": 6.65,
       "published_at": "2026-12-15T00:03:35+00:00"
     },
     {
@@ -735,7 +735,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.62,
+      "final_score": 6.61,
       "published_at": "2026-12-14T14:02:47+00:00"
     },
     {
@@ -801,7 +801,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.92,
+      "final_score": 5.91,
       "published_at": "2026-12-17T14:22:02+00:00"
     },
     {
@@ -812,7 +812,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.9,
+      "final_score": 5.89,
       "published_at": "2026-12-17T09:18:12+00:00"
     },
     {
@@ -834,7 +834,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.84,
+      "final_score": 5.83,
       "published_at": "2026-12-16T19:01:09+00:00"
     },
     {
@@ -999,7 +999,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.98,
+      "final_score": 4.97,
       "published_at": "2026-12-18T04:32:10+00:00"
     },
     {
@@ -1010,7 +1010,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.95,
+      "final_score": 4.94,
       "published_at": "2026-12-17T21:24:34+00:00"
     },
     {
@@ -1032,7 +1032,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.91,
+      "final_score": 4.9,
       "published_at": "2026-12-17T11:48:51+00:00"
     },
     {
@@ -1208,7 +1208,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.62,
+      "final_score": 4.61,
       "published_at": "2026-12-14T14:04:36+00:00"
     },
     {
@@ -1252,7 +1252,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.18,
+      "final_score": 3.17,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
