@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:21:57.368768+00:00",
+  "generated_at": "2026-12-18T10:26:15.851189+00:00",
   "items": [
     {
       "id": "e2dbf49a37118aa3",
@@ -9,7 +9,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.93,
+      "final_score": 10.83,
       "published_at": "2026-12-16T17:40:07+00:00"
     },
     {
@@ -20,7 +20,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.81,
+      "final_score": 10.71,
       "published_at": "2026-12-15T13:09:15+00:00"
     },
     {
@@ -31,7 +31,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.95,
+      "final_score": 9.85,
       "published_at": "2026-12-16T22:33:43+00:00"
     },
     {
@@ -42,7 +42,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.91,
+      "final_score": 9.81,
       "published_at": "2026-12-16T12:56:18+00:00"
     },
     {
@@ -53,7 +53,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.87,
+      "final_score": 9.78,
       "published_at": "2026-12-16T04:43:43+00:00"
     },
     {
@@ -64,7 +64,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.87,
+      "final_score": 9.78,
       "published_at": "2026-12-16T04:35:52+00:00"
     },
     {
@@ -75,7 +75,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.82,
+      "final_score": 9.72,
       "published_at": "2026-12-15T16:19:24+00:00"
     },
     {
@@ -86,7 +86,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.78,
+      "final_score": 9.69,
       "published_at": "2026-12-15T07:17:07+00:00"
     },
     {
@@ -97,8 +97,52 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.7,
+      "final_score": 9.6,
       "published_at": "2026-12-14T10:48:45+00:00"
+    },
+    {
+      "id": "ed0a6ac00e6e9dfd",
+      "title": "Pgvector in Production: What Nobody Tells You",
+      "summary_nl": "Pgvector in productie: de valkuilen die niemand vooraf noemt. Het idee klinkt simpel: pgvector toevoegen aan je bestaande PostgreSQL-database en direct vectorzoekopdrachten draaien zonder een aparte vectordatabase op te tuigen. In de praktijk blijkt dat indexkeuzes (HNSW versus IVFFlat), geheugengebruik en query-performance onder schaal flink tegenvallen als je dit niet vooraf doorgrondt, en dat is precies waar dit artikel op inzoomt. Inspirerend omdat het laat zien dat \"gewoon een extensie installeren\" niet hetzelfde is als productierijp opschalen, en dat praktijkervaring hier het verschil maakt. Wat je nodig hebt: een draaiende PostgreSQL-omgeving met pgvector, basiskennis van database-indexering en een middag om je eigen opzet tegen deze bevindingen aan te houden, bron: https://xahidex.com/blog/pgvector-in-production.",
+      "url": "https://xahidex.com/blog/pgvector-in-production",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.99,
+      "published_at": "2026-12-18T07:13:02+00:00"
+    },
+    {
+      "id": "5c32c56e01d655ce",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "summary_nl": "Orde in de chaos van AI-agents: plugins voor je DeepSeek workflow\n\nEen ontwikkelaar deelt op Hacker News een set plugins voor DeepSeek Harness (dsh), een tool waarmee je AI-coding-agents structureert via vier bouwstenen: Kanban voor taakbeheer, Handoff om werk tussen sessies of agents over te dragen, Sidecar voor ondersteunende processen naast de hoofdtaak, en YAML Workflows om herhaalbare taakreeksen vast te leggen. De vondst zit in de combinatie: in plaats van losse prompts krijg je een systeem waarin AI-agents volgens een vooraf gedefinieerde structuur werken en hun voortgang zichtbaar blijft. Inspirerend omdat het laat zien hoe je AI-agents niet als losse chatbots maar als onderdeel van een workflow met controle en overdraagbaarheid inzet. Wat je nodig heeft: ervaring met command-line tools en YAML, affiniteit met AI-agent-geor",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.95,
+      "published_at": "2026-12-17T22:30:17+00:00"
+    },
+    {
+      "id": "40ecb7ce0e0cbcdf",
+      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+      "summary_nl": "Een SQL-editor die zelf meedenkt over je data: dat is Dotplane in een notendop. Het is een tool waarin je gewoon queries schrijft, maar waar analyse en visualisatie direct ingebouwd zitten, zonder dat je resultaten naar een apart programma hoeft te slepen. De slimme vondst is dat je zo in één werkomgeving blijft hangen van vraag naar inzicht, zonder constant te wisselen tussen SQL-client, spreadsheet en BI-tool. Wat je nodig hebt: basiskennis van SQL, een dataset om mee te experimenteren, en een uur om te zien of het je workflow echt versimpelt. Bron: https://dotplane.ai/app",
+      "url": "https://dotplane.ai/app",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.95,
+      "published_at": "2026-12-17T22:45:21+00:00"
+    },
+    {
+      "id": "c0ff27db0147c4a9",
+      "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+      "summary_nl": "Kan een tweede AI-agent betere beslissingen nemen dan één? Deze dev.to-post onderzoekt of het toevoegen van een tweede Gemini-agent de triage van reisverstoringen verbetert, aan de hand van een synthetisch reisbeleid waarin een vertraging van 45 minuten wel een alert moet triggeren en 44 minuten net niet. De auteur test hoe gevoelig zo'n systeem is voor grenswaarden en of een tweede agent als controle fungeert om foutieve beslissingen bij randgevallen te voorkomen. Inspirerend omdat het een concreet, klein experiment laat zien waarmee je de betrouwbaarheid van agent-architecturen kunt toetsen voordat je ze op grotere schaal inzet. Wat je nodig hebt: toegang tot Gemini (of vergelijkbare LLM-API's), basiskennis van prompting en agent-opzetten, en een paar uur om testcases met grenswaarden te bouwen en te evalueren. Bron: https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+      "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.92,
+      "published_at": "2026-12-17T14:55:00+00:00"
     },
     {
       "id": "1f4df1ec414b5809",
@@ -108,8 +152,19 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.99,
+      "final_score": 8.89,
       "published_at": "2026-12-17T07:47:07+00:00"
+    },
+    {
+      "id": "38ecc9cd9f7ba667",
+      "title": "jonathanmuller/NoModem",
+      "summary_nl": "NoModem: een ESP32-S3 van vijf dollar die zich voordoet als LTE-telefoon\n\nStel je voor: mobiel internet zonder modemchip en zonder simkaart. Dat is precies wat NoModem laat zien, een project waarin de wifi-radio van een goedkope ESP32-S3 software-matig wordt omgebouwd tot een LTE-telefoon, compleet met SoftSIM, een echt IP-adres en werkende UDP- en TCP-sockets. Er zit ook een ontvang-alleen celscanner bij, waarmee je kunt meekijken met LTE-signalen in de omgeving zonder zelf te zenden. Wat je nodig hebt: een ESP32-S3 devboard, basiskennis van embedded C en netwerkprotocollen, en de bereidheid om met experimentele, low-level radiocode te werken (denk aan een paar avonden uitzoeken en flashen). Zie de broncode en documentatie op https://github.com/jonathanmuller/NoModem.",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.89,
+      "published_at": "2026-12-17T08:51:46+00:00"
     },
     {
       "id": "4ae02245aa57ad60",
@@ -119,7 +174,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.97,
+      "final_score": 8.88,
       "published_at": "2026-12-17T04:37:23+00:00"
     },
     {
@@ -130,7 +185,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.95,
+      "final_score": 8.85,
       "published_at": "2026-12-16T22:18:39+00:00"
     },
     {
@@ -141,7 +196,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.94,
+      "final_score": 8.85,
       "published_at": "2026-12-16T21:50:17+00:00"
     },
     {
@@ -152,7 +207,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.93,
+      "final_score": 8.83,
       "published_at": "2026-12-16T18:14:11+00:00"
     },
     {
@@ -163,7 +218,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.9,
+      "final_score": 8.8,
       "published_at": "2026-12-16T11:04:37+00:00"
     },
     {
@@ -174,7 +229,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.81,
+      "final_score": 8.72,
       "published_at": "2026-12-15T14:07:37+00:00"
     },
     {
@@ -185,7 +240,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.76,
+      "final_score": 8.67,
       "published_at": "2026-12-15T02:48:19+00:00"
     },
     {
@@ -196,7 +251,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.71,
+      "final_score": 8.62,
       "published_at": "2026-12-14T14:10:09+00:00"
     },
     {
@@ -207,8 +262,96 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.67,
+      "final_score": 8.58,
       "published_at": "2026-12-14T04:45:40+00:00"
+    },
+    {
+      "id": "048797806f15a804",
+      "title": "My first hardware project in Shenzhen",
+      "summary_nl": "Van prototype naar productie: een eerste duik in Shenzhen's hardware-ecosysteem. In dit verslag beschrijft de auteur hoe het is om voor het eerst een hardwareproject daadwerkelijk te laten maken in Shenzhen, inclusief de zoektocht naar de juiste fabrikanten, communicatie over specificaties en de praktische obstakels die je tegenkomt als nieuwkomer in die wereld. Inspirerend omdat het laat zien dat je niet per se jarenlange ervaring nodig hebt om de stap naar fysieke productie te zetten, mits je bereid bent te leren onderweg. Wat je nodig hebt: een werkend prototype of ontwerp, basiskennis van productieprocessen, en tijd om te reizen en ter plekke relaties op te bouwen met leveranciers. Bron: https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.97,
+      "published_at": "2026-12-18T03:26:32+00:00"
+    },
+    {
+      "id": "7f313bc976df277f",
+      "title": "Mojo v1.3.0",
+      "summary_nl": "Mojo groeit op: versie 1.3.0 is uit. Mojo is de programmeertaal van Modular die Python-achtige syntax combineert met de snelheid van gecompileerde talen als C of Rust, speciaal gericht op AI- en rekenintensieve workloads. Met deze release zet het project weer een stap richting volwassenheid, met de belofte dat bestaande Python-code makkelijker overgezet of versneld kan worden zonder alles opnieuw te schrijven. Inspirerend omdat het laat zien dat je niet per se tussen gebruiksgemak en performance hoeft te kiezen. Wat je nodig hebt: ervaring met Python, een paar uur om de release notes en voorbeeldcode door te nemen, en zin om te experimenteren met een taal die nog in ontwikkeling is (bron: https://mojolang.org/releases/v1.3.0/).",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.94,
+      "published_at": "2026-12-17T19:02:31+00:00"
+    },
+    {
+      "id": "a510a3146ad2bf78",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "summary_nl": "Afscheid van Electron: opencode.ai kiest voor een lichtere",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.92,
+      "published_at": "2026-12-17T15:01:06+00:00"
+    },
+    {
+      "id": "3ef15d347ea1c006",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "summary_nl": "Een agent die machine learning engineers overbodig lijkt te maken, althans op papier\n\nEen klein team heeft een AI-agent gebouwd die zelfstandig ML-experimenten opzet, traint en evalueert, en daarmee beter scoorde dan andere benaderingen op OpenAI's MLE-bench, de benchmark die meet hoe goed systemen echte machine learning taken kunnen uitvoeren. De agent doorloopt het hele proces: data verkennen, modellen kiezen, hyperparameters afstellen en resultaten interpreteren, zonder dat een mens daar voortdurend bij hoeft te sturen. Inspirerend omdat het laat zien hoe ver geautomatiseerde AI-ontwikkeling inmiddels is gevorderd, van losse code-suggesties naar agents die complete onderzoekstrajecten afleggen. Wat je nodig hebt: geen ML-kennis om het verhaal te volgen, maar als je het zelf wilt uitproberen wel wat ervaring met Python en machine learning workflows, en de bereidheid om een paar uur te investeren in het verkennen van hun platform. Bron: https://www.impulselabs.ai/",
+      "url": "https://www.impulselabs.ai/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.92,
+      "published_at": "2026-12-17T15:08:05+00:00"
+    },
+    {
+      "id": "15e8520af5cd8c4c",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "summary_nl": "Rentebesluit met uitleg: wat zeggen Lagarde en Vujčić dit keer. De ECB-president en de Kroatische centralebankpresident lichten in deze verklaring de laatste rentebeslissing toe en beantwoorden daarna vragen van journalisten over de inflatievooruitzichten en de economische risico's in de eurozone. Dit soort persconferenties geeft doorgaans het meest directe inzicht in hoe de centrale bank actuele cijfers weegt, nog voordat dat in beleidsstukken wordt vertaald. Wat je nodig hebt: geen voorkennis, wel interesse in macro-economie; de volledige verklaring en Q&A duren meestal zo'n drie kwartier, een samenvatting lezen kost een paar minuten. Bron: https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "source": "rss:ecb_press",
+      "category": "macro",
+      "score": 8,
+      "final_score": 7.91,
+      "published_at": "2026-12-17T14:00:00+00:00"
+    },
+    {
+      "id": "1c186776980674c9",
+      "title": "Monetary policy decisions",
+      "summary_nl": "Rente-nieuws van de ECB: wat betekent dit besluit voor jouw geld. De Europese Centrale Bank maakt met dit persbericht haar laatste monetaire beleidsbeslissing bekend, waarin wordt vastgelegd of de belangrijkste rentetarieven worden aangepast of ongewijzigd blijven. Dit soort besluiten bepaalt mede de kosten van lenen, de rente op spaargeld en de bredere economische richting binnen de eurozone. Inspirerend omdat het laat zien hoe één instelling met een paar zinnen de financiële werkelijkheid van miljoenen huishoudens en bedrijven kan beïnvloeden. Wat je nodig hebt: geen voorkenn",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "source": "rss:ecb_press",
+      "category": "macro",
+      "score": 8,
+      "final_score": 7.91,
+      "published_at": "2026-12-17T13:15:00+00:00"
+    },
+    {
+      "id": "2a26ba02543d4e69",
+      "title": "web-casa/divemakeup",
+      "summary_nl": "Een kleine assistent die meekijkt op je scherm zonder zich ermee te bemoeien: divemakeup. Dit is een open-source Go-applicatie van amper 30 MB, bedoeld als alternatief voor OpenAI Skydive, die draait op macOS 14+, Windows en Linux. Het biedt real-time spraakinteractie en click-through annotaties op je scherm, waarbij het systeem standaard read-only is, zodat er niets wijzigt zonder jouw toestemming. Je kunt zelf kiezen welk taalmodel eronder zit via BYOK (Qwen, Gemini Live, OpenAI of Ollama) en het werkt samen met MCP voor uitbreidbaarheid. Wat je nodig hebt: basiskennis van het installeren van command-line tools, een API-key van een van de ondersteunde modellen, en een halfuurtje om het te configureren naar eigen werkproces. Bron: https://github.com/web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.88,
+      "published_at": "2026-12-17T04:27:51+00:00"
+    },
+    {
+      "id": "0085abd4a4a168ba",
+      "title": "jd-opensource/AnyDive",
+      "summary_nl": "Diep duiken in apparaten die naar je luisteren: AnyDive van Joy Future Academy (onderdeel van JD) is een open-source framework waarmee je met je stem computers, telefoons en zelfs robots kunt aansturen, en dat in real-time en onderbreekbaar. Het bijzondere zit in die onderbreekbaarheid: je kunt een lopende actie zomaar stilleggen met een nieuwe spraakopdracht, wat deze \"Anything-Use Agent\"-aanpak praktischer maakt dan starre, lineaire voice-control systemen. Inspirerend omdat het laat zien hoe spraakbesturing zich ontwikkelt van simpele commando's naar een vloeiende, onderbreekbare dialoog met je apparaten. Wat je nodig hebt: ervaring met Python en agent-frameworks, affiniteit met voice-AI en robotica, en tijd om de documentatie en voorbeeldintegraties door te nemen voordat je het op eigen hardware aansluit. Bron: https://github.com/jd-opensource/AnyDive",
+      "url": "https://github.com/jd-opensource/AnyDive",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.88,
+      "published_at": "2026-12-17T05:47:05+00:00"
     },
     {
       "id": "0a572194eb253719",
@@ -218,8 +361,30 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.95,
+      "final_score": 7.86,
       "published_at": "2026-12-17T00:04:32+00:00"
+    },
+    {
+      "id": "6d360387e5a52d79",
+      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+      "summary_nl": "Gemini Decision 2 belooft scherpere antwoorden voor dezelfde prijs als zijn voorganger, maar is dat ook echt zo? De auteur zocht het uit met zes benchmarkruns per model op 48 gelabelde supporttickets, een latency-test van 1 tot 100 vragen, en nieuwe confidence-cutoffs om te zien waar het model twijfelt. Ook een ADK-agent werd overgezet naar Decision 2 en getest in zowel de terminal als de web-UI, om te checken of de verbeteringen ook in de praktijk standhouden. Inspirerend omdat het laat zien hoe je een modelupgrade niet op blind vertrouwen aanneemt, maar met een compacte, reproduceerbare testopzet verifieert. Wat je nodig hebt: toegang tot de Gemini Decisions API, een eigen testset met gelabelde voorbeelden, en een paar uur om benchmarks en latency-tests op te zetten en te interpreteren. Bron: https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
+      "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.85,
+      "published_at": "2026-12-16T22:04:09+00:00"
+    },
+    {
+      "id": "27b7ac3a5a20bd76",
+      "title": "Show HN: Takt – Run more coding agents without slowing down your computer",
+      "summary_nl": "Takt: meer AI-codeerassistenten tegelijk, zonder dat je laptop in de stress schiet\n\nWie tegenwoordig met meerdere AI-coding agents parallel werkt, kent het probleem: de ventilator gaat loeien en de rest van je systeem hapert. Takt pakt dit aan door slim te schakelen tussen actieve en inactieve agents, zodat rekenkracht alleen daar naartoe gaat waar nodig, in plaats van dat alles continu op volle toeren draait. Het idee is simpel maar effectief: agents die wachten op input of resultaten hoeven geen systeembronnen te verbruiken. Wat je nodig hebt: ervaring met het draaien van meerdere coding agents (bijvoorbeeld via tools als Claude Code of vergelijkbare assistenten) en een moment om Takt te installeren en te testen op je eigen workflow. Bron: https://takt.now/",
+      "url": "https://takt.now/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.83,
+      "published_at": "2026-12-16T16:47:29+00:00"
     },
     {
       "id": "99933177a919e62f",
@@ -229,7 +394,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.92,
+      "final_score": 7.82,
       "published_at": "2026-12-16T15:26:50+00:00"
     },
     {
@@ -240,8 +405,19 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.91,
+      "final_score": 7.82,
       "published_at": "2026-12-16T14:54:00+00:00"
+    },
+    {
+      "id": "4736e12329d686fe",
+      "title": "xuliang2024/lowb",
+      "summary_nl": "Wie wil weten waar een ChatGPT Plus-abonnement of Claude-toegang nu eigenlijk het goedkoopst is, kan bij lowb.cc terecht. Het project aggregeert meer dan 1.400 Chinese wederverkopers en kaartsites met ruim 39.500 productprijzen, en vergelijkt actuele laagste prijzen voor onder meer ChatGPT Plus/Pro, Claude, Gemini, Grok en Cursor, inclusief 90 dagen prijsgeschiedenis. Daarnaast houdt het de beschikbaarheid van 170+ API-doorgeefluiken (relay stations) in de gaten, en er zit een ingebouwde AI Agent CLI in om inkoop te automatiseren. Inspirerend omdat het laat zien hoe je met schaarse, versnipperde marktdata (duizenden losse verkooppunten) toch een bruikbaar overzicht en t",
+      "url": "https://github.com/xuliang2024/lowb",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.82,
+      "published_at": "2026-12-16T14:46:24+00:00"
     },
     {
       "id": "98359cc12b701d0e",
@@ -251,7 +427,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.89,
+      "final_score": 7.79,
       "published_at": "2026-12-16T08:59:17+00:00"
     },
     {
@@ -262,7 +438,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.86,
+      "final_score": 7.76,
       "published_at": "2026-12-16T00:47:17+00:00"
     },
     {
@@ -273,7 +449,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.82,
+      "final_score": 7.73,
       "published_at": "2026-12-15T16:42:00+00:00"
     },
     {
@@ -284,7 +460,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.76,
+      "final_score": 7.66,
       "published_at": "2026-12-15T01:24:02+00:00"
     },
     {
@@ -295,7 +471,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.72,
+      "final_score": 7.62,
       "published_at": "2026-12-14T16:01:18+00:00"
     },
     {
@@ -306,7 +482,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.71,
+      "final_score": 7.61,
       "published_at": "2026-12-14T13:04:46+00:00"
     },
     {
@@ -317,8 +493,41 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.7,
+      "final_score": 7.6,
       "published_at": "2026-12-14T10:40:24+00:00"
+    },
+    {
+      "id": "a214d4ba5a0e6c1b",
+      "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+      "summary_nl": "Gmail nabouwen op Cloudflare's infrastructuur: kan dat echt? Flaremail (FMail) is een webmailclient die de vertrouwde Gmail-ervaring probeert te evenaren, maar dan volledig draaiend op Cloudflare's platform, inclusief Workers en waarschijnlijk D1 of KV voor opslag. Inspirerend omdat het laat zien hoe ver je komt met Cloudflare's edge-diensten voor iets complex als e-mail, een domein dat normaal gesproken zware backend-infrastructuur vraagt. Wat je nodig hebt: ervaring met Cloudflare Workers en hun opslagopties, kennis van e-mailprotocollen als IMAP of SMTP als je het zelf wilt uitbreiden, en een paar uur om de broncode en architectuur te doorgronden. Bekijk het project via https://flaremail.app/.",
+      "url": "https://flaremail.app/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.97,
+      "published_at": "2026-12-18T04:02:07+00:00"
+    },
+    {
+      "id": "2ea3de41600aa857",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "summary_nl": "Een kwetsbaarheid in je identity-laag: niet iets om op de lange baan te schuiven. Keycloak, het veelgebruikte open source platform voor authenticatie en single sign-on, blijkt getroffen door een lek waarmee aanvallers de authenticatie kunnen omzeilen en accounts kunnen overnemen, geregistreerd als CVE-2026-127227. Wat precies de technische oorzaak is en welke versies kwetsbaar zijn, staat in de officiële NVD-registratie, maar de impact is duidelijk: ongeautoriseerde toegang tot gebruikersaccounts zonder geldige inloggegevens. Wat je nodig hebt: toegang tot je Keycloak-installatie en changelogs, basiskennis van identity- en accessmanagement,",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.94,
+      "published_at": "2026-12-17T20:44:55+00:00"
+    },
+    {
+      "id": "df5f8b9d12160ca7",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "summary_nl": "Code review voor de PR die niemand durft te reviewen\n\nWhiteboard richt zich op een herkenbaar probleem: die ene pull request van tienduizend regels die blijft liggen omdat niemand de tijd of moed vindt om hem grondig te reviewen. De tool, net gelanceerd via YC W26, probeert dat soort reviews behapbaar te maken door grote diffs te structureren en context aan te reiken, zodat een reviewer sneller snapt wat er werkelijk verandert en waarom. Wat je nodig hebt: een team dat worstelt met omvangrijke PR's en bereid is een nieuwe tool in de bestaande git-workflow te integreren, verder is geen diepgaande technische kennis vereist om te starten. Bron: https://whiteboard.build/",
+      "url": "https://whiteboard.build/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.94,
+      "published_at": "2026-12-17T19:35:30+00:00"
     },
     {
       "id": "ac638d5326a9cc0d",
@@ -328,7 +537,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.99,
+      "final_score": 6.89,
       "published_at": "2026-12-17T08:01:56+00:00"
     },
     {
@@ -339,7 +548,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.96,
+      "final_score": 6.86,
       "published_at": "2026-12-17T01:12:08+00:00"
     },
     {
@@ -350,7 +559,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.94,
+      "final_score": 6.84,
       "published_at": "2026-12-16T19:56:01+00:00"
     },
     {
@@ -361,7 +570,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.93,
+      "final_score": 6.84,
       "published_at": "2026-12-16T19:19:40+00:00"
     },
     {
@@ -372,7 +581,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.93,
+      "final_score": 6.84,
       "published_at": "2026-12-16T19:34:37+00:00"
     },
     {
@@ -383,7 +592,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.93,
+      "final_score": 6.83,
       "published_at": "2026-12-16T17:54:12+00:00"
     },
     {
@@ -394,7 +603,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.9,
+      "final_score": 6.8,
       "published_at": "2026-12-16T10:19:51+00:00"
     },
     {
@@ -405,7 +614,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.89,
+      "final_score": 6.79,
       "published_at": "2026-12-16T08:37:07+00:00"
     },
     {
@@ -416,7 +625,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.86,
+      "final_score": 6.76,
       "published_at": "2026-12-16T01:42:12+00:00"
     },
     {
@@ -427,7 +636,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.85,
+      "final_score": 6.76,
       "published_at": "2026-12-15T23:47:48+00:00"
     },
     {
@@ -438,7 +647,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.83,
+      "final_score": 6.74,
       "published_at": "2026-12-15T19:40:08+00:00"
     },
     {
@@ -449,7 +658,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.82,
+      "final_score": 6.72,
       "published_at": "2026-12-15T15:21:50+00:00"
     },
     {
@@ -460,7 +669,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.82,
+      "final_score": 6.72,
       "published_at": "2026-12-15T15:13:59+00:00"
     },
     {
@@ -471,7 +680,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.75,
+      "final_score": 6.66,
       "published_at": "2026-12-15T00:03:35+00:00"
     },
     {
@@ -482,7 +691,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.73,
+      "final_score": 6.63,
       "published_at": "2026-12-14T18:00:33+00:00"
     },
     {
@@ -493,7 +702,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.73,
+      "final_score": 6.63,
       "published_at": "2026-12-14T17:23:32+00:00"
     },
     {
@@ -504,7 +713,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.72,
+      "final_score": 6.62,
       "published_at": "2026-12-14T15:48:09+00:00"
     },
     {
@@ -515,7 +724,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.72,
+      "final_score": 6.62,
       "published_at": "2026-12-14T15:39:14+00:00"
     },
     {
@@ -526,7 +735,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.71,
+      "final_score": 6.62,
       "published_at": "2026-12-14T14:02:47+00:00"
     },
     {
@@ -537,7 +746,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.71,
+      "final_score": 6.61,
       "published_at": "2026-12-14T13:59:18+00:00"
     },
     {
@@ -548,8 +757,52 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.57,
+      "final_score": 6.47,
       "published_at": "2026-12-13T03:00:55+00:00"
+    },
+    {
+      "id": "0064c0b349cd0ee0",
+      "title": "macOS securityd hands the System keychain master key to any process",
+      "summary_nl": "Wie had gedacht dat de System keychain van macOS zo goed vergrendeld was als een kluis, moet dit toch even lezen. Onderzoeker Nicolas Seriot ontdekte dat securityd, het onderdeel dat de keychain beheert, de master key van de System keychain teruggeeft aan ieder proces dat erom vraagt, zonder noemenswaardige controle. Daardoor kan in principe elke applicatie op het systeem bij wachtwoorden en certificaten komen die daar eigenlijk veilig opgeborgen zouden moeten zitten. Inspirerend omdat het laat zien hoe een architecturale aanname, dat een key alleen voor interne processen bedoeld is, in de praktijk een zwakke plek kan zijn die jarenlang onopgemerkt blijft. Wat je nodig hebt: basiskennis van macOS-beveiliging en keychain-architectuur om de impact te begrijpen; voor eigen onderzoek is ervaring met macOS-interna en tools als dtrace of lldb handig, zie de volledige analyse op https://seriot.ch/security/macos_securityd_system.html.",
+      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.95,
+      "published_at": "2026-12-17T21:44:11+00:00"
+    },
+    {
+      "id": "d2c5683a0005f254",
+      "title": "Mistral 5 Nano and Flash",
+      "summary_nl": "Kleinere Mistral-modellen, grote ambities: Mistral lanceert met Nano en Flash twee compacte taalmodellen die snelheid en efficiëntie vooropstellen. Nano is bedoeld als lichtgewicht model voor eenvoudige taken en lokale toepassingen, terwijl Flash mikt op snelle responstijden bij iets complexere vraagstukken, zonder de rekenkracht en kosten van grote modellen. Inspirerend omdat het laat zien dat niet elk AI-probleem om een gigantisch model vraagt; soms is sneller en goedkoper ook gewoon beter. Wat je nodig hebt: basis API-kennis om de modellen aan te spreken via Mistral's platform, en een project waarbij latency of kosten een rol spelen, zoals chatbots of eenvoudige tekstverwerking. Meer details via https://mistral.ai/news/mistral-5/.",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.93,
+      "published_at": "2026-12-17T18:33:57+00:00"
+    },
+    {
+      "id": "293e9cf8213772ef",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "summary_nl": "",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.93,
+      "published_at": "2026-12-17T17:43:42+00:00"
+    },
+    {
+      "id": "8cb6b6a4d1d1c7e3",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "summary_nl": "",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.92,
+      "published_at": "2026-12-17T14:22:02+00:00"
     },
     {
       "id": "3d390c18efc3bce3",
@@ -559,19 +812,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.99,
+      "final_score": 5.9,
       "published_at": "2026-12-17T09:18:12+00:00"
     },
     {
-      "id": "bae759d1b1362378",
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "summary_nl": "",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "source": "hn",
+      "id": "eb6eb4a907ae1f9d",
+      "title": "My AI-guardrails for JVM projects",
+      "summary_nl": "Grip houden op AI-gegenereerde code: dit zijn de regels die daadwerkelijk werken. De auteur deelt concrete richtlijnen die hij hanteert om AI-assistenten binnen JVM-projecten (Java, Kotlin en verwante talen) productief te houden zonder dat kwaliteit en consistentie verwateren, als antwoord op eerdere vragen over zijn reviewproces. Het stuk gaat verder dan algemene adviezen en beschrijft specifieke afspraken en controles die voorkomen dat gegenereerde code afwijkt van projectconventies of verborgen problemen introduceert. Wat je nodig hebt: ervaring met JVM-ontwikkeling en code reviews, en een halfuur om de richtlijnen te vertalen naar je eigen teamafspraken. Bron: https://dev.to/nfrankel/my-ai-guardrails-for-jvm-projects-1p0l",
+      "url": "https://dev.to/nfrankel/my-ai-guardrails-for-jvm-projects-1p0l",
+      "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.93,
-      "published_at": "2026-12-16T18:45:47+00:00"
+      "final_score": 5.89,
+      "published_at": "2026-12-17T09:02:00+00:00"
     },
     {
       "id": "8ebf857ef3d57ad4",
@@ -581,8 +834,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.93,
+      "final_score": 5.84,
       "published_at": "2026-12-16T19:01:09+00:00"
+    },
+    {
+      "id": "bae759d1b1362378",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "summary_nl": "",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.83,
+      "published_at": "2026-12-16T18:45:47+00:00"
     },
     {
       "id": "276c02a08aa1f760",
@@ -592,7 +856,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.91,
+      "final_score": 5.81,
       "published_at": "2026-12-16T12:38:48+00:00"
     },
     {
@@ -603,7 +867,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.86,
+      "final_score": 5.76,
       "published_at": "2026-12-16T01:37:29+00:00"
     },
     {
@@ -614,7 +878,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.82,
+      "final_score": 5.72,
       "published_at": "2026-12-15T15:10:39+00:00"
     },
     {
@@ -625,7 +889,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.81,
+      "final_score": 5.71,
       "published_at": "2026-12-15T13:41:54+00:00"
     },
     {
@@ -636,7 +900,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.76,
+      "final_score": 5.67,
       "published_at": "2026-12-15T02:43:15+00:00"
     },
     {
@@ -647,7 +911,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.75,
+      "final_score": 5.65,
       "published_at": "2026-12-14T22:23:08+00:00"
     },
     {
@@ -658,7 +922,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.73,
+      "final_score": 5.63,
       "published_at": "2026-12-14T18:45:56+00:00"
     },
     {
@@ -669,7 +933,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.73,
+      "final_score": 5.63,
       "published_at": "2026-12-14T17:25:06+00:00"
     },
     {
@@ -680,7 +944,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.72,
+      "final_score": 5.62,
       "published_at": "2026-12-14T15:50:47+00:00"
     },
     {
@@ -691,7 +955,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.71,
+      "final_score": 5.62,
       "published_at": "2026-12-14T14:47:50+00:00"
     },
     {
@@ -702,7 +966,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.71,
+      "final_score": 5.61,
       "published_at": "2026-12-14T13:06:50+00:00"
     },
     {
@@ -713,8 +977,85 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.71,
+      "final_score": 5.61,
       "published_at": "2026-12-14T12:55:19+00:00"
+    },
+    {
+      "id": "1034956f8fa3a1d2",
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "summary_nl": "Lonen in de eurozone blijven oplopen, maar het einde lijkt nu echt in zicht: de ECB-loontracker voorspelt een stijging van 2,7% in 2027, een duidelijke afvlakking ten opzichte van de pieken van de afgelopen jaren. Deze tracker combineert data uit cao's, loononderhandelingen en bedrijfsenquêtes om vooruit te kijken naar looninflatie, in plaats van alleen achteraf te meten. Voor beleggers en bedrijven is dit relevant omdat loonontwikkeling een van de belangrijkste graadmeters is waar de ECB naar kijkt bij rentebesluiten. Wat je nodig hebt: geen speciale tools, wel een basisbegrip van macro-economie en rentebeleid om de cijfers in context te plaatsen; de volledige publicatie met onderli",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "source": "rss:ecb_press",
+      "category": "macro",
+      "score": 5,
+      "final_score": 4.99,
+      "published_at": "2026-12-18T09:00:00+00:00"
+    },
+    {
+      "id": "b17b42fc254362b0",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "summary_nl": "Terug naar 1999: een taalmodel zonder internetkennis van na de eeuwwisseling\n\nRelic-Y2K is een nieuw taalmodel dat bewust is getraind met een kennisgrens van 31 december 1999, waardoor het geen weet heeft van alles wat daarna gebeurde, van smartphones tot sociale media. Het idee is om te laten zien hoe een AI zou \"denken\" en antwoorden als die was opgeleid met de informatie en het wereldbeeld van vlak voor de millenniumwisseling. Inspirerend omdat het een ongebruikelijke invalshoek biedt op wat kennisgrenzen eigenlijk betekenen voor AI-modellen, en een interessant experiment is in hoe context en tijdsgeest taalgebruik en redenering beïnvloeden. Wat je nodig hebt: geen specifieke voorkennis, alleen nieuwsgierigheid naar hoe een \"tijdcapsule-AI\" zich gedraagt; toegang tot het model via de releasepagina volstaat om zelf te experimenteren",
+      "url": "https://www.gr.inc/releases/relic",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.98,
+      "published_at": "2026-12-18T04:32:10+00:00"
+    },
+    {
+      "id": "a85fc0749bb16577",
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "summary_nl": "Onzichtbare inkt in AI-tekst: hoe herken je straks wat een taalmodel heeft geschreven zonder dat er een stempel op staat? SynthID lost dit op door bij het genereren van tekst net iets vaker bepaalde woorden te kiezen uit een reeks gelijkwaardige opties, zodat er een statistisch patroon ontstaat dat software achteraf kan detecteren, zonder dat de tekst voor een lezer anders aanvoelt. Bij code werkt deze truc niet goed, omdat syntaxis en functionaliteit vaak maar één juiste woordkeuze toelaten, waardoor er te weinig ruimte overblijft om een patroon in te bouwen zonder de code te breken. Inspirerend omdat het laat zien hoe techniek zich aanpast aan de grenzen van taal versus logica, in plaats van een watermerk overal met geweld door te drukken. Wat je nodig hebt: geen speciale tools om het artikel te volgen, al helpt wat achtergrondkennis van taalmodellen en tokenisatie om de uitleg volledig te wa",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.95,
+      "published_at": "2026-12-17T21:24:34+00:00"
+    },
+    {
+      "id": "c55ac896ce09b958",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary_nl": "Google traint zijn kleine taalmodel om de taal van artsen en onderzoekers te spreken. EmbeddingGemma for Biomedicine is een gespecialiseerde versie van Googles compacte embedding-model, getraind op medische en wetenschappelijke teksten, waardoor het betekenisvolle verbanden legt tussen vakjargon, symptomen, medicijnnamen en onderzoeksconcepten die een algemeen model zou missen. Het model zet tekst om in vectoren die vervolgens gebruikt kunnen worden voor zoeken, clusteren of het koppelen van patiëntendossiers aan relevante literatuur, en doet dat dankzij zijn compacte formaat ook lokaal of op bescheiden hardware. Inspirerend omdat het laat zien dat specialisatie van kleine, efficiënte modellen net zo waardevol kan zijn als het opschalen van grote algemene modellen, zeker in een vakgebied waar precisie telt. Wat je nodig hebt: basiskennis van embeddings en vector search, een omgeving om het model te draaien (lokaal of via Google's platform), en voor serieuze toepassingen toegang tot medische teksten of datasets om mee te testen. Bron: https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "rss:google_ai",
+      "category": "ai_release",
+      "score": 5,
+      "final_score": 4.93,
+      "published_at": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "696599e565566153",
+      "title": "Show HN: Termpaper, a modern terminal emulator with browser content in the CLI",
+      "summary_nl": "Terminal met een vreemde twist: webcontent gewoon in je command line\n\nTermpaper is een terminal emulator die browserinhoud rechtstreeks in de CLI rendert, zodat je bijvoorbeeld afbeeldingen, opgemaakte tekst of zelfs interactieve elementen ziet zonder een apart browservenster te openen. De slimme vondst is dat het de scheiding tussen terminal en browser opheft, iets wat traditioneel gescheiden werelden zijn geweest vanwege technische beperkingen in hoe terminals tekst versus grafische content verwerken. Inspirerend omdat het laat zien dat ogenschijnlijk vastliggende tools zoals de terminal nog volop ruimte bieden voor experimenteel herontwerp. Wat je nodig hebt: ervaring met het bouwen en compileren van terminal-gerelateerde software (dit is een Show HN-project, dus verwacht een vroege, ontwikkelaarsgerichte staat), en interesse in CLI-tooling om de meerwaarde te kunnen beoordelen. Zie github.com/hanoixan/termpaper.",
+      "url": "https://github.com/hanoixan/termpaper",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.91,
+      "published_at": "2026-12-17T11:48:51+00:00"
+    },
+    {
+      "id": "a3d5cab422ed433c",
+      "title": "Show HN: Kycle, a free and open-source window switcher for macOS",
+      "summary_nl": "Eindelijk een alt-tab die doet wat je al jaren mist: Kycle is een gratis en open-source window switcher voor macOS die de standaard Cmd+Tab vervangt door iets dat net wat slimmer schakelt tussen losse vensters in plaats van alleen tussen apps. De maker deelde het project op Hacker News als Show HN, wat erop wijst dat het vers van de pers is en nog volop in ontwikkeling. Inspirerend omdat het laat zien hoe een klein, functioneel irritatiepuntje in macOS door een individuele developer wordt opgelost en gratis met de community gedeeld, zonder commerciële lock-in. Wat je nodig hebt: een Mac, geen verdere technische kennis om het te installeren en te gebruiken, en een",
+      "url": "https://kycle.app/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.89,
+      "published_at": "2026-12-17T07:36:27+00:00"
+    },
+    {
+      "id": "9856517398c022d8",
+      "title": "Google Search now forcing login after 30 results",
+      "summary_nl": "Google dwingt inloggen af na dertig zoekresultaten\n\nWie veel scrollt binnen één zoekopdracht, krijgt bij Google tegenwoordig een inlogverzoek te zien zodra de dertigste resultaat-pagina is bereikt. Het lijkt een maatregel tegen geautomatiseerd scrapen en bots die op grote schaal zoekresultaten binnenhalen, al communiceert Google zelf geen officiële reden. Voor de gemiddelde gebruiker verandert er weinig, want zo diep doorscrollen komt zelden voor, maar voor onderzoekers, SEO-professionals en tools die zoekdata verzamelen is dit een concrete drempel. Inspirerend omdat het laat zien hoe zoekmachines langzaam dichtgetimmerd worden voor open dataverzameling, wat relevant is als je zelf afhankelijk bent van scraping of rank-tracking. Wat je nodig heb je hiervoor: geen speciale kennis om het te merken, maar wie professioneel zoekdata verzamelt doet er goed aan nu te kijken naar API-alternatieven of ingelogde sessies, zoals beschreven op https://www.seroundtable.com/google-search-login-30-results-42783.html.",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.86,
+      "published_at": "2026-12-17T00:17:40+00:00"
     },
     {
       "id": "82c960500bae17b2",
@@ -724,7 +1065,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.94,
+      "final_score": 4.84,
       "published_at": "2026-12-16T20:07:25+00:00"
     },
     {
@@ -735,7 +1076,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.92,
+      "final_score": 4.82,
       "published_at": "2026-12-16T15:30:02+00:00"
     },
     {
@@ -746,7 +1087,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.91,
+      "final_score": 4.82,
       "published_at": "2026-12-16T14:40:51+00:00"
     },
     {
@@ -757,7 +1098,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.91,
+      "final_score": 4.81,
       "published_at": "2026-12-16T14:01:50+00:00"
     },
     {
@@ -768,7 +1109,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.9,
+      "final_score": 4.8,
       "published_at": "2026-12-16T10:14:21+00:00"
     },
     {
@@ -779,7 +1120,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.84,
+      "final_score": 4.74,
       "published_at": "2026-12-15T20:18:04+00:00"
     },
     {
@@ -790,7 +1131,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.83,
+      "final_score": 4.73,
       "published_at": "2026-12-15T18:36:08+00:00"
     },
     {
@@ -801,7 +1142,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.82,
+      "final_score": 4.72,
       "published_at": "2026-12-15T15:44:26+00:00"
     },
     {
@@ -812,7 +1153,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.81,
+      "final_score": 4.72,
       "published_at": "2026-12-15T14:53:59+00:00"
     },
     {
@@ -823,7 +1164,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.8,
+      "final_score": 4.7,
       "published_at": "2026-12-15T11:35:41+00:00"
     },
     {
@@ -834,7 +1175,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.74,
+      "final_score": 4.64,
       "published_at": "2026-12-14T20:43:21+00:00"
     },
     {
@@ -845,7 +1186,7 @@
       "source": "rss:openai_news",
       "category": "ai_release",
       "score": 5,
-      "final_score": 4.73,
+      "final_score": 4.63,
       "published_at": "2026-12-14T18:00:00+00:00"
     },
     {
@@ -856,7 +1197,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.72,
+      "final_score": 4.62,
       "published_at": "2026-12-14T15:00:00+00:00"
     },
     {
@@ -867,7 +1208,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.71,
+      "final_score": 4.62,
       "published_at": "2026-12-14T14:04:36+00:00"
     },
     {
@@ -878,7 +1219,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.71,
+      "final_score": 4.61,
       "published_at": "2026-12-14T14:00:42+00:00"
     },
     {
@@ -889,7 +1230,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.7,
+      "final_score": 4.61,
       "published_at": "2026-12-14T12:20:10+00:00"
     },
     {
@@ -900,7 +1241,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.7,
+      "final_score": 4.6,
       "published_at": "2026-12-14T11:12:09+00:00"
     },
     {
@@ -911,7 +1252,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.27,
+      "final_score": 3.18,
       "published_at": "2026-09-21T04:42:37+00:00"
     },
     {
@@ -922,7 +1263,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 12,
-      "final_score": 3.15,
+      "final_score": 3.05,
       "published_at": "2026-09-19T23:08:24+00:00"
     }
   ]
