@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:56:18.999567+00:00",
+  "generated_at": "2026-12-19T10:25:19.311749+00:00",
   "items": [
     {
       "id": "e2dbf49a37118aa3",
@@ -86,7 +86,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.63,
+      "final_score": 9.62,
       "published_at": "2026-12-15T16:19:24+00:00"
     },
     {
@@ -196,7 +196,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.8,
+      "final_score": 8.79,
       "published_at": "2026-12-17T08:51:46+00:00"
     },
     {
@@ -310,17 +310,6 @@
       "published_at": "2026-12-14T04:45:40+00:00"
     },
     {
-      "id": "8d76e4de44fb7268",
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "summary_nl": "Redis mist bijna een stille supply-chain ramp: een inbraak op GitHub-accounts van maintainers bleek ook de package signing key te hebben geraakt. Het incident laat zien hoe kwetsbaar de vertrouwensketen rond open-source software is, want een gekaapt account kan in theorie leiden tot vertrouwde, maar vervalste releases. Inspirerend omdat het aantoont hoe belangrijk strikte toegangscontrole en sleutelrotatie zijn, zelfs bij gevestigde projecten met miljoenen gebruikers. Wat je nodig hebt: basiskennis van softwarebeveiliging en supply-chain risico's, en als ontwikkelaar vooral de discipline om signing keys en toegangsrechten regelmatig te controleren. Bron: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 8,
-      "final_score": 7.95,
-      "published_at": "2026-12-18T20:56:56+00:00"
-    },
-    {
       "id": "f5039ea58708d826",
       "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
       "summary_nl": "Razendsnelle taalmodellen zonder GPU: dit onderzoek laat zien dat next-token predictie kan draaien in 0,76 milliseconde op één enkele CPU-kern. Het gaat om een geoptimaliseerde aanpak waarbij rekenwerk en geheugentoegang zo zijn ingericht dat een taalmodel zijn volgende woord voorspelt zonder de gebruikelijke zware GPU-infrastructuur. Inspirerend omdat het laat zien dat efficiëntie-optimalisatie op instructie- en geheugenniveau soms meer oplevert dan simpelweg me",
@@ -332,15 +321,15 @@
       "published_at": "2026-12-18T22:32:29+00:00"
     },
     {
-      "id": "d705ad8e56397d04",
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "summary_nl": "Apple's taalmodellen praten nu ook Wolfram: een nieuwe koppeling maakt het mogelijk om Apple's foundation models rechtstreeks aan te roepen vanuit een Wolfram Language sessie. Het idee is simpel maar handig: je combineert de symbolische reken- en dataverwerkingskracht van Wolfram met de taalvaardigheid van Apple's on-device modellen, zonder dat je moet overstappen naar een andere omgeving of losse API-aanroepen moet schrijven. Dat opent de deur naar workflows waarin je bijvoorbeeld tekstuele input laat interpreteren door het taalmodel en de uitkomst direct verder verwerkt met Wolfram's wiskundige en visualisatiefuncties. Inspirerend omdat het laat zien hoe gesloten ecosystemen (Apple) en gespecialiseerde reken-omgevingen (Wolfram) elkaar beginnen te vinden, iets wat je niet snel zou verwachten. Wat je nodig heb: een Mac met ondersteuning voor Apple's foundation models, een Wolfram Language/Mathematica-licentie, en voldoende programmeerervaring om de koppeling te configureren en te testen (bron: https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659).",
-      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "id": "8d76e4de44fb7268",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "summary_nl": "Redis mist bijna een stille supply-chain ramp: een inbraak op GitHub-accounts van maintainers bleek ook de package signing key te hebben geraakt. Het incident laat zien hoe kwetsbaar de vertrouwensketen rond open-source software is, want een gekaapt account kan in theorie leiden tot vertrouwde, maar vervalste releases. Inspirerend omdat het aantoont hoe belangrijk strikte toegangscontrole en sleutelrotatie zijn, zelfs bij gevestigde projecten met miljoenen gebruikers. Wat je nodig hebt: basiskennis van softwarebeveiliging en supply-chain risico's, en als ontwikkelaar vooral de discipline om signing keys en toegangsrechten regelmatig te controleren. Bron: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.92,
-      "published_at": "2026-12-18T13:52:56+00:00"
+      "final_score": 7.94,
+      "published_at": "2026-12-18T20:56:56+00:00"
     },
     {
       "id": "a1256c26adc9ceb9",
@@ -352,6 +341,17 @@
       "score": 8,
       "final_score": 7.92,
       "published_at": "2026-12-18T15:17:01+00:00"
+    },
+    {
+      "id": "d705ad8e56397d04",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "summary_nl": "Apple's taalmodellen praten nu ook Wolfram: een nieuwe koppeling maakt het mogelijk om Apple's foundation models rechtstreeks aan te roepen vanuit een Wolfram Language sessie. Het idee is simpel maar handig: je combineert de symbolische reken- en dataverwerkingskracht van Wolfram met de taalvaardigheid van Apple's on-device modellen, zonder dat je moet overstappen naar een andere omgeving of losse API-aanroepen moet schrijven. Dat opent de deur naar workflows waarin je bijvoorbeeld tekstuele input laat interpreteren door het taalmodel en de uitkomst direct verder verwerkt met Wolfram's wiskundige en visualisatiefuncties. Inspirerend omdat het laat zien hoe gesloten ecosystemen (Apple) en gespecialiseerde reken-omgevingen (Wolfram) elkaar beginnen te vinden, iets wat je niet snel zou verwachten. Wat je nodig heb: een Mac met ondersteuning voor Apple's foundation models, een Wolfram Language/Mathematica-licentie, en voldoende programmeerervaring om de koppeling te configureren en te testen (bron: https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659).",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.91,
+      "published_at": "2026-12-18T13:52:56+00:00"
     },
     {
       "id": "048797806f15a804",
@@ -405,7 +405,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 8,
-      "final_score": 7.82,
+      "final_score": 7.81,
       "published_at": "2026-12-17T14:00:00+00:00"
     },
     {
@@ -515,7 +515,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.7,
+      "final_score": 7.69,
       "published_at": "2026-12-16T08:59:17+00:00"
     },
     {
@@ -559,7 +559,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.53,
+      "final_score": 7.52,
       "published_at": "2026-12-14T16:01:18+00:00"
     },
     {
@@ -592,7 +592,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.96,
+      "final_score": 6.95,
       "published_at": "2026-12-18T23:17:24+00:00"
     },
     {
@@ -614,7 +614,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.88,
+      "final_score": 6.87,
       "published_at": "2026-12-18T04:02:07+00:00"
     },
     {
@@ -625,7 +625,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.85,
+      "final_score": 6.84,
       "published_at": "2026-12-17T20:44:55+00:00"
     },
     {
@@ -735,7 +735,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.67,
+      "final_score": 6.66,
       "published_at": "2026-12-16T01:42:12+00:00"
     },
     {
@@ -856,7 +856,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.52,
+      "final_score": 6.51,
       "published_at": "2026-12-14T13:59:18+00:00"
     },
     {
@@ -944,7 +944,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.84,
+      "final_score": 5.83,
       "published_at": "2026-12-17T18:33:57+00:00"
     },
     {
@@ -988,7 +988,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.8,
+      "final_score": 5.79,
       "published_at": "2026-12-17T09:02:00+00:00"
     },
     {
@@ -1010,7 +1010,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.74,
+      "final_score": 5.73,
       "published_at": "2026-12-16T18:45:47+00:00"
     },
     {
@@ -1032,7 +1032,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.67,
+      "final_score": 5.66,
       "published_at": "2026-12-16T01:37:29+00:00"
     },
     {
@@ -1054,7 +1054,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.62,
+      "final_score": 5.61,
       "published_at": "2026-12-15T13:41:54+00:00"
     },
     {
@@ -1087,7 +1087,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.54,
+      "final_score": 5.53,
       "published_at": "2026-12-14T18:45:56+00:00"
     },
     {
@@ -1175,7 +1175,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.9,
+      "final_score": 4.89,
       "published_at": "2026-12-18T09:00:00+00:00"
     },
     {
@@ -1318,7 +1318,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.64,
+      "final_score": 4.63,
       "published_at": "2026-12-15T18:36:08+00:00"
     },
     {
@@ -1351,7 +1351,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.61,
+      "final_score": 4.6,
       "published_at": "2026-12-15T11:35:41+00:00"
     },
     {
@@ -1406,7 +1406,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.52,
+      "final_score": 4.51,
       "published_at": "2026-12-14T14:00:42+00:00"
     },
     {
@@ -1428,7 +1428,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.51,
+      "final_score": 4.5,
       "published_at": "2026-12-14T11:12:09+00:00"
     },
     {
@@ -1439,7 +1439,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 4,
-      "final_score": 3.92,
+      "final_score": 3.91,
       "published_at": "2026-12-18T14:00:00+00:00"
     },
     {
