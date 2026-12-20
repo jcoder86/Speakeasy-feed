@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:25:19.311749+00:00",
+  "generated_at": "2026-12-20T09:59:38.621452+00:00",
   "items": [
     {
       "id": "e2dbf49a37118aa3",
@@ -9,7 +9,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.73,
+      "final_score": 10.63,
       "published_at": "2026-12-16T17:40:07+00:00"
     },
     {
@@ -20,8 +20,19 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.61,
+      "final_score": 10.51,
       "published_at": "2026-12-15T13:09:15+00:00"
+    },
+    {
+      "id": "91137ad95cf58b67",
+      "title": "RitOnchain/opentick",
+      "summary_nl": "Eén binary, geen abonnement: opentick daagt TradingView uit\n\nOpentick is een open-source alternatief voor TradingView, volledig ondergebracht in één native binary geschreven in Rattle, de taal van Anthropic. De interface weegt slechts 120 KB, het geheugengebruik blijft steken rond 8 MB RAM, en er zijn geen externe dependencies, geen account en geen API-sleutels nodig om te starten. Inspirerend omdat het laat zien hoeveel lichter financiële softwaretools kunnen zijn dan de gangbare, zware cloud-gebaseerde platforms. Wat je nodig hebt: een systeem waarop je de binary kunt draaien, basiskennis van command-line tools, en een halfuurtje om de installatie en eerste configuratie te doorlopen. Bron: https://github.com/RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 10,
+      "final_score": 9.93,
+      "published_at": "2026-12-19T18:23:00+00:00"
     },
     {
       "id": "0fe127475656d39e",
@@ -31,7 +42,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.93,
+      "final_score": 9.83,
       "published_at": "2026-12-18T16:38:12+00:00"
     },
     {
@@ -42,7 +53,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.75,
+      "final_score": 9.65,
       "published_at": "2026-12-16T22:33:43+00:00"
     },
     {
@@ -53,7 +64,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.71,
+      "final_score": 9.61,
       "published_at": "2026-12-16T12:56:18+00:00"
     },
     {
@@ -64,7 +75,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.68,
+      "final_score": 9.58,
       "published_at": "2026-12-16T04:43:43+00:00"
     },
     {
@@ -75,7 +86,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.68,
+      "final_score": 9.58,
       "published_at": "2026-12-16T04:35:52+00:00"
     },
     {
@@ -86,7 +97,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.62,
+      "final_score": 9.53,
       "published_at": "2026-12-15T16:19:24+00:00"
     },
     {
@@ -97,7 +108,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.59,
+      "final_score": 9.49,
       "published_at": "2026-12-15T07:17:07+00:00"
     },
     {
@@ -108,7 +119,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.5,
+      "final_score": 9.4,
       "published_at": "2026-12-14T10:48:45+00:00"
     },
     {
@@ -119,7 +130,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.94,
+      "final_score": 8.84,
       "published_at": "2026-12-18T19:57:18+00:00"
     },
     {
@@ -130,7 +141,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.93,
+      "final_score": 8.83,
       "published_at": "2026-12-18T18:04:36+00:00"
     },
     {
@@ -141,7 +152,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.89,
+      "final_score": 8.79,
       "published_at": "2026-12-18T07:13:02+00:00"
     },
     {
@@ -152,7 +163,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.89,
+      "final_score": 8.79,
       "published_at": "2026-12-18T07:59:34+00:00"
     },
     {
@@ -163,7 +174,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.85,
+      "final_score": 8.75,
       "published_at": "2026-12-17T22:30:17+00:00"
     },
     {
@@ -174,7 +185,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.85,
+      "final_score": 8.75,
       "published_at": "2026-12-17T22:45:21+00:00"
     },
     {
@@ -185,7 +196,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.82,
+      "final_score": 8.72,
       "published_at": "2026-12-17T14:55:00+00:00"
     },
     {
@@ -196,7 +207,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.79,
+      "final_score": 8.7,
       "published_at": "2026-12-17T08:51:46+00:00"
     },
     {
@@ -207,7 +218,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.79,
+      "final_score": 8.69,
       "published_at": "2026-12-17T07:47:07+00:00"
     },
     {
@@ -218,7 +229,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.78,
+      "final_score": 8.68,
       "published_at": "2026-12-17T04:37:23+00:00"
     },
     {
@@ -229,7 +240,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.75,
+      "final_score": 8.65,
       "published_at": "2026-12-16T22:18:39+00:00"
     },
     {
@@ -240,7 +251,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.75,
+      "final_score": 8.65,
       "published_at": "2026-12-16T21:50:17+00:00"
     },
     {
@@ -251,7 +262,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.73,
+      "final_score": 8.63,
       "published_at": "2026-12-16T18:14:11+00:00"
     },
     {
@@ -262,7 +273,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.7,
+      "final_score": 8.6,
       "published_at": "2026-12-16T11:04:37+00:00"
     },
     {
@@ -273,7 +284,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.62,
+      "final_score": 8.52,
       "published_at": "2026-12-15T14:07:37+00:00"
     },
     {
@@ -284,7 +295,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.57,
+      "final_score": 8.47,
       "published_at": "2026-12-15T02:48:19+00:00"
     },
     {
@@ -295,7 +306,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.52,
+      "final_score": 8.42,
       "published_at": "2026-12-14T14:10:09+00:00"
     },
     {
@@ -306,8 +317,74 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.48,
+      "final_score": 8.38,
       "published_at": "2026-12-14T04:45:40+00:00"
+    },
+    {
+      "id": "0c866cbd2d1d9d5a",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "summary_nl": "Een DECT-basisstation zonder DECT-chip: hoe dan? ESP-DECT laat zien dat je met een goedkope ESP32-S3 van zo'n vijf dollar het DECT-protocol volledig in software kunt implementeren, zonder de gespecialiseerde DECT-hardware die normaal gesproken onmisbaar wordt geacht. Het project reverse-engineert de timing en radiolaag van DECT en stuurt de generieke radio van de ESP32 zo aan dat oude DECT-telefoons er gewoon mee verbinden. Wat je nodig hebt: een ESP32-S3 module, basiskennis van embedded development en C, en de bereidheid om door de broncode en documentatie op GitHub te spitten om het zelf te",
+      "url": "https://github.com/gianklug/esp-dect",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.97,
+      "published_at": "2026-12-20T02:43:03+00:00"
+    },
+    {
+      "id": "edbf63b3fd038522",
+      "title": "SSHush – a policy-aware SSH agent",
+      "summary_nl": "Wie wel eens zijn SSH-sleutels onbeperkt aan een agent toevertrouwt, weet hoe ongemakkelijk dat kan voelen zodra een script of collega er ongemerkt gebruik van maakt. SSHush is een SSH-agent die per sleutel regels afdwingt: je bepaalt bijvoorbeeld voor welke hosts, commando's of tijdsperiodes een sleutel mag worden gebruikt, in plaats van alles open te zetten zodra de agent draait. Inspirerend omdat het een oud en weinig kritisch bekeken onderdeel van je workflow eindelijk net zo serieus behandelt als andere toegangscontrole. Wat je nodig hebt: ervaring met SSH-sleutelbeheer en de bereidheid om je bestaande agent-configuratie te vervangen door een iets explicietere policy-opzet, meer is het niet. Zie https://sshu.sh/ voor de details.",
+      "url": "https://sshu.sh/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.95,
+      "published_at": "2026-12-19T22:27:57+00:00"
+    },
+    {
+      "id": "e0a25bfc3ab860af",
+      "title": "Show HN: Lambda VPN – A Mac VPN Using AWS Lambda or Google Runner",
+      "summary_nl": "Je VPN draait voortaan even lang als je Lambda-functie leeft: Lambda VPN zet je Mac-verkeer om via AWS Lambda of Google Cloud Run, zodat je zonder vaste server toch een eigen uitgaand IP-adres hebt. Het idee is simpel maar slim: in plaats van een doorlopend draaiende VPS gebruik je serverless compute die alleen kosten maakt zolang je verbinding actief is, waardoor je betaalt per gebruik in plaats van per maand. Inspirerend omdat het laat zien hoe je bestaande cloud-infrastructuur kunt herbestemmen voor iets waar die oorspronkelijk niet voor bedoeld was. Wat je nodig hebt: een AWS- of Google Cloud-account, wat ervaring met command line en cloud-configuratie, en ongeveer een uur om het op te zetten en te testen. Bron: https://github.com/jonclegg/lambda-vpn",
+      "url": "https://github.com/jonclegg/lambda-vpn",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.95,
+      "published_at": "2026-12-19T22:28:04+00:00"
+    },
+    {
+      "id": "c12de907679754cd",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "summary_nl": "Manifold zet in op misleiding om AI-aanvallers tegen te houden. Chicane is een open-source tool die web-decoys genereert: nep-eindpunten en lokaas die geautomatiseerde, AI-gestuurde aanvallen moeten vertragen of misleiden voordat ze echte systemen bereiken. Het idee is dat waar traditionele beveiliging reageert op bekende patronen, Chicane actief verwarring zaait voor scrapers en aanvalsbots die zelf met AI werken. Inspirerend omdat het laat zien hoe verdediging verschuift van puur blokkeren naar het actief misleiden van geautomatiseerde tegenstanders. Wat je nodig hebt: basiskennis van webarchitectuur en security, en de bereidheid om een open-source tool in je eigen infrastructuur te testen en te configureren. Bron: https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.93,
+      "published_at": "2026-12-19T17:41:33+00:00"
+    },
+    {
+      "id": "bed9981959052c98",
+      "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+      "summary_nl": "Verwarrende sms'jes ontcijferen zonder dat er ooit iets de telefoon verlaat: dat is het idee achter Offline SMS Buddy. De app legt verdachte of onduidelijke sms-berichten in simpele taal uit aan oudere gebruikers, volledig on-device, dus zonder dat tekst naar een server wordt gestuurd voor verwerking. Het project is gebouwd als inzending voor de Sentry Agent Tracing Challenge en combineert lokale verwerking met tracing om te zien hoe de uitleg-agent zich gedraagt. Inspirerend omdat het laat zien hoe je kwetsbare gebruikers kunt beschermen tegen phishing en scams zonder privacygevoelige data te delen. Wat je nodig hebt: ervaring met het bouwen van on-device AI-toepassingen, kennis van agent tracing (bijvoorbeeld via Sentry) en een dag of wat om de opzet te begrijpen en na te bouwen, zoals beschreven op https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej.",
+      "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.93,
+      "published_at": "2026-12-19T16:13:11+00:00"
+    },
+    {
+      "id": "8060b9edecb1e292",
+      "title": "Show HN: A live map of what your agents are doing",
+      "summary_nl": "Altijd zicht op wat je AI-agents uitspoken: Patchbay maakt het mogelijk. Dit open-source project uit de Show HN-koker toont een live kaart van actieve agents, zodat je in één oogopslag ziet welke taken draaien, waar ze vastlopen en wat er precies gebeurt achter de schermen. De slimme vondst zit in de visualisatie: in plaats van losse logs doorspitten, krijg je een overzichtelijk, realtime beeld van agentgedrag. Wat je nodig hebt: ervaring met het opzetten en draaien van AI-agents, basis programmeerkennis om de tool te installeren en te koppelen, en een uurtje om de interface te verkennen. Zie de broncode en documentatie op https://github.com/ktataa/patchbay.",
+      "url": "https://github.com/ktataa/patchbay",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.91,
+      "published_at": "2026-12-19T12:36:07+00:00"
     },
     {
       "id": "f5039ea58708d826",
@@ -317,7 +394,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.95,
+      "final_score": 7.85,
       "published_at": "2026-12-18T22:32:29+00:00"
     },
     {
@@ -328,7 +405,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.94,
+      "final_score": 7.85,
       "published_at": "2026-12-18T20:56:56+00:00"
     },
     {
@@ -339,7 +416,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.92,
+      "final_score": 7.82,
       "published_at": "2026-12-18T15:17:01+00:00"
     },
     {
@@ -350,7 +427,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.91,
+      "final_score": 7.82,
       "published_at": "2026-12-18T13:52:56+00:00"
     },
     {
@@ -361,7 +438,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.87,
+      "final_score": 7.77,
       "published_at": "2026-12-18T03:26:32+00:00"
     },
     {
@@ -372,7 +449,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.84,
+      "final_score": 7.74,
       "published_at": "2026-12-17T19:02:31+00:00"
     },
     {
@@ -383,7 +460,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.82,
+      "final_score": 7.72,
       "published_at": "2026-12-17T15:01:06+00:00"
     },
     {
@@ -394,7 +471,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.82,
+      "final_score": 7.72,
       "published_at": "2026-12-17T15:08:05+00:00"
     },
     {
@@ -405,7 +482,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 8,
-      "final_score": 7.81,
+      "final_score": 7.72,
       "published_at": "2026-12-17T14:00:00+00:00"
     },
     {
@@ -416,7 +493,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 8,
-      "final_score": 7.81,
+      "final_score": 7.71,
       "published_at": "2026-12-17T13:15:00+00:00"
     },
     {
@@ -427,7 +504,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.78,
+      "final_score": 7.68,
       "published_at": "2026-12-17T05:47:05+00:00"
     },
     {
@@ -438,7 +515,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.78,
+      "final_score": 7.68,
       "published_at": "2026-12-17T04:27:51+00:00"
     },
     {
@@ -449,7 +526,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.76,
+      "final_score": 7.66,
       "published_at": "2026-12-17T00:04:32+00:00"
     },
     {
@@ -460,7 +537,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.75,
+      "final_score": 7.65,
       "published_at": "2026-12-16T22:04:09+00:00"
     },
     {
@@ -471,7 +548,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.73,
+      "final_score": 7.63,
       "published_at": "2026-12-16T16:47:29+00:00"
     },
     {
@@ -482,7 +559,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.72,
+      "final_score": 7.62,
       "published_at": "2026-12-16T15:26:50+00:00"
     },
     {
@@ -493,7 +570,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.72,
+      "final_score": 7.62,
       "published_at": "2026-12-16T14:54:00+00:00"
     },
     {
@@ -504,7 +581,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.72,
+      "final_score": 7.62,
       "published_at": "2026-12-16T14:46:24+00:00"
     },
     {
@@ -515,7 +592,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.69,
+      "final_score": 7.6,
       "published_at": "2026-12-16T08:59:17+00:00"
     },
     {
@@ -526,7 +603,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.66,
+      "final_score": 7.56,
       "published_at": "2026-12-16T00:47:17+00:00"
     },
     {
@@ -537,7 +614,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.63,
+      "final_score": 7.53,
       "published_at": "2026-12-15T16:42:00+00:00"
     },
     {
@@ -548,7 +625,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.56,
+      "final_score": 7.46,
       "published_at": "2026-12-15T01:24:02+00:00"
     },
     {
@@ -559,7 +636,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.52,
+      "final_score": 7.43,
       "published_at": "2026-12-14T16:01:18+00:00"
     },
     {
@@ -570,7 +647,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.51,
+      "final_score": 7.41,
       "published_at": "2026-12-14T13:04:46+00:00"
     },
     {
@@ -581,8 +658,30 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.5,
+      "final_score": 7.4,
       "published_at": "2026-12-14T10:40:24+00:00"
+    },
+    {
+      "id": "3155b5aca52cdbdc",
+      "title": "Can you prove why your AI declined a customer?",
+      "summary_nl": "Kun je uitleggen waarom jouw AI een klant afwees? Dat is de kernvraag in dit artikel, en het antwoord draait om een simpele maar vaak vergeten gewoonte: leg op het moment van de beslissing zelf vast welke factoren de AI liet meewegen, in plaats van achteraf te reconstrueren wat er mogelijk is gebeurd. Zo bouw je een audit trail op die niet alleen compliance-vragen beantwoordt, maar ook helpt bugs en bias in je model op te sporen voordat ze escaleren tot een probleem met een klant of toezichthouder. Wat je nodig hebt: een AI-product dat beslissingen neemt over mensen (denk aan kredietscreening, sollicitatie-selectie of fraudedetectie), een logging-systeem dat je nu al waarschijnlijk hebt, en de discipline om dat systeem uit te breiden met de onderliggende redenen per beslissing, geen geavanceerde tools vereist. Bron: https://dev.to/startupcafe/can-",
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.93,
+      "published_at": "2026-12-19T18:19:54+00:00"
+    },
+    {
+      "id": "e4674a28b10df6ec",
+      "title": "Show HN: Context management and coordination for multiagent systems is solved",
+      "summary_nl": "",
+      "url": "https://github.com/ringlochid/polyact-cli",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.9,
+      "published_at": "2026-12-19T09:16:20+00:00"
     },
     {
       "id": "b57b68ee5697aa9b",
@@ -592,8 +691,30 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.95,
+      "final_score": 6.86,
       "published_at": "2026-12-18T23:17:24+00:00"
+    },
+    {
+      "id": "1295c290c5bc2781",
+      "title": "Bndrwe/bob",
+      "summary_nl": "Eén bestand van iets meer dan een megabyte dat AI-agents in staat stelt om zelf 3D-scenes te bouwen, te belichten en te renderen: dat is wat Bndrwe met bob op GitHub heeft neergezet. De tool biedt 3D-modeling, lighting en path tracing zonder externe dependencies, waardoor je het makkelijk kunt integreren in een agent-workflow zonder een hele toolchain mee te slepen. Inspirerend omdat het laat zien hoe compact en toegankelijk je geavanceerde graphics-functionaliteit kunt maken als je bewust kiest voor minimalisme in plaats van een zware bibliotheek. Wat je nodig hebt: basiskennis van 3D-concepten (modellen, belichting, rendering) en een omgeving waarin je AI-agents kunt laten samenwerken met dit bestand, zonder verdere installatiestappen. Zie de broncode en documentatie op https://github.com/Bndrwe/bob.",
+      "url": "https://github.com/Bndrwe/bob",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.85,
+      "published_at": "2026-12-18T20:56:48+00:00"
+    },
+    {
+      "id": "2a36315b32352427",
+      "title": "Replicas halved p99 for my vector search; shards didn't",
+      "summary_nl": "Replicas versus shards: welke knop verlaagt echt je latency bij vectorzoeken? De auteur ontdekte dat het toevoegen van replica's van zijn vector search index de p99-latency liet halveren, terwijl sharding (het opsplitsen van de dataset over meerdere nodes) nauwelijks verschil maakte, omdat de bottleneck niet in dataomvang per node zat maar in gelijktijdige queries die om dezelfde resources vochten. Inspirerend omdat het een aanname op zijn kop zet: meer schaal lijkt vaak de oplossing, maar hier bleek simpelweg meer kopieën draaien effectiever dan slimmer indelen. Wat je nodig hebt: een werkende vector search setup (bijvoorbeeld met FAISS, Qdrant of vergelijkbaar), inzicht in hoe je eigen query-load eruitziet, en de bereidheid om te experimenteren en te meten voordat je architecturale keuzes maakt. Zie de volledige analyse op https://philipychen.com/writing/replicate-vs-shard/.",
+      "url": "https://philipychen.com/writing/replicate-vs-shard/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.83,
+      "published_at": "2026-12-18T18:23:16+00:00"
     },
     {
       "id": "5542137fec577128",
@@ -603,7 +724,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.89,
+      "final_score": 6.79,
       "published_at": "2026-12-18T07:08:15+00:00"
     },
     {
@@ -614,7 +735,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.87,
+      "final_score": 6.78,
       "published_at": "2026-12-18T04:02:07+00:00"
     },
     {
@@ -625,7 +746,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.84,
+      "final_score": 6.74,
       "published_at": "2026-12-17T20:44:55+00:00"
     },
     {
@@ -636,7 +757,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.84,
+      "final_score": 6.74,
       "published_at": "2026-12-17T19:35:30+00:00"
     },
     {
@@ -647,7 +768,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.79,
+      "final_score": 6.69,
       "published_at": "2026-12-17T08:01:56+00:00"
     },
     {
@@ -658,7 +779,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.76,
+      "final_score": 6.66,
       "published_at": "2026-12-17T01:12:08+00:00"
     },
     {
@@ -669,7 +790,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.74,
+      "final_score": 6.64,
       "published_at": "2026-12-16T19:56:01+00:00"
     },
     {
@@ -680,7 +801,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.74,
+      "final_score": 6.64,
       "published_at": "2026-12-16T19:19:40+00:00"
     },
     {
@@ -691,7 +812,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.74,
+      "final_score": 6.64,
       "published_at": "2026-12-16T19:34:37+00:00"
     },
     {
@@ -702,7 +823,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.73,
+      "final_score": 6.63,
       "published_at": "2026-12-16T17:54:12+00:00"
     },
     {
@@ -713,7 +834,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.7,
+      "final_score": 6.6,
       "published_at": "2026-12-16T10:19:51+00:00"
     },
     {
@@ -724,7 +845,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.69,
+      "final_score": 6.59,
       "published_at": "2026-12-16T08:37:07+00:00"
     },
     {
@@ -735,7 +856,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.66,
+      "final_score": 6.57,
       "published_at": "2026-12-16T01:42:12+00:00"
     },
     {
@@ -746,7 +867,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.66,
+      "final_score": 6.56,
       "published_at": "2026-12-15T23:47:48+00:00"
     },
     {
@@ -757,7 +878,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.64,
+      "final_score": 6.54,
       "published_at": "2026-12-15T19:40:08+00:00"
     },
     {
@@ -768,7 +889,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.62,
+      "final_score": 6.52,
       "published_at": "2026-12-15T15:21:50+00:00"
     },
     {
@@ -779,7 +900,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.62,
+      "final_score": 6.52,
       "published_at": "2026-12-15T15:13:59+00:00"
     },
     {
@@ -790,7 +911,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.56,
+      "final_score": 6.46,
       "published_at": "2026-12-15T00:03:35+00:00"
     },
     {
@@ -801,7 +922,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.53,
+      "final_score": 6.43,
       "published_at": "2026-12-14T18:00:33+00:00"
     },
     {
@@ -812,7 +933,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.53,
+      "final_score": 6.43,
       "published_at": "2026-12-14T17:23:32+00:00"
     },
     {
@@ -823,7 +944,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.52,
+      "final_score": 6.42,
       "published_at": "2026-12-14T15:48:09+00:00"
     },
     {
@@ -834,7 +955,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.52,
+      "final_score": 6.42,
       "published_at": "2026-12-14T15:39:14+00:00"
     },
     {
@@ -845,7 +966,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.52,
+      "final_score": 6.42,
       "published_at": "2026-12-14T14:02:47+00:00"
     },
     {
@@ -856,7 +977,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.51,
+      "final_score": 6.42,
       "published_at": "2026-12-14T13:59:18+00:00"
     },
     {
@@ -867,8 +988,19 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.37,
+      "final_score": 6.27,
       "published_at": "2026-12-13T03:00:55+00:00"
+    },
+    {
+      "id": "7e9c4f897f00bbc8",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "summary_nl": "",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.95,
+      "published_at": "2026-12-19T20:49:45+00:00"
     },
     {
       "id": "b38d954d2d6ce4ec",
@@ -878,7 +1010,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.95,
+      "final_score": 5.85,
       "published_at": "2026-12-18T21:51:46+00:00"
     },
     {
@@ -889,8 +1021,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.95,
+      "final_score": 5.85,
       "published_at": "2026-12-18T21:51:21+00:00"
+    },
+    {
+      "id": "1e36fca7e163d1b9",
+      "title": "Show HN: OCR Arena, the fastest way to benchmark OCR",
+      "summary_nl": "OCR-tools vergelijken zonder zelf tien verschillende API's te moeten aanroepen: dat is het idee achter OCR Arena. Het platform laat je hetzelfde document of dezelfde afbeelding tegelijk door meerdere OCR-engines halen en toont de resultaten naast elkaar, zodat je in één oogopslag ziet welke tool het beste omgaat met lastige lay-outs, handschrift of gescande tabellen. Inspirerend omdat het de vaak tijdrovende evaluatiefase bij het kiezen van een OCR-oplossing terugbrengt tot een paar minuten testen in de browser. Wat je nodig hebt: geen technische kennis, een browser en een voorbeelddocument om mee te testen, meer is er niet nodig om een eerste indruk te krijgen. Zie https://www.ocrarena.ai voor de tool zelf.",
+      "url": "https://www.ocrarena.ai",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.83,
+      "published_at": "2026-12-18T18:11:44+00:00"
     },
     {
       "id": "3a13c726594b47ff",
@@ -900,7 +1043,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.92,
+      "final_score": 5.82,
       "published_at": "2026-12-18T14:57:47+00:00"
     },
     {
@@ -911,7 +1054,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.9,
+      "final_score": 5.8,
       "published_at": "2026-12-18T09:22:35+00:00"
     },
     {
@@ -922,7 +1065,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.9,
+      "final_score": 5.8,
       "published_at": "2026-12-18T10:45:00+00:00"
     },
     {
@@ -933,7 +1076,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.85,
+      "final_score": 5.75,
       "published_at": "2026-12-17T21:44:11+00:00"
     },
     {
@@ -944,7 +1087,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.83,
+      "final_score": 5.74,
       "published_at": "2026-12-17T18:33:57+00:00"
     },
     {
@@ -955,7 +1098,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.83,
+      "final_score": 5.73,
       "published_at": "2026-12-17T17:43:42+00:00"
     },
     {
@@ -966,7 +1109,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.82,
+      "final_score": 5.72,
       "published_at": "2026-12-17T14:22:02+00:00"
     },
     {
@@ -977,7 +1120,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.8,
+      "final_score": 5.7,
       "published_at": "2026-12-17T09:18:12+00:00"
     },
     {
@@ -988,7 +1131,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.79,
+      "final_score": 5.7,
       "published_at": "2026-12-17T09:02:00+00:00"
     },
     {
@@ -999,7 +1142,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.74,
+      "final_score": 5.64,
       "published_at": "2026-12-16T19:01:09+00:00"
     },
     {
@@ -1010,7 +1153,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.73,
+      "final_score": 5.64,
       "published_at": "2026-12-16T18:45:47+00:00"
     },
     {
@@ -1021,7 +1164,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.71,
+      "final_score": 5.61,
       "published_at": "2026-12-16T12:38:48+00:00"
     },
     {
@@ -1032,7 +1175,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.66,
+      "final_score": 5.57,
       "published_at": "2026-12-16T01:37:29+00:00"
     },
     {
@@ -1043,7 +1186,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.62,
+      "final_score": 5.52,
       "published_at": "2026-12-15T15:10:39+00:00"
     },
     {
@@ -1054,7 +1197,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.61,
+      "final_score": 5.52,
       "published_at": "2026-12-15T13:41:54+00:00"
     },
     {
@@ -1065,7 +1208,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.57,
+      "final_score": 5.47,
       "published_at": "2026-12-15T02:43:15+00:00"
     },
     {
@@ -1076,7 +1219,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.55,
+      "final_score": 5.45,
       "published_at": "2026-12-14T22:23:08+00:00"
     },
     {
@@ -1087,7 +1230,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.53,
+      "final_score": 5.44,
       "published_at": "2026-12-14T18:45:56+00:00"
     },
     {
@@ -1098,7 +1241,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.53,
+      "final_score": 5.43,
       "published_at": "2026-12-14T17:25:06+00:00"
     },
     {
@@ -1109,7 +1252,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.52,
+      "final_score": 5.42,
       "published_at": "2026-12-14T15:50:47+00:00"
     },
     {
@@ -1120,7 +1263,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.52,
+      "final_score": 5.42,
       "published_at": "2026-12-14T14:47:50+00:00"
     },
     {
@@ -1131,7 +1274,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.51,
+      "final_score": 5.41,
       "published_at": "2026-12-14T13:06:50+00:00"
     },
     {
@@ -1142,8 +1285,41 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.51,
+      "final_score": 5.41,
       "published_at": "2026-12-14T12:55:19+00:00"
+    },
+    {
+      "id": "645af50809bccd5c",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "summary_nl": "Snelheid tegen een bodemprijs: deze aanbieder claimt 812 tokens per seconde voor DeepSeek v4.1 1214 Flash, een ongecensureerde variant van het model. Het idee is dat je via hun API toegang krijgt tot een snellere en goedkopere inferentie dan bij reguliere aanbieders, zonder de gebruikelijke contentfilters. Inspirerend omdat het laat zien hoe third-party hosting-diensten concurreren op snelheid en kosten rond open-source taalmodellen, los van de originele ontwikkelaar. Wat je nodig hebt: een API-key bij de aanbieder, basiskennis van het werken met LLM-API's, en bewustzijn van de risico's en verantwoordelijkheid die komen kijken bij een ongefilterd model. Bron: https://compute.cheap/models/deepseek-v4-1-flash",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.97,
+      "published_at": "2026-12-20T02:44:21+00:00"
+    },
+    {
+      "id": "c26f7d3e6897d4dc",
+      "title": "Don't pay Claude API rates",
+      "summary_nl": "Goedkoper Claude gebruiken: slim omzeilen van API-tarieven\n\nDeze blogpost laat zien hoe je de dure Claude API-kosten kunt omzeilen door gebruik te maken van een bestaand Claude-abonnement (zoals Pro of Max) in plaats van per token af te rekenen. De auteur legt uit hoe je technisch verkeer kunt routeren via de consumentenversie van Claude, waardoor je toegang krijgt tot hetzelfde model zonder de veel hogere API-prijzen te betalen. Inspirerend omdat het een scherp voorbeeld is van hoe doorgewinterde gebruikers prijsverschillen tussen consumenten- en zakelijke diensten ontdekken en benutten, iets wat relevant is voor iedereen die AI-tools intensief inzet. Wat je nodig heb: een actief Claude-abonnement, wat technische kennis van scripting of proxy-configu",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.95,
+      "published_at": "2026-12-19T22:47:07+00:00"
+    },
+    {
+      "id": "5798a41b9f248c40",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "summary_nl": "Een eigen voorpagina voor alles wat met machine learning te maken heeft: dat is het idee achter ML News. Het platform werkt net als Hacker News, met community-gestuurde stemmen en reacties, maar dan uitsluitend gericht op ML-nieuws, onderzoek en tools, waardoor je niet meer tussen algemene techberichten hoeft te zoeken. Inspirerend omdat het laat zien hoe een beproefd en simpel format opnieuw ingezet kan worden voor een specifieke niche, zonder onnodige extra functies. Wat je nodig hebt: alleen een browser om mee te lezen en te stemmen, en eventueel een account als je zelf links wilt delen of reageren; geen technische voorkennis vereist. Bekijk het zelf via https://mlnews.fyi/.",
+      "url": "https://mlnews.fyi/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.89,
+      "published_at": "2026-12-19T07:25:36+00:00"
     },
     {
       "id": "25ca8cc582b9536f",
@@ -1153,7 +1329,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.97,
+      "final_score": 4.87,
       "published_at": "2026-12-19T03:32:27+00:00"
     },
     {
@@ -1164,8 +1340,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.92,
+      "final_score": 4.82,
       "published_at": "2026-12-18T14:10:45+00:00"
+    },
+    {
+      "id": "751ffd4355838b23",
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "summary_nl": "Terug naar 1987, maar dan beter: Supergif pakt het verouderde GIF-formaat aan en past moderne compressietechnieken toe die bij de originele LZW-codering nooit zijn bedacht. Het idee is simpel maar slim: door de bestaande GIF-structuur te behouden maar de compressiestap te vernieuwen, blijven bestanden overal afspeelbaar terwijl ze aanzienlijk kleiner worden. Inspirerend omdat het laat zien dat je oude, overal ondersteunde standaarden niet per se hoeft te vervangen om ze efficiënter te maken, je kunt ook slim binnen de bestaande regels werken. Wat je nodig hebt: basiskennis van compressiealgoritmes en command-line tools om het zelf uit te proberen, de broncode staat open op GitHub (https://github.com/jordanful/supergif).",
+      "url": "https://github.com/jordanful/supergif",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.81,
+      "published_at": "2026-12-18T13:13:40+00:00"
     },
     {
       "id": "1034956f8fa3a1d2",
@@ -1175,7 +1362,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.89,
+      "final_score": 4.8,
       "published_at": "2026-12-18T09:00:00+00:00"
     },
     {
@@ -1186,7 +1373,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.88,
+      "final_score": 4.78,
       "published_at": "2026-12-18T04:32:10+00:00"
     },
     {
@@ -1197,7 +1384,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.85,
+      "final_score": 4.75,
       "published_at": "2026-12-17T21:24:34+00:00"
     },
     {
@@ -1208,7 +1395,7 @@
       "source": "rss:google_ai",
       "category": "ai_release",
       "score": 5,
-      "final_score": 4.83,
+      "final_score": 4.73,
       "published_at": "2026-12-17T17:00:00+00:00"
     },
     {
@@ -1219,7 +1406,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.81,
+      "final_score": 4.71,
       "published_at": "2026-12-17T11:48:51+00:00"
     },
     {
@@ -1230,7 +1417,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.79,
+      "final_score": 4.69,
       "published_at": "2026-12-17T07:36:27+00:00"
     },
     {
@@ -1241,7 +1428,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.76,
+      "final_score": 4.66,
       "published_at": "2026-12-17T00:17:40+00:00"
     },
     {
@@ -1252,7 +1439,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.74,
+      "final_score": 4.64,
       "published_at": "2026-12-16T20:07:25+00:00"
     },
     {
@@ -1263,7 +1450,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.72,
+      "final_score": 4.62,
       "published_at": "2026-12-16T15:30:02+00:00"
     },
     {
@@ -1274,7 +1461,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.72,
+      "final_score": 4.62,
       "published_at": "2026-12-16T14:40:51+00:00"
     },
     {
@@ -1285,7 +1472,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.72,
+      "final_score": 4.62,
       "published_at": "2026-12-16T14:01:50+00:00"
     },
     {
@@ -1296,7 +1483,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.7,
+      "final_score": 4.6,
       "published_at": "2026-12-16T10:14:21+00:00"
     },
     {
@@ -1307,7 +1494,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.64,
+      "final_score": 4.54,
       "published_at": "2026-12-15T20:18:04+00:00"
     },
     {
@@ -1318,7 +1505,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.63,
+      "final_score": 4.54,
       "published_at": "2026-12-15T18:36:08+00:00"
     },
     {
@@ -1329,7 +1516,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.62,
+      "final_score": 4.52,
       "published_at": "2026-12-15T15:44:26+00:00"
     },
     {
@@ -1340,7 +1527,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.62,
+      "final_score": 4.52,
       "published_at": "2026-12-15T14:53:59+00:00"
     },
     {
@@ -1351,7 +1538,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.6,
+      "final_score": 4.51,
       "published_at": "2026-12-15T11:35:41+00:00"
     },
     {
@@ -1362,7 +1549,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.54,
+      "final_score": 4.44,
       "published_at": "2026-12-14T20:43:21+00:00"
     },
     {
@@ -1373,7 +1560,7 @@
       "source": "rss:openai_news",
       "category": "ai_release",
       "score": 5,
-      "final_score": 4.53,
+      "final_score": 4.43,
       "published_at": "2026-12-14T18:00:00+00:00"
     },
     {
@@ -1384,7 +1571,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.52,
+      "final_score": 4.42,
       "published_at": "2026-12-14T15:00:00+00:00"
     },
     {
@@ -1395,7 +1582,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.52,
+      "final_score": 4.42,
       "published_at": "2026-12-14T14:04:36+00:00"
     },
     {
@@ -1406,7 +1593,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.51,
+      "final_score": 4.42,
       "published_at": "2026-12-14T14:00:42+00:00"
     },
     {
@@ -1417,7 +1604,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.51,
+      "final_score": 4.41,
       "published_at": "2026-12-14T12:20:10+00:00"
     },
     {
@@ -1428,7 +1615,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.5,
+      "final_score": 4.41,
       "published_at": "2026-12-14T11:12:09+00:00"
     },
     {
@@ -1439,7 +1626,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 4,
-      "final_score": 3.91,
+      "final_score": 3.82,
       "published_at": "2026-12-18T14:00:00+00:00"
     },
     {
@@ -1450,19 +1637,8 @@
       "source": "rss:openai_news",
       "category": "ai_release",
       "score": 4,
-      "final_score": 3.89,
+      "final_score": 3.79,
       "published_at": "2026-12-18T08:00:00+00:00"
-    },
-    {
-      "id": "3548d7f6cf97dad9",
-      "title": "Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM",
-      "summary_nl": "Zelflerend model op een gewone gamingkaart: is dat genoeg voor AGI-achtig gedrag? Mini-AGI is een experimenteel project dat continual learning demonstreert, waarbij het model tijdens gebruik blijft bijleren in plaats van vast te lopen op een eenmalige trainingsset, en dat draait op slechts 8GB VRAM, dus zonder dure datacenterhardware. De slimme vondst zit in de architectuurkeuzes die het mogelijk maken om nieuwe informatie te blijven opnemen zonder eerder geleerde kennis te verliezen, een bekend probleem bij veel bestaande modellen. Inspirerend omdat het laat zien dat onderzoek naar fundamentele AI-vraagstukken niet is voorbehouden aan grote techbedrijven met enorme rekenkracht. Wat je nodig heb: een consumenten-GPU met minimaal 8GB VRAM, ervaring met Python en machine learning frameworks, en tijd om de code en documentatie op GitHub door te nemen (github.com/volotat/mini-AGI).",
-      "url": "https://github.com/volotat/mini-AGI/",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 12,
-      "final_score": 3.08,
-      "published_at": "2026-09-21T04:42:37+00:00"
     }
   ]
 }
