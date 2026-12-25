@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:25:38.103545+00:00",
+  "generated_at": "2026-12-25T11:53:01.149069+00:00",
   "items": [
     {
       "id": "00f8a59f86949bd8",
@@ -31,7 +31,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.66,
+      "final_score": 10.65,
       "published_at": "2026-12-22T00:48:53+00:00"
     },
     {
@@ -42,7 +42,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.13,
+      "final_score": 10.12,
       "published_at": "2026-12-16T17:40:07+00:00"
     },
     {
@@ -130,7 +130,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.76,
+      "final_score": 9.75,
       "published_at": "2026-12-23T00:47:24+00:00"
     },
     {
@@ -207,7 +207,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.15,
+      "final_score": 9.14,
       "published_at": "2026-12-16T22:33:43+00:00"
     },
     {
@@ -218,7 +218,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.11,
+      "final_score": 9.1,
       "published_at": "2026-12-16T12:56:18+00:00"
     },
     {
@@ -273,7 +273,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.97,
+      "final_score": 8.96,
       "published_at": "2026-12-25T03:05:17+00:00"
     },
     {
@@ -361,7 +361,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.76,
+      "final_score": 8.75,
       "published_at": "2026-12-23T00:49:36+00:00"
     },
     {
@@ -383,7 +383,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.73,
+      "final_score": 8.72,
       "published_at": "2026-12-22T17:33:23+00:00"
     },
     {
@@ -449,7 +449,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.56,
+      "final_score": 8.55,
       "published_at": "2026-12-21T00:43:56+00:00"
     },
     {
@@ -460,7 +460,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.34,
+      "final_score": 8.33,
       "published_at": "2026-12-18T19:57:18+00:00"
     },
     {
@@ -482,7 +482,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.29,
+      "final_score": 8.28,
       "published_at": "2026-12-18T07:59:34+00:00"
     },
     {
@@ -515,7 +515,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.25,
+      "final_score": 8.24,
       "published_at": "2026-12-17T22:30:17+00:00"
     },
     {
@@ -570,7 +570,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.15,
+      "final_score": 8.14,
       "published_at": "2026-12-16T22:18:39+00:00"
     },
     {
@@ -625,7 +625,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.98,
+      "final_score": 7.97,
       "published_at": "2026-12-25T05:34:38+00:00"
     },
     {
@@ -746,7 +746,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.76,
+      "final_score": 7.75,
       "published_at": "2026-12-23T01:04:47+00:00"
     },
     {
@@ -768,7 +768,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.73,
+      "final_score": 7.72,
       "published_at": "2026-12-22T17:30:00+00:00"
     },
     {
@@ -834,7 +834,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.45,
+      "final_score": 7.44,
       "published_at": "2026-12-19T22:27:57+00:00"
     },
     {
@@ -845,7 +845,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.45,
+      "final_score": 7.44,
       "published_at": "2026-12-19T22:28:04+00:00"
     },
     {
@@ -867,7 +867,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.43,
+      "final_score": 7.42,
       "published_at": "2026-12-19T17:41:33+00:00"
     },
     {
@@ -911,7 +911,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.35,
+      "final_score": 7.34,
       "published_at": "2026-12-18T22:32:29+00:00"
     },
     {
@@ -933,7 +933,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.32,
+      "final_score": 7.31,
       "published_at": "2026-12-18T15:17:01+00:00"
     },
     {
@@ -955,7 +955,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.27,
+      "final_score": 7.26,
       "published_at": "2026-12-18T03:26:32+00:00"
     },
     {
@@ -977,7 +977,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.22,
+      "final_score": 7.21,
       "published_at": "2026-12-17T15:08:05+00:00"
     },
     {
@@ -1021,7 +1021,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.18,
+      "final_score": 7.17,
       "published_at": "2026-12-17T05:47:05+00:00"
     },
     {
@@ -1076,7 +1076,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.12,
+      "final_score": 7.11,
       "published_at": "2026-12-16T15:26:50+00:00"
     },
     {
@@ -1120,7 +1120,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.06,
+      "final_score": 7.05,
       "published_at": "2026-12-16T00:47:17+00:00"
     },
     {
@@ -1164,7 +1164,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.91,
+      "final_score": 6.9,
       "published_at": "2026-12-14T13:04:46+00:00"
     },
     {
@@ -1175,7 +1175,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.9,
+      "final_score": 6.89,
       "published_at": "2026-12-14T10:40:24+00:00"
     },
     {
@@ -1186,7 +1186,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.9,
+      "final_score": 6.89,
       "published_at": "2026-12-24T10:33:33+00:00"
     },
     {
@@ -1263,7 +1263,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.7,
+      "final_score": 6.69,
       "published_at": "2026-12-22T10:27:33+00:00"
     },
     {
@@ -1274,7 +1274,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.62,
+      "final_score": 6.61,
       "published_at": "2026-12-21T15:26:51+00:00"
     },
     {
@@ -1417,7 +1417,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.19,
+      "final_score": 6.18,
       "published_at": "2026-12-17T08:01:56+00:00"
     },
     {
@@ -1439,7 +1439,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.14,
+      "final_score": 6.13,
       "published_at": "2026-12-16T19:56:01+00:00"
     },
     {
@@ -1483,7 +1483,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.1,
+      "final_score": 6.09,
       "published_at": "2026-12-16T10:19:51+00:00"
     },
     {
@@ -1538,7 +1538,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.02,
+      "final_score": 6.01,
       "published_at": "2026-12-15T15:21:50+00:00"
     },
     {
@@ -1549,7 +1549,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.02,
+      "final_score": 6.01,
       "published_at": "2026-12-15T15:13:59+00:00"
     },
     {
@@ -1659,7 +1659,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.84,
+      "final_score": 5.83,
       "published_at": "2026-12-23T19:56:25+00:00"
     },
     {
@@ -1747,7 +1747,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.65,
+      "final_score": 5.64,
       "published_at": "2026-12-21T22:14:26+00:00"
     },
     {
@@ -1890,7 +1890,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.23,
+      "final_score": 5.22,
       "published_at": "2026-12-17T17:43:42+00:00"
     },
     {
@@ -1956,7 +1956,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.11,
+      "final_score": 5.1,
       "published_at": "2026-12-16T12:38:48+00:00"
     },
     {
@@ -1978,7 +1978,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.02,
+      "final_score": 5.01,
       "published_at": "2026-12-15T15:10:39+00:00"
     },
     {
@@ -2022,7 +2022,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.95,
+      "final_score": 4.94,
       "published_at": "2026-12-14T22:23:08+00:00"
     },
     {
@@ -2092,17 +2092,6 @@
       "published_at": "2026-12-14T13:06:50+00:00"
     },
     {
-      "id": "86cbe07bc1d61071",
-      "title": "The 8 Claude Code mods I'm using right now",
-      "summary_nl": "Acht uitbreidingen die Claude Code echt bruikbaar maken\n\nWie dagelijks met Claude Code werkt, loopt al snel tegen de beperkingen van de standaardinstellingen aan, en deze auteur deelt de acht modificaties die bij hem dagelijks in gebruik zijn, zelfs met twee 49-inch monitoren boven elkaar. Het gaat om een verzameling praktische aanpassingen, van custom commands tot workflow-tweaks, die zijn ontstaan uit puur gebruiksgemak tijdens intensief programmeerwerk. Inspirerend omdat het laat zien hoe je een AI-codeertool stap voor stap naar je eigen werkproces toe kunt buigen, in plaats van de tool te laten dicteren hoe je werkt. Wat je nodig heb je: actieve ervaring met Claude Code, basiskennis van command-line configuratie, en een uur of wat om de mods door te nemen en te testen in je eigen setup. Bron: https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
-      "url": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
-      "source": "devto",
-      "category": "ai_usecase",
-      "score": 6,
-      "final_score": 4.91,
-      "published_at": "2026-12-14T12:55:19+00:00"
-    },
-    {
       "id": "aba87660740a2885",
       "title": "Show HN: BUSE – Block Devices in Userspace",
       "summary_nl": "Een schijf die helemaal niet bestaat, totdat jouw code het zegt: BUSE maakt dat mogelijk. Het project laat zien hoe je in userspace een block device kunt bouwen dat zich voor de Linux-kernel gedraagt als een gewone harde schijf, door gebruik te maken van het NBD-protocol (Network Block Device) zonder dat er daadwerkelijk netwerkverkeer aan te pas komt. Zo kun je eigen opslag-logica schrijven, bijvoorbeeld voor testen, simulaties of experimentele bestandssystemen, zonder kernelmodules te hoeven compileren. Wat je nodig hebt: basiskennis van Linux-systeemprogrammeren (C), affiniteit met block devices en het NBD-protocol, en een paar uur om de voorbeeldcode te doorgronden en zelf aan te passen. Bron",
@@ -2112,6 +2101,17 @@
       "score": 5,
       "final_score": 4.91,
       "published_at": "2026-12-24T13:12:45+00:00"
+    },
+    {
+      "id": "86cbe07bc1d61071",
+      "title": "The 8 Claude Code mods I'm using right now",
+      "summary_nl": "Acht uitbreidingen die Claude Code echt bruikbaar maken\n\nWie dagelijks met Claude Code werkt, loopt al snel tegen de beperkingen van de standaardinstellingen aan, en deze auteur deelt de acht modificaties die bij hem dagelijks in gebruik zijn, zelfs met twee 49-inch monitoren boven elkaar. Het gaat om een verzameling praktische aanpassingen, van custom commands tot workflow-tweaks, die zijn ontstaan uit puur gebruiksgemak tijdens intensief programmeerwerk. Inspirerend omdat het laat zien hoe je een AI-codeertool stap voor stap naar je eigen werkproces toe kunt buigen, in plaats van de tool te laten dicteren hoe je werkt. Wat je nodig heb je: actieve ervaring met Claude Code, basiskennis van command-line configuratie, en een uur of wat om de mods door te nemen en te testen in je eigen setup. Bron: https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+      "url": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 4.9,
+      "published_at": "2026-12-14T12:55:19+00:00"
     },
     {
       "id": "d133741a2da2939d",
@@ -2132,7 +2132,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.89,
+      "final_score": 4.88,
       "published_at": "2026-12-24T08:12:25+00:00"
     },
     {
@@ -2154,7 +2154,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.83,
+      "final_score": 4.82,
       "published_at": "2026-12-23T17:46:50+00:00"
     },
     {
@@ -2176,7 +2176,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.79,
+      "final_score": 4.78,
       "published_at": "2026-12-23T07:51:23+00:00"
     },
     {
@@ -2187,7 +2187,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.76,
+      "final_score": 4.75,
       "published_at": "2026-12-23T01:01:59+00:00"
     },
     {
@@ -2198,7 +2198,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.76,
+      "final_score": 4.75,
       "published_at": "2026-12-23T00:58:40+00:00"
     },
     {
@@ -2231,7 +2231,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.72,
+      "final_score": 4.71,
       "published_at": "2026-12-22T15:01:42+00:00"
     },
     {
@@ -2253,7 +2253,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.64,
+      "final_score": 4.63,
       "published_at": "2026-12-21T19:52:37+00:00"
     },
     {
@@ -2451,7 +2451,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.14,
+      "final_score": 4.13,
       "published_at": "2026-12-16T20:07:25+00:00"
     },
     {
@@ -2495,7 +2495,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.1,
+      "final_score": 4.09,
       "published_at": "2026-12-16T10:14:21+00:00"
     },
     {
@@ -2660,7 +2660,7 @@
       "source": "rss:openai_news",
       "category": "ai_release",
       "score": 4,
-      "final_score": 3.29,
+      "final_score": 3.28,
       "published_at": "2026-12-18T08:00:00+00:00"
     }
   ]
