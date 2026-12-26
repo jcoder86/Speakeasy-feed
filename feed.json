@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:53:01.003136+00:00",
+  "generated_at": "2026-12-26T11:22:57.343271+00:00",
   "items": [
     {
       "id": "00f8a59f86949bd8",
@@ -119,7 +119,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.67,
+      "final_score": 9.66,
       "published_at": "2026-12-23T02:52:30+00:00"
     },
     {
@@ -141,7 +141,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.65,
+      "final_score": 9.64,
       "published_at": "2026-12-22T21:57:43+00:00"
     },
     {
@@ -284,7 +284,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.89,
+      "final_score": 8.88,
       "published_at": "2026-12-15T07:17:07+00:00"
     },
     {
@@ -361,7 +361,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.72,
+      "final_score": 8.71,
       "published_at": "2026-12-23T14:41:08+00:00"
     },
     {
@@ -427,7 +427,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.6,
+      "final_score": 8.59,
       "published_at": "2026-12-22T10:00:21+00:00"
     },
     {
@@ -438,7 +438,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.6,
+      "final_score": 8.59,
       "published_at": "2026-12-22T09:53:39+00:00"
     },
     {
@@ -460,7 +460,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.54,
+      "final_score": 8.53,
       "published_at": "2026-12-21T19:21:41+00:00"
     },
     {
@@ -559,7 +559,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.12,
+      "final_score": 8.11,
       "published_at": "2026-12-17T14:55:00+00:00"
     },
     {
@@ -614,7 +614,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.05,
+      "final_score": 8.04,
       "published_at": "2026-12-16T21:50:17+00:00"
     },
     {
@@ -647,7 +647,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.94,
+      "final_score": 7.93,
       "published_at": "2026-12-25T19:40:55+00:00"
     },
     {
@@ -658,7 +658,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.93,
+      "final_score": 7.92,
       "published_at": "2026-12-25T17:03:56+00:00"
     },
     {
@@ -702,7 +702,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.87,
+      "final_score": 7.86,
       "published_at": "2026-12-15T02:48:19+00:00"
     },
     {
@@ -889,7 +889,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.37,
+      "final_score": 7.36,
       "published_at": "2026-12-20T02:43:03+00:00"
     },
     {
@@ -955,7 +955,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.32,
+      "final_score": 7.31,
       "published_at": "2026-12-19T14:56:00+00:00"
     },
     {
@@ -1120,7 +1120,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.05,
+      "final_score": 7.04,
       "published_at": "2026-12-16T22:04:09+00:00"
     },
     {
@@ -1153,7 +1153,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.02,
+      "final_score": 7.01,
       "published_at": "2026-12-16T14:54:00+00:00"
     },
     {
@@ -1164,7 +1164,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.02,
+      "final_score": 7.01,
       "published_at": "2026-12-16T14:46:24+00:00"
     },
     {
@@ -1318,7 +1318,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.71,
+      "final_score": 6.7,
       "published_at": "2026-12-23T12:25:59+00:00"
     },
     {
@@ -1516,7 +1516,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.14,
+      "final_score": 6.13,
       "published_at": "2026-12-17T19:35:30+00:00"
     },
     {
@@ -1560,7 +1560,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.04,
+      "final_score": 6.03,
       "published_at": "2026-12-16T19:19:40+00:00"
     },
     {
@@ -1571,7 +1571,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.04,
+      "final_score": 6.03,
       "published_at": "2026-12-16T19:34:37+00:00"
     },
     {
@@ -1630,17 +1630,6 @@
       "published_at": "2026-12-15T23:47:48+00:00"
     },
     {
-      "id": "2d5558ab263fa0b6",
-      "title": "A Public Acme CA That Signs with ML-DSA – Smallstep",
-      "summary_nl": "Post-kwantumcertificaten in de praktijk: Smallstep laat zien hoe het moet\n\nSmallstep heeft een publieke ACME-certificaatautoriteit gebouwd die certificaten ondertekent met ML-DSA, de post-kwantumhandtekeningstandaard die NIST heeft vastgesteld als opvolger van RSA en ECDSA. Het bijzondere is dat deze CA gewoon via het bestaande ACME-protocol werkt, hetzelfde protocol dat Let's Encrypt gebruikt, waardoor ontwikkelaars nu concreet kunnen testen hoe hun systemen omgaan met post-kwantumcertificaten zonder hun hele certificaatketen om te hoeven bouwen. Inspirerend omdat het een abstract dreigingsbeeld (quantum computers die huidige encryptie kunnen kraken) omzet in iets tastbaars waar je vandaag al mee kunt experimenteren. Wat je nodig hebt: basiskennis van TLS/certificaten en ACME-clients zoals certbot; het testen zelf kost een paar uur, vooral om te zien of je software-stack (browsers, libraries) al overweg kan met de grotere ML-DSA-sleutels en -handtekeningen. Bron: https://pqc.step.toys/",
-      "url": "https://pqc.step.toys/",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 7,
-      "final_score": 5.94,
-      "published_at": "2026-12-15T19:40:08+00:00"
-    },
-    {
       "id": "a92e7cbafeb2985b",
       "title": "Roughly Here: Finds where you are from network delay alone",
       "summary_nl": "Hoe nauwkeurig verraadt internetvertraging je locatie? Roughly Here bepaalt waar je ongeveer bent puur op basis van netwerklatentie, zonder GPS of IP-geolocatiedatabases te gebruiken. Het idee is dat de tijd die dataverkeer nodig heeft om servers op verschillende plekken te bereiken, indirect iets zegt over jouw fysieke afstand tot die servers, en daaruit valt een schatting van je positie te destilleren. Inspirerend omdat het laat zien hoeveel informatie er schuilgaat in iets dat we normaal als ruis beschouwen, en hoe creatief gebruik van bestaande netwerkinfrastructuur verrassende toepassingen oplevert. Wat je nodig hebt: geen speciale kennis om het uit te proberen, je kunt de site direct bezoeken, voor wie de achterliggende techniek wil begrijpen is basiskennis van netwerklatentie en triangulatie handig. Bron: https://roughlyhere.com/",
@@ -1650,6 +1639,17 @@
       "score": 6,
       "final_score": 5.94,
       "published_at": "2026-12-25T20:55:43+00:00"
+    },
+    {
+      "id": "2d5558ab263fa0b6",
+      "title": "A Public Acme CA That Signs with ML-DSA – Smallstep",
+      "summary_nl": "Post-kwantumcertificaten in de praktijk: Smallstep laat zien hoe het moet\n\nSmallstep heeft een publieke ACME-certificaatautoriteit gebouwd die certificaten ondertekent met ML-DSA, de post-kwantumhandtekeningstandaard die NIST heeft vastgesteld als opvolger van RSA en ECDSA. Het bijzondere is dat deze CA gewoon via het bestaande ACME-protocol werkt, hetzelfde protocol dat Let's Encrypt gebruikt, waardoor ontwikkelaars nu concreet kunnen testen hoe hun systemen omgaan met post-kwantumcertificaten zonder hun hele certificaatketen om te hoeven bouwen. Inspirerend omdat het een abstract dreigingsbeeld (quantum computers die huidige encryptie kunnen kraken) omzet in iets tastbaars waar je vandaag al mee kunt experimenteren. Wat je nodig hebt: basiskennis van TLS/certificaten en ACME-clients zoals certbot; het testen zelf kost een paar uur, vooral om te zien of je software-stack (browsers, libraries) al overweg kan met de grotere ML-DSA-sleutels en -handtekeningen. Bron: https://pqc.step.toys/",
+      "url": "https://pqc.step.toys/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 5.93,
+      "published_at": "2026-12-15T19:40:08+00:00"
     },
     {
       "id": "186f727486d615ea",
@@ -1769,7 +1769,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.76,
+      "final_score": 5.75,
       "published_at": "2026-12-24T00:32:37+00:00"
     },
     {
@@ -1824,7 +1824,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.63,
+      "final_score": 5.62,
       "published_at": "2026-12-22T16:53:20+00:00"
     },
     {
@@ -1835,7 +1835,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.63,
+      "final_score": 5.62,
       "published_at": "2026-12-22T16:57:38+00:00"
     },
     {
@@ -1901,7 +1901,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.36,
+      "final_score": 5.35,
       "published_at": "2026-12-20T00:19:07+00:00"
     },
     {
@@ -1923,7 +1923,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.25,
+      "final_score": 5.24,
       "published_at": "2026-12-18T21:51:46+00:00"
     },
     {
@@ -1934,7 +1934,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.25,
+      "final_score": 5.24,
       "published_at": "2026-12-18T21:51:21+00:00"
     },
     {
@@ -1956,7 +1956,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.22,
+      "final_score": 5.21,
       "published_at": "2026-12-18T14:57:47+00:00"
     },
     {
@@ -1989,7 +1989,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.15,
+      "final_score": 5.14,
       "published_at": "2026-12-17T21:44:11+00:00"
     },
     {
@@ -2099,7 +2099,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.96,
+      "final_score": 4.95,
       "published_at": "2026-12-26T00:25:10+00:00"
     },
     {
@@ -2143,7 +2143,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.87,
+      "final_score": 4.86,
       "published_at": "2026-12-15T02:43:15+00:00"
     },
     {
@@ -2154,7 +2154,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.87,
+      "final_score": 4.86,
       "published_at": "2026-12-25T02:49:27+00:00"
     },
     {
@@ -2220,7 +2220,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.82,
+      "final_score": 4.81,
       "published_at": "2026-12-14T14:47:50+00:00"
     },
     {
@@ -2264,7 +2264,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.81,
+      "final_score": 4.8,
       "published_at": "2026-12-24T12:09:19+00:00"
     },
     {
@@ -2451,7 +2451,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.37,
+      "final_score": 4.36,
       "published_at": "2026-12-20T02:44:21+00:00"
     },
     {
@@ -2473,7 +2473,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.29,
+      "final_score": 4.28,
       "published_at": "2026-12-19T07:25:36+00:00"
     },
     {
@@ -2550,7 +2550,7 @@
       "source": "rss:google_ai",
       "category": "ai_release",
       "score": 5,
-      "final_score": 4.13,
+      "final_score": 4.12,
       "published_at": "2026-12-17T17:00:00+00:00"
     },
     {
@@ -2572,7 +2572,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.09,
+      "final_score": 4.08,
       "published_at": "2026-12-17T07:36:27+00:00"
     },
     {
@@ -2583,7 +2583,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.06,
+      "final_score": 4.05,
       "published_at": "2026-12-17T00:17:40+00:00"
     },
     {
@@ -2616,7 +2616,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.02,
+      "final_score": 4.01,
       "published_at": "2026-12-16T14:40:51+00:00"
     },
     {
@@ -2682,7 +2682,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.92,
+      "final_score": 3.91,
       "published_at": "2026-12-15T14:53:59+00:00"
     },
     {
@@ -2759,7 +2759,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.81,
+      "final_score": 3.8,
       "published_at": "2026-12-14T12:20:10+00:00"
     },
     {
