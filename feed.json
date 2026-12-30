@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:41:46.089289+00:00",
+  "generated_at": "2026-12-30T12:27:22.084917+00:00",
   "items": [
     {
       "id": "5ef9546493f58ce3",
@@ -9,7 +9,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.93,
+      "final_score": 10.92,
       "published_at": "2026-12-29T18:22:09+00:00"
     },
     {
@@ -20,7 +20,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.36,
+      "final_score": 10.35,
       "published_at": "2026-12-24T01:17:11+00:00"
     },
     {
@@ -31,7 +31,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.21,
+      "final_score": 10.2,
       "published_at": "2026-12-22T13:28:59+00:00"
     },
     {
@@ -86,7 +86,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 9.51,
+      "final_score": 9.5,
       "published_at": "2026-12-15T13:09:15+00:00"
     },
     {
@@ -112,17 +112,6 @@
       "published_at": "2026-12-24T16:04:57+00:00"
     },
     {
-      "id": "af488b51cb5d02f5",
-      "title": "Show HN: Oncebitten – helps agents learn from errors and corrections",
-      "summary_nl": "Eén keer gebeten, daarna geleerd: Oncebitten zorgt dat AI-agents hun eigen fouten onthouden. De tool legt correcties en foutmeldingen vast die een agent tegenkomt tijdens het werk, en voedt die terug als context zodat dezelfde vergissing niet opnieuw wordt gemaakt. Het idee is simpel maar effectief: in plaats van elke sessie blanco te beginnen, bouwt de agent stap voor stap een geheugen van eigen missers op, wat vooral handig is bij herhalende taken zoals coderen of scripting. Wat je nodig hebt: een werkende agent-opstelling (bijvoorbeeld met een LLM-gestuurde coding assistant), wat vertrouwdheid met het koppelen van tools aan een agent-workflow, en een halfuurtje om Oncebitten te installeren en te testen, zie github.com/bcmyguest/oncebitten.",
-      "url": "https://github.com/bcmyguest/oncebitten",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 10,
-      "final_score": 9.42,
-      "published_at": "2026-12-24T15:54:27+00:00"
-    },
-    {
       "id": "fd1148929c8942f6",
       "title": "AI Dev: Specs Don't Work",
       "summary_nl": "Specs die niet werken: wat als je AI-agent zich niet aan het script houdt? De auteur beschrijft hoe hij agents liet werken binnen een strak gestructureerd ontwikkelproces met vooraf opgestelde specificaties, maar merkte dat die specs in de praktijk telkens knelden zodra de AI zelf keuzes moest maken tijdens het coderen. In plaats van strikte documentatie vooraf, pleit hij voor een meer iteratieve aanpak waarbij je bijstuurt terwijl de agent werkt, omdat de werkelijkheid van AI-gegenereerde code zich niet laat vangen in statische regels. Inspirerend omdat het een eerlijke, praktijkgerichte blik geeft op de grenzen van planning in AI-ondersteunde softwareontwikkeling, iets waar veel teams nu tegenaan lopen. Wat je nodig hebt: ervaring met het opzetten van een AI-coding work",
@@ -134,6 +123,17 @@
       "published_at": "2026-12-24T16:12:22+00:00"
     },
     {
+      "id": "af488b51cb5d02f5",
+      "title": "Show HN: Oncebitten – helps agents learn from errors and corrections",
+      "summary_nl": "Eén keer gebeten, daarna geleerd: Oncebitten zorgt dat AI-agents hun eigen fouten onthouden. De tool legt correcties en foutmeldingen vast die een agent tegenkomt tijdens het werk, en voedt die terug als context zodat dezelfde vergissing niet opnieuw wordt gemaakt. Het idee is simpel maar effectief: in plaats van elke sessie blanco te beginnen, bouwt de agent stap voor stap een geheugen van eigen missers op, wat vooral handig is bij herhalende taken zoals coderen of scripting. Wat je nodig hebt: een werkende agent-opstelling (bijvoorbeeld met een LLM-gestuurde coding assistant), wat vertrouwdheid met het koppelen van tools aan een agent-workflow, en een halfuurtje om Oncebitten te installeren en te testen, zie github.com/bcmyguest/oncebitten.",
+      "url": "https://github.com/bcmyguest/oncebitten",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 10,
+      "final_score": 9.41,
+      "published_at": "2026-12-24T15:54:27+00:00"
+    },
+    {
       "id": "6b2164a3bdad2b54",
       "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
       "summary_nl": "Een redeneermodel van 26 miljard parameters dat past op een USB-stick: Neutrino-2 claimt frontier-niveau redeneerprestaties te leveren in een bestand van slechts 4,8 GB. De truc zit in agressieve compressietechnieken die de modelgrootte drastisch terugbrengen zonder dat de reasoning-capaciteiten evenredig inboeten, wat betekent dat je zware taken potentieel lokaal kunt draaien in plaats van via een cloud-API. Inspirerend omdat dit de drempel verlaagt voor wie geavanceerde AI wil inzetten zonder dure GPU-clusters of doorlopende API-kosten. Wat je nodig hebt: een machine met voldoende RAM om een model van deze omvang te laden (reken op minimaal 8-16 GB werkgehe",
@@ -141,7 +141,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.38,
+      "final_score": 9.37,
       "published_at": "2026-12-24T06:01:58+00:00"
     },
     {
@@ -185,7 +185,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.17,
+      "final_score": 9.16,
       "published_at": "2026-12-22T03:39:25+00:00"
     },
     {
@@ -211,17 +211,6 @@
       "published_at": "2026-12-20T13:51:21+00:00"
     },
     {
-      "id": "91137ad95cf58b67",
-      "title": "RitOnchain/opentick",
-      "summary_nl": "Eén binary, geen abonnement: opentick daagt TradingView uit\n\nOpentick is een open-source alternatief voor TradingView, volledig ondergebracht in één native binary geschreven in Rattle, de taal van Anthropic. De interface weegt slechts 120 KB, het geheugengebruik blijft steken rond 8 MB RAM, en er zijn geen externe dependencies, geen account en geen API-sleutels nodig om te starten. Inspirerend omdat het laat zien hoeveel lichter financiële softwaretools kunnen zijn dan de gangbare, zware cloud-gebaseerde platforms. Wat je nodig hebt: een systeem waarop je de binary kunt draaien, basiskennis van command-line tools, en een halfuurtje om de installatie en eerste configuratie te doorlopen. Bron: https://github.com/RitOnchain/opentick",
-      "url": "https://github.com/RitOnchain/opentick",
-      "source": "github",
-      "category": "ai_usecase",
-      "score": 10,
-      "final_score": 8.93,
-      "published_at": "2026-12-19T18:23:00+00:00"
-    },
-    {
       "id": "c57b7e15da3c5e3b",
       "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
       "summary_nl": "Je eigen AI-gesprekken, nooit meer kwijt\n\nWie regelmatig met ChatGPT, Claude of andere AI-assistenten werkt, kent het probleem: nuttige gesprekken raken verspreid over verschillende tools en zijn later lastig terug te vinden. Fiche is een self-hosted tool die al je AI-chats archiveert op je eigen server en ze direct doorzoekbaar maakt, zodat je zelf de controle houdt over waar die data blijft. Inspirerend omdat het laat zien dat je niet afhankelijk hoeft te zijn van de zoekfunctie (of het geheugen) van losse AI-platforms om grip te houden op je eigen kennis. Wat je nodig hebt: een eigen server of NAS om te hosten, basis ervaring met Docker of vergelijkbare self-hosting tools, en een uurtje om de koppeling met je AI-tools in te stellen. Meer op https://github.com/ameesme/fiche.",
@@ -231,6 +220,17 @@
       "score": 9,
       "final_score": 8.93,
       "published_at": "2026-12-29T19:53:18+00:00"
+    },
+    {
+      "id": "91137ad95cf58b67",
+      "title": "RitOnchain/opentick",
+      "summary_nl": "Eén binary, geen abonnement: opentick daagt TradingView uit\n\nOpentick is een open-source alternatief voor TradingView, volledig ondergebracht in één native binary geschreven in Rattle, de taal van Anthropic. De interface weegt slechts 120 KB, het geheugengebruik blijft steken rond 8 MB RAM, en er zijn geen externe dependencies, geen account en geen API-sleutels nodig om te starten. Inspirerend omdat het laat zien hoeveel lichter financiële softwaretools kunnen zijn dan de gangbare, zware cloud-gebaseerde platforms. Wat je nodig hebt: een systeem waarop je de binary kunt draaien, basiskennis van command-line tools, en een halfuurtje om de installatie en eerste configuratie te doorlopen. Bron: https://github.com/RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 10,
+      "final_score": 8.92,
+      "published_at": "2026-12-19T18:23:00+00:00"
     },
     {
       "id": "014fff1eb78e78fd",
@@ -273,7 +273,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.89,
+      "final_score": 8.88,
       "published_at": "2026-12-29T08:28:27+00:00"
     },
     {
@@ -295,7 +295,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.84,
+      "final_score": 8.83,
       "published_at": "2026-12-28T20:35:45+00:00"
     },
     {
@@ -350,7 +350,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.65,
+      "final_score": 8.64,
       "published_at": "2026-12-16T22:33:43+00:00"
     },
     {
@@ -361,7 +361,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.63,
+      "final_score": 8.62,
       "published_at": "2026-12-26T18:11:13+00:00"
     },
     {
@@ -372,7 +372,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.61,
+      "final_score": 8.6,
       "published_at": "2026-12-16T12:56:18+00:00"
     },
     {
@@ -427,7 +427,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.53,
+      "final_score": 8.52,
       "published_at": "2026-12-25T17:48:18+00:00"
     },
     {
@@ -504,7 +504,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.4,
+      "final_score": 8.39,
       "published_at": "2026-12-14T10:48:45+00:00"
     },
     {
@@ -570,7 +570,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.25,
+      "final_score": 8.24,
       "published_at": "2026-12-22T23:08:23+00:00"
     },
     {
@@ -614,7 +614,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.16,
+      "final_score": 8.15,
       "published_at": "2026-12-22T01:24:01+00:00"
     },
     {
@@ -680,7 +680,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.83,
+      "final_score": 7.82,
       "published_at": "2026-12-18T18:04:36+00:00"
     },
     {
@@ -735,7 +735,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.75,
+      "final_score": 7.74,
       "published_at": "2026-12-17T22:45:21+00:00"
     },
     {
@@ -746,7 +746,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.75,
+      "final_score": 7.74,
       "published_at": "2026-12-17T22:30:17+00:00"
     },
     {
@@ -757,7 +757,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.75,
+      "final_score": 7.74,
       "published_at": "2026-12-27T22:55:25+00:00"
     },
     {
@@ -856,7 +856,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.63,
+      "final_score": 7.62,
       "published_at": "2026-12-16T18:14:11+00:00"
     },
     {
@@ -867,7 +867,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.6,
+      "final_score": 7.59,
       "published_at": "2026-12-16T11:04:37+00:00"
     },
     {
@@ -911,7 +911,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.49,
+      "final_score": 7.48,
       "published_at": "2026-12-25T08:06:54+00:00"
     },
     {
@@ -944,7 +944,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.45,
+      "final_score": 7.44,
       "published_at": "2026-12-24T23:08:09+00:00"
     },
     {
@@ -988,7 +988,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.32,
+      "final_score": 7.31,
       "published_at": "2026-12-23T15:29:43+00:00"
     },
     {
@@ -1021,7 +1021,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.28,
+      "final_score": 7.27,
       "published_at": "2026-12-23T06:18:49+00:00"
     },
     {
@@ -1032,7 +1032,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.28,
+      "final_score": 7.27,
       "published_at": "2026-12-23T06:08:00+00:00"
     },
     {
@@ -1043,7 +1043,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.26,
+      "final_score": 7.25,
       "published_at": "2026-12-23T01:04:47+00:00"
     },
     {
@@ -1109,7 +1109,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.03,
+      "final_score": 7.02,
       "published_at": "2026-12-20T17:54:24+00:00"
     },
     {
@@ -1179,17 +1179,6 @@
       "published_at": "2026-12-19T16:13:11+00:00"
     },
     {
-      "id": "123a25d231950b96",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary_nl": "Klein model, groot gebaar: Marlin-4B daagt de gevestigde orde uit\n\nMarlin-4B is een taalmodel van slechts 2,6 GB dat op benchmarks beter presteert dan veel grotere modellen als Mistral 24B en Gemma 12B, en dat met een verwerkingssnelheid van 115 tokens per seconde. De slimme vondst zit in de verhouding tussen omvang en prestatie: waar de trend lang was om modellen steeds groter te maken, laat dit project zien dat gerichte optimalisatie een compacter model net zo capabel kan maken. Inspirerend omdat het de aanname doorbreekt dat kwaliteit per se gepaard gaat met meer rekenkracht en opslag, wat deuren opent voor lokale toepassingen op bescheiden hardware. Wat je nodig hebt: basiskennis van het draaien van taalmodellen (bijvoorbeeld via tools als llama.cpp of vergelijkbare runtimes), een machine met voldoende geheugen voor een model van deze omvang, en de bereidheid om de documentatie op GitHub door te nem",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 7,
-      "final_score": 6.92,
-      "published_at": "2026-12-29T15:45:09+00:00"
-    },
-    {
       "id": "40ca5041fcdd22ae",
       "title": "Small, quirky, needy: building language models from scratch [video]",
       "summary_nl": "Zelf een taalmodel bouwen klinkt als iets voor techreuzen met oneindige rekenkracht, maar deze talk van 40C3 laat zien dat het ook op kleine schaal kan, met alle eigenaardigheden van dien. De presentatie behandelt hoe je vanaf nul een taalmodel opzet en traint, en welke praktische en conceptuele keuzes daarbij komen kijken, van architectuur tot de data die je voedt. Vooral de ondertoon is verfrissend: kleine modellen zijn geen afgeslankte versie van grote, maar hebben hun eigen gedrag en beperkingen die juist veel leren over hoe taalmodellen in de kern werken. Wat je nodig hebt: basiskennis van machine learning en Python, en zo'n uur de tijd om de video te bekijken; praktische experimenten vragen daarna wat rekenkracht maar geen datacenter. Bron: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
@@ -1199,6 +1188,17 @@
       "score": 7,
       "final_score": 6.92,
       "published_at": "2026-12-29T16:30:26+00:00"
+    },
+    {
+      "id": "123a25d231950b96",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary_nl": "Klein model, groot gebaar: Marlin-4B daagt de gevestigde orde uit\n\nMarlin-4B is een taalmodel van slechts 2,6 GB dat op benchmarks beter presteert dan veel grotere modellen als Mistral 24B en Gemma 12B, en dat met een verwerkingssnelheid van 115 tokens per seconde. De slimme vondst zit in de verhouding tussen omvang en prestatie: waar de trend lang was om modellen steeds groter te maken, laat dit project zien dat gerichte optimalisatie een compacter model net zo capabel kan maken. Inspirerend omdat het de aanname doorbreekt dat kwaliteit per se gepaard gaat met meer rekenkracht en opslag, wat deuren opent voor lokale toepassingen op bescheiden hardware. Wat je nodig hebt: basiskennis van het draaien van taalmodellen (bijvoorbeeld via tools als llama.cpp of vergelijkbare runtimes), een machine met voldoende geheugen voor een model van deze omvang, en de bereidheid om de documentatie op GitHub door te nem",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.91,
+      "published_at": "2026-12-29T15:45:09+00:00"
     },
     {
       "id": "2a15f46486033dd6",
@@ -1252,7 +1252,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.85,
+      "final_score": 6.84,
       "published_at": "2026-12-18T22:32:29+00:00"
     },
     {
@@ -1274,7 +1274,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.84,
+      "final_score": 6.83,
       "published_at": "2026-12-28T20:36:38+00:00"
     },
     {
@@ -1318,7 +1318,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.77,
+      "final_score": 6.76,
       "published_at": "2026-12-18T03:26:32+00:00"
     },
     {
@@ -1373,7 +1373,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 8,
-      "final_score": 6.71,
+      "final_score": 6.7,
       "published_at": "2026-12-17T13:15:00+00:00"
     },
     {
@@ -1384,7 +1384,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.68,
+      "final_score": 6.67,
       "published_at": "2026-12-17T05:47:05+00:00"
     },
     {
@@ -1450,7 +1450,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.62,
+      "final_score": 6.61,
       "published_at": "2026-12-16T15:26:50+00:00"
     },
     {
@@ -1505,7 +1505,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.55,
+      "final_score": 6.54,
       "published_at": "2026-12-25T22:36:33+00:00"
     },
     {
@@ -1560,7 +1560,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.46,
+      "final_score": 6.45,
       "published_at": "2026-12-15T01:24:02+00:00"
     },
     {
@@ -1571,7 +1571,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.42,
+      "final_score": 6.41,
       "published_at": "2026-12-14T16:01:18+00:00"
     },
     {
@@ -1582,7 +1582,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.41,
+      "final_score": 6.4,
       "published_at": "2026-12-14T13:04:46+00:00"
     },
     {
@@ -1593,7 +1593,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.4,
+      "final_score": 6.39,
       "published_at": "2026-12-14T10:40:24+00:00"
     },
     {
@@ -1604,7 +1604,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.4,
+      "final_score": 6.39,
       "published_at": "2026-12-24T10:33:33+00:00"
     },
     {
@@ -1648,7 +1648,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.22,
+      "final_score": 6.21,
       "published_at": "2026-12-22T15:58:09+00:00"
     },
     {
@@ -1659,7 +1659,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.21,
+      "final_score": 6.2,
       "published_at": "2026-12-22T13:37:05+00:00"
     },
     {
@@ -1692,7 +1692,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.12,
+      "final_score": 6.11,
       "published_at": "2026-12-21T15:26:51+00:00"
     },
     {
@@ -1714,7 +1714,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.04,
+      "final_score": 6.03,
       "published_at": "2026-12-20T20:36:23+00:00"
     },
     {
@@ -1736,7 +1736,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.93,
+      "final_score": 5.92,
       "published_at": "2026-12-19T18:19:54+00:00"
     },
     {
@@ -1762,17 +1762,6 @@
       "published_at": "2026-12-19T09:16:20+00:00"
     },
     {
-      "id": "92df4471a4f9598b",
-      "title": "OpenRouter for Uncensored Models",
-      "summary_nl": "Toegang tot AI zonder de gebruikelijke filters: een nieuw platform dat werkt als OpenRouter, maar dan specifiek voor ongecensureerde taalmodellen. Het idee is simpel: één API-laag waarmee ontwikkelaars via een vertrouwde interface toegang krijgen tot modellen die minder beperkingen opleggen dan de bekende commerciële varianten van OpenAI, Anthropic en Google. Inspirerend omdat het laat zien hoe snel de open-source AI-gemeenschap infrastructuur bouwt rond behoeften die de grote spelers bewust niet invullen, en hoe dat ook commerciële kansen oplevert voor nichegebruik zoals creatief schrijven, onderzoek of experimentele toepassingen.",
-      "url": "https://openuncensored.com",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 6,
-      "final_score": 5.86,
-      "published_at": "2026-12-29T01:30:04+00:00"
-    },
-    {
       "id": "7ca87b94c46e9a57",
       "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
       "summary_nl": "Wanneer Pip's geheugen zichzelf tegenspreekt: een AI-agent die moet kiezen tussen twee waarheden. Dit vervolg op het verhaal over Pip de robot die alles vergat, behandelt een lastig probleem bij AI-agents met geheugen: wat doe je als eerder opgeslagen informatie botst met nieuwe input. De schrijver gebruikt een toegankelijke verhaalvorm om uit te leggen hoe agents conflicterende herinneringen kunnen signaleren, wegen en oplossen, in plaats van klakkeloos de laatste of de oudste versie te geloven. Inspirerend omdat het een abstract technisch vraagstuk, geheugenconflicten in agent-architecturen, invoelbaar maakt via een simpel robotpersonage. Wat je nodig heb je: geen voorkennis van AI nodig voor het verhaal zelf, een half uur leestijd, en interesse in agentgeheugen als je de technische implicaties verder wilt uitpluizen (bron: dev.to, amananandrai).",
@@ -1782,6 +1771,17 @@
       "score": 6,
       "final_score": 5.86,
       "published_at": "2026-12-29T02:15:00+00:00"
+    },
+    {
+      "id": "92df4471a4f9598b",
+      "title": "OpenRouter for Uncensored Models",
+      "summary_nl": "Toegang tot AI zonder de gebruikelijke filters: een nieuw platform dat werkt als OpenRouter, maar dan specifiek voor ongecensureerde taalmodellen. Het idee is simpel: één API-laag waarmee ontwikkelaars via een vertrouwde interface toegang krijgen tot modellen die minder beperkingen opleggen dan de bekende commerciële varianten van OpenAI, Anthropic en Google. Inspirerend omdat het laat zien hoe snel de open-source AI-gemeenschap infrastructuur bouwt rond behoeften die de grote spelers bewust niet invullen, en hoe dat ook commerciële kansen oplevert voor nichegebruik zoals creatief schrijven, onderzoek of experimentele toepassingen.",
+      "url": "https://openuncensored.com",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.85,
+      "published_at": "2026-12-29T01:30:04+00:00"
     },
     {
       "id": "b57b68ee5697aa9b",
@@ -1813,7 +1813,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.83,
+      "final_score": 5.82,
       "published_at": "2026-12-18T18:23:16+00:00"
     },
     {
@@ -1824,7 +1824,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.83,
+      "final_score": 5.82,
       "published_at": "2026-12-28T18:16:03+00:00"
     },
     {
@@ -1890,7 +1890,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.77,
+      "final_score": 5.76,
       "published_at": "2026-12-18T04:02:07+00:00"
     },
     {
@@ -1901,7 +1901,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.74,
+      "final_score": 5.73,
       "published_at": "2026-12-17T20:44:55+00:00"
     },
     {
@@ -1956,7 +1956,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.67,
+      "final_score": 5.66,
       "published_at": "2026-12-27T03:57:34+00:00"
     },
     {
@@ -1967,7 +1967,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.66,
+      "final_score": 5.65,
       "published_at": "2026-12-17T01:12:08+00:00"
     },
     {
@@ -2011,7 +2011,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.63,
+      "final_score": 5.62,
       "published_at": "2026-12-16T17:54:12+00:00"
     },
     {
@@ -2033,7 +2033,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.59,
+      "final_score": 5.58,
       "published_at": "2026-12-16T08:37:07+00:00"
     },
     {
@@ -2088,7 +2088,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.52,
+      "final_score": 5.51,
       "published_at": "2026-12-15T15:21:50+00:00"
     },
     {
@@ -2121,7 +2121,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.43,
+      "final_score": 5.42,
       "published_at": "2026-12-14T18:00:33+00:00"
     },
     {
@@ -2143,7 +2143,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.42,
+      "final_score": 5.41,
       "published_at": "2026-12-14T15:48:09+00:00"
     },
     {
@@ -2154,7 +2154,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.42,
+      "final_score": 5.41,
       "published_at": "2026-12-14T15:39:14+00:00"
     },
     {
@@ -2187,7 +2187,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.4,
+      "final_score": 5.39,
       "published_at": "2026-12-24T11:07:04+00:00"
     },
     {
@@ -2275,7 +2275,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.2,
+      "final_score": 5.19,
       "published_at": "2026-12-22T11:09:18+00:00"
     },
     {
@@ -2286,7 +2286,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.2,
+      "final_score": 5.19,
       "published_at": "2026-12-22T10:58:09+00:00"
     },
     {
@@ -2308,7 +2308,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.14,
+      "final_score": 5.13,
       "published_at": "2026-12-21T20:41:55+00:00"
     },
     {
@@ -2374,7 +2374,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.94,
+      "final_score": 4.93,
       "published_at": "2026-12-19T20:49:45+00:00"
     },
     {
@@ -2407,7 +2407,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.83,
+      "final_score": 4.82,
       "published_at": "2026-12-18T18:11:44+00:00"
     },
     {
@@ -2429,7 +2429,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.8,
+      "final_score": 4.79,
       "published_at": "2026-12-18T10:45:00+00:00"
     },
     {
@@ -2440,7 +2440,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.8,
+      "final_score": 4.79,
       "published_at": "2026-12-28T10:30:31+00:00"
     },
     {
@@ -2517,7 +2517,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.73,
+      "final_score": 4.72,
       "published_at": "2026-12-17T17:43:42+00:00"
     },
     {
@@ -2616,7 +2616,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.56,
+      "final_score": 4.55,
       "published_at": "2026-12-16T01:37:29+00:00"
     },
     {
@@ -2671,7 +2671,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.51,
+      "final_score": 4.5,
       "published_at": "2026-12-25T13:35:44+00:00"
     },
     {
@@ -2737,7 +2737,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.42,
+      "final_score": 4.41,
       "published_at": "2026-12-14T15:50:47+00:00"
     },
     {
@@ -2748,7 +2748,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.42,
+      "final_score": 4.41,
       "published_at": "2026-12-24T15:38:57+00:00"
     },
     {
@@ -2770,7 +2770,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.41,
+      "final_score": 4.4,
       "published_at": "2026-12-14T13:06:50+00:00"
     },
     {
@@ -2781,7 +2781,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.41,
+      "final_score": 4.4,
       "published_at": "2026-12-24T13:12:45+00:00"
     },
     {
@@ -2792,7 +2792,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.41,
+      "final_score": 4.4,
       "published_at": "2026-12-14T12:55:19+00:00"
     },
     {
@@ -2814,7 +2814,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.39,
+      "final_score": 4.38,
       "published_at": "2026-12-24T08:12:25+00:00"
     },
     {
@@ -2825,7 +2825,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.34,
+      "final_score": 4.33,
       "published_at": "2026-12-23T20:41:53+00:00"
     },
     {
@@ -2836,7 +2836,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.33,
+      "final_score": 4.32,
       "published_at": "2026-12-23T17:46:50+00:00"
     },
     {
@@ -2847,7 +2847,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.29,
+      "final_score": 4.28,
       "published_at": "2026-12-23T08:34:17+00:00"
     },
     {
@@ -2869,7 +2869,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.26,
+      "final_score": 4.25,
       "published_at": "2026-12-23T01:01:59+00:00"
     },
     {
@@ -2880,7 +2880,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.26,
+      "final_score": 4.25,
       "published_at": "2026-12-23T00:58:40+00:00"
     },
     {
@@ -2902,7 +2902,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.22,
+      "final_score": 4.21,
       "published_at": "2026-12-22T15:53:07+00:00"
     },
     {
@@ -2946,7 +2946,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.13,
+      "final_score": 4.12,
       "published_at": "2026-12-21T18:24:44+00:00"
     },
     {
@@ -2957,7 +2957,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.1,
+      "final_score": 4.09,
       "published_at": "2026-12-21T11:00:00+00:00"
     },
     {
@@ -2968,7 +2968,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.1,
+      "final_score": 4.09,
       "published_at": "2026-12-21T11:00:00+00:00"
     },
     {
@@ -3001,7 +3001,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.95,
+      "final_score": 3.94,
       "published_at": "2026-12-19T22:47:07+00:00"
     },
     {
@@ -3023,7 +3023,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.87,
+      "final_score": 3.86,
       "published_at": "2026-12-19T03:32:27+00:00"
     },
     {
@@ -3045,7 +3045,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.81,
+      "final_score": 3.8,
       "published_at": "2026-12-18T13:13:40+00:00"
     },
     {
@@ -3133,7 +3133,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.64,
+      "final_score": 3.63,
       "published_at": "2026-12-16T20:07:25+00:00"
     },
     {
@@ -3144,7 +3144,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.62,
+      "final_score": 3.61,
       "published_at": "2026-12-16T15:30:02+00:00"
     },
     {
@@ -3188,7 +3188,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.54,
+      "final_score": 3.53,
       "published_at": "2026-12-15T20:18:04+00:00"
     },
     {
@@ -3210,7 +3210,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.52,
+      "final_score": 3.51,
       "published_at": "2026-12-15T15:44:26+00:00"
     },
     {
@@ -3243,7 +3243,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.44,
+      "final_score": 3.43,
       "published_at": "2026-12-14T20:43:21+00:00"
     },
     {
@@ -3254,7 +3254,7 @@
       "source": "rss:openai_news",
       "category": "ai_release",
       "score": 5,
-      "final_score": 3.43,
+      "final_score": 3.42,
       "published_at": "2026-12-14T18:00:00+00:00"
     },
     {
@@ -3309,7 +3309,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.4,
+      "final_score": 3.39,
       "published_at": "2026-12-14T11:12:09+00:00"
     },
     {
