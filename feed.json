@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:03:14.052148+00:00",
+  "generated_at": "2026-12-31T12:49:12.713656+00:00",
   "items": [
     {
       "id": "14c4b85d111e7fa0",
@@ -20,7 +20,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.83,
+      "final_score": 10.82,
       "published_at": "2026-12-29T18:22:09+00:00"
     },
     {
@@ -31,7 +31,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.26,
+      "final_score": 10.25,
       "published_at": "2026-12-24T01:17:11+00:00"
     },
     {
@@ -42,7 +42,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.11,
+      "final_score": 10.1,
       "published_at": "2026-12-22T13:28:59+00:00"
     },
     {
@@ -86,7 +86,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.58,
+      "final_score": 9.57,
       "published_at": "2026-12-27T06:47:44+00:00"
     },
     {
@@ -97,7 +97,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.54,
+      "final_score": 9.53,
       "published_at": "2026-12-26T21:03:07+00:00"
     },
     {
@@ -141,7 +141,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.32,
+      "final_score": 9.31,
       "published_at": "2026-12-24T16:04:57+00:00"
     },
     {
@@ -152,7 +152,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.32,
+      "final_score": 9.31,
       "published_at": "2026-12-24T16:12:22+00:00"
     },
     {
@@ -163,7 +163,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.32,
+      "final_score": 9.31,
       "published_at": "2026-12-24T15:54:27+00:00"
     },
     {
@@ -218,7 +218,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.07,
+      "final_score": 9.06,
       "published_at": "2026-12-22T03:39:25+00:00"
     },
     {
@@ -229,7 +229,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.96,
+      "final_score": 8.95,
       "published_at": "2026-12-21T01:59:29+00:00"
     },
     {
@@ -251,7 +251,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.91,
+      "final_score": 8.9,
       "published_at": "2026-12-20T13:51:21+00:00"
     },
     {
@@ -273,7 +273,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.83,
+      "final_score": 8.82,
       "published_at": "2026-12-19T18:23:00+00:00"
     },
     {
@@ -317,7 +317,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.79,
+      "final_score": 8.78,
       "published_at": "2026-12-29T08:28:27+00:00"
     },
     {
@@ -339,7 +339,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.74,
+      "final_score": 8.73,
       "published_at": "2026-12-28T20:35:45+00:00"
     },
     {
@@ -372,7 +372,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.66,
+      "final_score": 8.65,
       "published_at": "2026-12-28T01:59:43+00:00"
     },
     {
@@ -405,7 +405,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.53,
+      "final_score": 8.52,
       "published_at": "2026-12-26T18:11:13+00:00"
     },
     {
@@ -427,7 +427,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.48,
+      "final_score": 8.47,
       "published_at": "2026-12-26T06:40:48+00:00"
     },
     {
@@ -460,7 +460,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.46,
+      "final_score": 8.45,
       "published_at": "2026-12-26T01:53:14+00:00"
     },
     {
@@ -482,7 +482,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.42,
+      "final_score": 8.41,
       "published_at": "2026-12-15T16:19:24+00:00"
     },
     {
@@ -526,7 +526,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.34,
+      "final_score": 8.33,
       "published_at": "2026-12-24T21:12:20+00:00"
     },
     {
@@ -614,7 +614,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.15,
+      "final_score": 8.14,
       "published_at": "2026-12-22T23:08:23+00:00"
     },
     {
@@ -658,7 +658,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.06,
+      "final_score": 8.05,
       "published_at": "2026-12-22T01:24:01+00:00"
     },
     {
@@ -680,7 +680,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.99,
+      "final_score": 7.98,
       "published_at": "2026-12-21T08:55:01+00:00"
     },
     {
@@ -779,7 +779,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.73,
+      "final_score": 7.72,
       "published_at": "2026-12-18T18:04:36+00:00"
     },
     {
@@ -834,7 +834,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.65,
+      "final_score": 7.64,
       "published_at": "2026-12-27T22:55:25+00:00"
     },
     {
@@ -878,7 +878,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.61,
+      "final_score": 7.6,
       "published_at": "2026-12-27T13:45:12+00:00"
     },
     {
@@ -889,7 +889,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.59,
+      "final_score": 7.58,
       "published_at": "2026-12-17T08:51:46+00:00"
     },
     {
@@ -922,7 +922,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.57,
+      "final_score": 7.56,
       "published_at": "2026-12-27T04:11:48+00:00"
     },
     {
@@ -955,7 +955,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.53,
+      "final_score": 7.52,
       "published_at": "2026-12-16T18:14:11+00:00"
     },
     {
@@ -966,7 +966,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.5,
+      "final_score": 7.49,
       "published_at": "2026-12-16T11:04:37+00:00"
     },
     {
@@ -1043,7 +1043,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.35,
+      "final_score": 7.34,
       "published_at": "2026-12-24T23:08:09+00:00"
     },
     {
@@ -1098,7 +1098,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.18,
+      "final_score": 7.17,
       "published_at": "2026-12-23T06:41:55+00:00"
     },
     {
@@ -1109,7 +1109,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.18,
+      "final_score": 7.17,
       "published_at": "2026-12-23T06:35:07+00:00"
     },
     {
@@ -1120,7 +1120,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.18,
+      "final_score": 7.17,
       "published_at": "2026-12-23T06:18:49+00:00"
     },
     {
@@ -1131,7 +1131,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.18,
+      "final_score": 7.17,
       "published_at": "2026-12-23T06:08:00+00:00"
     },
     {
@@ -1153,7 +1153,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.15,
+      "final_score": 7.14,
       "published_at": "2026-12-22T23:17:36+00:00"
     },
     {
@@ -1175,7 +1175,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.01,
+      "final_score": 7.0,
       "published_at": "2026-12-21T13:58:01+00:00"
     },
     {
@@ -1186,7 +1186,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.01,
+      "final_score": 7.0,
       "published_at": "2026-12-21T13:49:52+00:00"
     },
     {
@@ -1197,7 +1197,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.94,
+      "final_score": 6.93,
       "published_at": "2026-12-20T20:53:11+00:00"
     },
     {
@@ -1267,17 +1267,6 @@
       "published_at": "2026-12-19T17:41:33+00:00"
     },
     {
-      "id": "bed9981959052c98",
-      "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
-      "summary_nl": "Verwarrende sms'jes ontcijferen zonder dat er ooit iets de telefoon verlaat: dat is het idee achter Offline SMS Buddy. De app legt verdachte of onduidelijke sms-berichten in simpele taal uit aan oudere gebruikers, volledig on-device, dus zonder dat tekst naar een server wordt gestuurd voor verwerking. Het project is gebouwd als inzending voor de Sentry Agent Tracing Challenge en combineert lokale verwerking met tracing om te zien hoe de uitleg-agent zich gedraagt. Inspirerend omdat het laat zien hoe je kwetsbare gebruikers kunt beschermen tegen phishing en scams zonder privacygevoelige data te delen. Wat je nodig hebt: ervaring met het bouwen van on-device AI-toepassingen, kennis van agent tracing (bijvoorbeeld via Sentry) en een dag of wat om de opzet te begrijpen en na te bouwen, zoals beschreven op https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej.",
-      "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
-      "source": "devto",
-      "category": "ai_usecase",
-      "score": 8,
-      "final_score": 6.82,
-      "published_at": "2026-12-19T16:13:11+00:00"
-    },
-    {
       "id": "40ca5041fcdd22ae",
       "title": "Small, quirky, needy: building language models from scratch [video]",
       "summary_nl": "Zelf een taalmodel bouwen klinkt als iets voor techreuzen met oneindige rekenkracht, maar deze talk van 40C3 laat zien dat het ook op kleine schaal kan, met alle eigenaardigheden van dien. De presentatie behandelt hoe je vanaf nul een taalmodel opzet en traint, en welke praktische en conceptuele keuzes daarbij komen kijken, van architectuur tot de data die je voedt. Vooral de ondertoon is verfrissend: kleine modellen zijn geen afgeslankte versie van grote, maar hebben hun eigen gedrag en beperkingen die juist veel leren over hoe taalmodellen in de kern werken. Wat je nodig hebt: basiskennis van machine learning en Python, en zo'n uur de tijd om de video te bekijken; praktische experimenten vragen daarna wat rekenkracht maar geen datacenter. Bron: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
@@ -1289,17 +1278,6 @@
       "published_at": "2026-12-29T16:30:26+00:00"
     },
     {
-      "id": "123a25d231950b96",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary_nl": "Klein model, groot gebaar: Marlin-4B daagt de gevestigde orde uit\n\nMarlin-4B is een taalmodel van slechts 2,6 GB dat op benchmarks beter presteert dan veel grotere modellen als Mistral 24B en Gemma 12B, en dat met een verwerkingssnelheid van 115 tokens per seconde. De slimme vondst zit in de verhouding tussen omvang en prestatie: waar de trend lang was om modellen steeds groter te maken, laat dit project zien dat gerichte optimalisatie een compacter model net zo capabel kan maken. Inspirerend omdat het de aanname doorbreekt dat kwaliteit per se gepaard gaat met meer rekenkracht en opslag, wat deuren opent voor lokale toepassingen op bescheiden hardware. Wat je nodig hebt: basiskennis van het draaien van taalmodellen (bijvoorbeeld via tools als llama.cpp of vergelijkbare runtimes), een machine met voldoende geheugen voor een model van deze omvang, en de bereidheid om de documentatie op GitHub door te nem",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 7,
-      "final_score": 6.82,
-      "published_at": "2026-12-29T15:45:09+00:00"
-    },
-    {
       "id": "036d155f23fb2d11",
       "title": "Before orbit: turning Kubernetes telemetry into certification evidence",
       "summary_nl": "Voordat het de lucht in gaat: Kubernetes-telemetrie als bewijsmateriaal voor certificering. In dit artikel beschrijft de auteur hoe hij telemetriegegevens uit een Kubernetes-cluster omzet in concreet bewijs dat nodig is om aan certificeringseisen te voldoen, nog voordat een systeem daadwerkelijk in productie of \"in de ruimte\" gaat. De slimme vondst zit in het automatiseren van die vertaalslag: in plaats van losse logs en metrics handmatig te verzamelen, worden bestaande telemetriestromen structureel ingezet als auditspoor. Inspirerend omdat het laat zien hoe infrastructuur die je toch al hebt draaien, met een beetje extra inrichting ook compliance-werk kan doen in plaats van dat als aparte klus te behandelen. Wat je nodig heb je voor: een werkend Kubernetes-cluster met monitoring (denk aan Prometheus of vergelijkbare tooling), kennis van observability-concepten, en enige tijd om telemetrie te koppelen aan specifieke certificeringseisen. Bron: https://me.bertof.net/post/before-orbit-kubernetes-certification-evidence/",
@@ -1309,6 +1287,28 @@
       "score": 7,
       "final_score": 6.82,
       "published_at": "2026-12-29T16:44:30+00:00"
+    },
+    {
+      "id": "bed9981959052c98",
+      "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+      "summary_nl": "Verwarrende sms'jes ontcijferen zonder dat er ooit iets de telefoon verlaat: dat is het idee achter Offline SMS Buddy. De app legt verdachte of onduidelijke sms-berichten in simpele taal uit aan oudere gebruikers, volledig on-device, dus zonder dat tekst naar een server wordt gestuurd voor verwerking. Het project is gebouwd als inzending voor de Sentry Agent Tracing Challenge en combineert lokale verwerking met tracing om te zien hoe de uitleg-agent zich gedraagt. Inspirerend omdat het laat zien hoe je kwetsbare gebruikers kunt beschermen tegen phishing en scams zonder privacygevoelige data te delen. Wat je nodig hebt: ervaring met het bouwen van on-device AI-toepassingen, kennis van agent tracing (bijvoorbeeld via Sentry) en een dag of wat om de opzet te begrijpen en na te bouwen, zoals beschreven op https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej.",
+      "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
+      "source": "devto",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 6.81,
+      "published_at": "2026-12-19T16:13:11+00:00"
+    },
+    {
+      "id": "123a25d231950b96",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary_nl": "Klein model, groot gebaar: Marlin-4B daagt de gevestigde orde uit\n\nMarlin-4B is een taalmodel van slechts 2,6 GB dat op benchmarks beter presteert dan veel grotere modellen als Mistral 24B en Gemma 12B, en dat met een verwerkingssnelheid van 115 tokens per seconde. De slimme vondst zit in de verhouding tussen omvang en prestatie: waar de trend lang was om modellen steeds groter te maken, laat dit project zien dat gerichte optimalisatie een compacter model net zo capabel kan maken. Inspirerend omdat het de aanname doorbreekt dat kwaliteit per se gepaard gaat met meer rekenkracht en opslag, wat deuren opent voor lokale toepassingen op bescheiden hardware. Wat je nodig hebt: basiskennis van het draaien van taalmodellen (bijvoorbeeld via tools als llama.cpp of vergelijkbare runtimes), een machine met voldoende geheugen voor een model van deze omvang, en de bereidheid om de documentatie op GitHub door te nem",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.81,
+      "published_at": "2026-12-29T15:45:09+00:00"
     },
     {
       "id": "2a15f46486033dd6",
@@ -1373,7 +1373,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.74,
+      "final_score": 6.73,
       "published_at": "2026-12-18T20:56:56+00:00"
     },
     {
@@ -1384,7 +1384,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.74,
+      "final_score": 6.73,
       "published_at": "2026-12-28T20:36:38+00:00"
     },
     {
@@ -1417,7 +1417,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.71,
+      "final_score": 6.7,
       "published_at": "2026-12-18T13:52:56+00:00"
     },
     {
@@ -1472,7 +1472,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 8,
-      "final_score": 6.61,
+      "final_score": 6.6,
       "published_at": "2026-12-17T14:00:00+00:00"
     },
     {
@@ -1593,7 +1593,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.49,
+      "final_score": 6.48,
       "published_at": "2026-12-16T08:59:17+00:00"
     },
     {
@@ -1641,17 +1641,6 @@
       "published_at": "2026-12-25T14:59:10+00:00"
     },
     {
-      "id": "f53ecd79d6451883",
-      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
-      "summary_nl": "Duizend lampjes, één kerstboom, en een hoop code: dit project laat zien wat er gebeurt als je kerstverlichting behandelt als een programmeerbare canvas in plaats van een decoratie. Geïnspireerd door Matt Parkers bekende wiskundige kerstboomprojecten, bouwde de maker een 3D-boom waarbij elk van de duizend lichtjes individueel aanstuurbaar is, zodat patronen, animaties en zelfs wiskundige visualisaties mogelijk worden. Inspirerend omdat het laat zien hoe een feestelijk, huiselijk object kan dienen als uitgangspunt voor serieuze techniek rond adresseerbare LED-strips, 3D-coördinaten en microcontrollers. Wat je nodig hebt: ervaring met programmeren (bijvoorbeeld Python of C++), adresseerbare LED-strips (zoals WS2812B), een microcontroller zoals een Raspberry Pi of Arduino, en de bereidheid om een paar avonden te besteden aan bedrading en kalibratie. Meer details over de bouw en code zijn te vinden via https://progklub.si/news/programmable-christmas-tree/.",
-      "url": "https://progklub.si/news/programmable-christmas-tree/",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 7,
-      "final_score": 6.41,
-      "published_at": "2026-12-25T13:50:14+00:00"
-    },
-    {
       "id": "59dfe4b3e1da1147",
       "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
       "summary_nl": "Eén taal, twee platforms, geen eindeloze builds meer: Swift Native laat je iOS- en Android-apps schrijven in Swift, met hot reload zodat wijzigingen direct zichtbaar zijn zonder de app te herstarten. Het project, gedeeld als Show HN, probeert de belofte van cross-platform ontwikkeling waar te maken zonder in te leveren op de native Swift-ervaring die iOS-ontwikkelaars gewend zijn. Inspirerend omdat het laat zien hoe een taal die van oorsprong Apple-only was, zich ontwikkelt tot een serieuze optie voor multiplatform werk, iets wat de klassieke Swift-versus-Kotlin discussie op scherp zet. Wat je nodig hebt: ervaring met Swift en mobiele ontwikkeling, en de bereidheid om met een vroege, door de community gebouwde tool te experimenteren, dus reken op wat uitzoekwerk en mogelijk ruwe randjes. Bron: https://github.com/cl3m/swift-native",
@@ -1663,6 +1652,17 @@
       "published_at": "2026-12-25T14:02:29+00:00"
     },
     {
+      "id": "f53ecd79d6451883",
+      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
+      "summary_nl": "Duizend lampjes, één kerstboom, en een hoop code: dit project laat zien wat er gebeurt als je kerstverlichting behandelt als een programmeerbare canvas in plaats van een decoratie. Geïnspireerd door Matt Parkers bekende wiskundige kerstboomprojecten, bouwde de maker een 3D-boom waarbij elk van de duizend lichtjes individueel aanstuurbaar is, zodat patronen, animaties en zelfs wiskundige visualisaties mogelijk worden. Inspirerend omdat het laat zien hoe een feestelijk, huiselijk object kan dienen als uitgangspunt voor serieuze techniek rond adresseerbare LED-strips, 3D-coördinaten en microcontrollers. Wat je nodig hebt: ervaring met programmeren (bijvoorbeeld Python of C++), adresseerbare LED-strips (zoals WS2812B), een microcontroller zoals een Raspberry Pi of Arduino, en de bereidheid om een paar avonden te besteden aan bedrading en kalibratie. Meer details over de bouw en code zijn te vinden via https://progklub.si/news/programmable-christmas-tree/.",
+      "url": "https://progklub.si/news/programmable-christmas-tree/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.4,
+      "published_at": "2026-12-25T13:50:14+00:00"
+    },
+    {
       "id": "15dd2ae9f3a29928",
       "title": "Brazil's Nubank will provide an MCP server for AI agents",
       "summary_nl": "Nubank zet de deur open voor AI-agents: de Braziliaanse digitale bank, een van de grootste ter wereld in haar soort, lanceert een MCP-server waarmee AI-assistenten rechtstreeks kunnen communiceren met bankdiensten. MCP (Model Context Protocol) is de open standaard die het mogelijk maakt dat taalmodellen op een veilige, gestructureerde manier taken uitvoeren bij externe systemen, en Nubank behoort daarmee tot de eerste grote banken die dit protocol praktisch toepast. De slimme vondst is dat klanten straks via een AI-agent bankzaken kunnen laten regelen zonder zelf door menu's te klikken, wat de stap van chatbots naar actieve digitale assistenten concreet maakt. Wat je nodig hebt: geen technische kennis als consument, maar ontwikkelaars die hiermee willen experimenteren hebben basiskennis van MCP en API-integraties nodig, met een tijdsinvestering van een paar uur om de documentatie door te nemen. Bron: https://nu-mcp.nubank.com.br/?lang=en",
@@ -1670,7 +1670,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.36,
+      "final_score": 6.35,
       "published_at": "2026-12-15T01:24:02+00:00"
     },
     {
@@ -1681,7 +1681,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.32,
+      "final_score": 6.31,
       "published_at": "2026-12-14T16:01:18+00:00"
     },
     {
@@ -1725,7 +1725,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.21,
+      "final_score": 6.2,
       "published_at": "2026-12-23T13:43:24+00:00"
     },
     {
@@ -1758,7 +1758,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.12,
+      "final_score": 6.11,
       "published_at": "2026-12-22T15:58:09+00:00"
     },
     {
@@ -1769,7 +1769,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.11,
+      "final_score": 6.1,
       "published_at": "2026-12-22T13:37:05+00:00"
     },
     {
@@ -1817,15 +1817,15 @@
       "published_at": "2026-12-21T15:01:32+00:00"
     },
     {
-      "id": "edda719afc379c01",
-      "title": "cicinauramaya/NemesIIS-Mitigation",
-      "summary_nl": "Wie IIS-servers beheert, kent het gevoel: weer een kwetsbaarheid, weer handmatig patches en configuraties nalopen. NemesIIS-Mitigation is een open-source tool die dat proces automatiseert voor de specifieke RCE-kwetsbaarheid CVE-2026-142748 in Microsoft IIS en ASP.NET, door servers te scannen, te hardenen en waar nodig direct te herstellen. Inspirerend omdat het laat zien hoe de community snel reageert op nieuwe dreigingen met concrete, inzetbare tooling in plaats van alleen adviezen. Wat je nodig hebt: een Windows-server met IIS, basiskennis van PowerShell of scripting om het script te draaien en te controleren, en een uur of wat tijd om het eerst in een testomgeving te proberen voordat je het op productie loslaat. Bron: cicinauramaya/NemesIIS-Mitigation op GitHub, https://github.com/cicinauramaya/NemesIIS-Mitigation.",
-      "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-      "source": "github",
+      "id": "d2337fd2a3ce6577",
+      "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+      "summary_nl": "Regen boven de Taj Mahal: hoe een AI-model historische gebouwen tot leven wekt. De auteur gebruikte Claude Opus 5.6 om Indiase monumenten zoals de Taj Mahal in three.js na te bouwen, inclusief een weersysteem met regen, mist en licht dat verandert met de tijd van de dag. Het bijzondere zit niet alleen in de 3D-modellen zelf, maar in hoe de AI hielp met de code voor atmosferische effecten die normaal veel handwerk en shader-kennis vergen. Wat je nodig hebt: basiskennis van JavaScript en three.js, toegang tot Claude Opus, en een paar avonden experimenteren om de weereffecten werkend te krijgen. Bron: https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+      "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+      "source": "devto",
       "category": "ai_usecase",
-      "score": 7,
-      "final_score": 5.94,
-      "published_at": "2026-12-20T20:36:23+00:00"
+      "score": 6,
+      "final_score": 5.99,
+      "published_at": "2026-12-31T11:12:50+00:00"
     },
     {
       "id": "3668609253f1e962",
@@ -1837,6 +1837,17 @@
       "score": 6,
       "final_score": 5.94,
       "published_at": "2026-12-30T22:37:27+00:00"
+    },
+    {
+      "id": "edda719afc379c01",
+      "title": "cicinauramaya/NemesIIS-Mitigation",
+      "summary_nl": "Wie IIS-servers beheert, kent het gevoel: weer een kwetsbaarheid, weer handmatig patches en configuraties nalopen. NemesIIS-Mitigation is een open-source tool die dat proces automatiseert voor de specifieke RCE-kwetsbaarheid CVE-2026-142748 in Microsoft IIS en ASP.NET, door servers te scannen, te hardenen en waar nodig direct te herstellen. Inspirerend omdat het laat zien hoe de community snel reageert op nieuwe dreigingen met concrete, inzetbare tooling in plaats van alleen adviezen. Wat je nodig hebt: een Windows-server met IIS, basiskennis van PowerShell of scripting om het script te draaien en te controleren, en een uur of wat tijd om het eerst in een testomgeving te proberen voordat je het op productie loslaat. Bron: cicinauramaya/NemesIIS-Mitigation op GitHub, https://github.com/cicinauramaya/NemesIIS-Mitigation.",
+      "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 5.93,
+      "published_at": "2026-12-20T20:36:23+00:00"
     },
     {
       "id": "95fbd72b1f056476",
@@ -1879,7 +1890,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.83,
+      "final_score": 5.82,
       "published_at": "2026-12-19T18:19:54+00:00"
     },
     {
@@ -1890,7 +1901,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.8,
+      "final_score": 5.79,
       "published_at": "2026-12-29T11:30:35+00:00"
     },
     {
@@ -1923,7 +1934,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.76,
+      "final_score": 5.75,
       "published_at": "2026-12-29T01:30:04+00:00"
     },
     {
@@ -1934,7 +1945,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.75,
+      "final_score": 5.74,
       "published_at": "2026-12-18T23:17:24+00:00"
     },
     {
@@ -1945,7 +1956,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.74,
+      "final_score": 5.73,
       "published_at": "2026-12-18T20:56:48+00:00"
     },
     {
@@ -1956,7 +1967,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.73,
+      "final_score": 5.72,
       "published_at": "2026-12-18T18:23:16+00:00"
     },
     {
@@ -1967,7 +1978,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.73,
+      "final_score": 5.72,
       "published_at": "2026-12-28T18:16:03+00:00"
     },
     {
@@ -2033,7 +2044,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.67,
+      "final_score": 5.66,
       "published_at": "2026-12-18T04:02:07+00:00"
     },
     {
@@ -2044,7 +2055,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.64,
+      "final_score": 5.63,
       "published_at": "2026-12-17T20:44:55+00:00"
     },
     {
@@ -2099,7 +2110,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.57,
+      "final_score": 5.56,
       "published_at": "2026-12-27T03:57:34+00:00"
     },
     {
@@ -2176,7 +2187,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.49,
+      "final_score": 5.48,
       "published_at": "2026-12-16T08:37:07+00:00"
     },
     {
@@ -2187,7 +2198,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.46,
+      "final_score": 5.45,
       "published_at": "2026-12-16T01:42:12+00:00"
     },
     {
@@ -2209,7 +2220,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.44,
+      "final_score": 5.43,
       "published_at": "2026-12-25T20:55:43+00:00"
     },
     {
@@ -2286,7 +2297,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.32,
+      "final_score": 5.31,
       "published_at": "2026-12-14T15:48:09+00:00"
     },
     {
@@ -2319,7 +2330,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.31,
+      "final_score": 5.3,
       "published_at": "2026-12-14T13:59:18+00:00"
     },
     {
@@ -2330,7 +2341,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.3,
+      "final_score": 5.29,
       "published_at": "2026-12-24T11:07:04+00:00"
     },
     {
@@ -2374,7 +2385,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.18,
+      "final_score": 5.17,
       "published_at": "2026-12-23T06:36:28+00:00"
     },
     {
@@ -2418,7 +2429,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.1,
+      "final_score": 5.09,
       "published_at": "2026-12-22T11:09:18+00:00"
     },
     {
@@ -2429,7 +2440,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.1,
+      "final_score": 5.09,
       "published_at": "2026-12-22T10:58:09+00:00"
     },
     {
@@ -2451,7 +2462,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.04,
+      "final_score": 5.03,
       "published_at": "2026-12-21T20:41:55+00:00"
     },
     {
@@ -2462,7 +2473,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.01,
+      "final_score": 5.0,
       "published_at": "2026-12-21T13:45:26+00:00"
     },
     {
@@ -2495,19 +2506,8 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.88,
+      "final_score": 4.87,
       "published_at": "2026-12-30T06:35:19+00:00"
-    },
-    {
-      "id": "1fba08ef8e02b77a",
-      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
-      "summary_nl": "Eén taal om code te schrijven die naadloos draait op zowel je CPU als je GPU: dat is de belofte van VG, een nieuwe heterogene parallelle programmeertaal die op Hacker News werd gepresenteerd. De maker probeert het gedoe van aparte talen en frameworks voor CPU- en GPU-code (denk aan C++ naast CUDA) te vervangen door één uniforme syntax, zodat je rekenkracht slimmer kunt verdelen zonder steeds te schakelen tussen ecosystemen. Inspirerend omdat het laat zien hoe individuele ontwikkelaars taalontwerp aanpakken rond een probleem waar grote spelers als Nvidia en Intel ook mee worstelen. Wat je nodig hebt: stevige kennis van parallel programmeren en compilerconcepten, en de bereidheid om met een jong, experimenteel project te werken dat nog in ontwikkeling is. Zie de broncode en documentatie op https://github.com/Kaiyao-Ge/vg-api.",
-      "url": "https://github.com/Kaiyao-Ge/vg-api",
-      "source": "hn",
-      "category": "ai_usecase",
-      "score": 5,
-      "final_score": 4.86,
-      "published_at": "2026-12-30T02:00:08+00:00"
     },
     {
       "id": "565bd73b86672526",
@@ -2519,6 +2519,17 @@
       "score": 5,
       "final_score": 4.86,
       "published_at": "2026-12-30T02:15:00+00:00"
+    },
+    {
+      "id": "1fba08ef8e02b77a",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "summary_nl": "Eén taal om code te schrijven die naadloos draait op zowel je CPU als je GPU: dat is de belofte van VG, een nieuwe heterogene parallelle programmeertaal die op Hacker News werd gepresenteerd. De maker probeert het gedoe van aparte talen en frameworks voor CPU- en GPU-code (denk aan C++ naast CUDA) te vervangen door één uniforme syntax, zodat je rekenkracht slimmer kunt verdelen zonder steeds te schakelen tussen ecosystemen. Inspirerend omdat het laat zien hoe individuele ontwikkelaars taalontwerp aanpakken rond een probleem waar grote spelers als Nvidia en Intel ook mee worstelen. Wat je nodig hebt: stevige kennis van parallel programmeren en compilerconcepten, en de bereidheid om met een jong, experimenteel project te werken dat nog in ontwikkeling is. Zie de broncode en documentatie op https://github.com/Kaiyao-Ge/vg-api.",
+      "url": "https://github.com/Kaiyao-Ge/vg-api",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.85,
+      "published_at": "2026-12-30T02:00:08+00:00"
     },
     {
       "id": "c71978888165b7a7",
@@ -2539,7 +2550,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.84,
+      "final_score": 4.83,
       "published_at": "2026-12-19T20:49:45+00:00"
     },
     {
@@ -2572,7 +2583,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.73,
+      "final_score": 4.72,
       "published_at": "2026-12-18T18:11:44+00:00"
     },
     {
@@ -2671,7 +2682,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.63,
+      "final_score": 4.62,
       "published_at": "2026-12-17T18:33:57+00:00"
     },
     {
@@ -2715,7 +2726,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.59,
+      "final_score": 4.58,
       "published_at": "2026-12-17T09:02:00+00:00"
     },
     {
@@ -2759,7 +2770,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.53,
+      "final_score": 4.52,
       "published_at": "2026-12-16T18:45:47+00:00"
     },
     {
@@ -2781,7 +2792,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.46,
+      "final_score": 4.45,
       "published_at": "2026-12-16T01:37:29+00:00"
     },
     {
@@ -2825,7 +2836,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.41,
+      "final_score": 4.4,
       "published_at": "2026-12-15T13:41:54+00:00"
     },
     {
@@ -2836,7 +2847,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.41,
+      "final_score": 4.4,
       "published_at": "2026-12-25T13:35:44+00:00"
     },
     {
@@ -2880,7 +2891,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.33,
+      "final_score": 4.32,
       "published_at": "2026-12-14T18:45:56+00:00"
     },
     {
@@ -2902,7 +2913,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.32,
+      "final_score": 4.31,
       "published_at": "2026-12-14T15:50:47+00:00"
     },
     {
@@ -2990,7 +3001,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.24,
+      "final_score": 4.23,
       "published_at": "2026-12-23T20:41:53+00:00"
     },
     {
@@ -3012,7 +3023,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.19,
+      "final_score": 4.18,
       "published_at": "2026-12-23T08:34:17+00:00"
     },
     {
@@ -3067,7 +3078,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.12,
+      "final_score": 4.11,
       "published_at": "2026-12-22T15:53:07+00:00"
     },
     {
@@ -3089,7 +3100,7 @@
       "source": "rss:fed_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.04,
+      "final_score": 4.03,
       "published_at": "2026-12-21T21:00:00+00:00"
     },
     {
@@ -3111,7 +3122,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.03,
+      "final_score": 4.02,
       "published_at": "2026-12-21T18:24:44+00:00"
     },
     {
@@ -3122,7 +3133,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.0,
+      "final_score": 3.99,
       "published_at": "2026-12-21T11:00:00+00:00"
     },
     {
@@ -3133,7 +3144,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 4.0,
+      "final_score": 3.99,
       "published_at": "2026-12-21T11:00:00+00:00"
     },
     {
@@ -3221,7 +3232,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 3.69,
+      "final_score": 3.68,
       "published_at": "2026-12-18T09:00:00+00:00"
     },
     {
@@ -3364,7 +3375,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.43,
+      "final_score": 3.42,
       "published_at": "2026-12-15T18:36:08+00:00"
     },
     {
@@ -3375,7 +3386,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.42,
+      "final_score": 3.41,
       "published_at": "2026-12-15T15:44:26+00:00"
     },
     {
@@ -3397,7 +3408,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.4,
+      "final_score": 3.39,
       "published_at": "2026-12-15T11:35:41+00:00"
     },
     {
@@ -3408,7 +3419,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.34,
+      "final_score": 3.33,
       "published_at": "2026-12-14T20:43:21+00:00"
     },
     {
@@ -3452,7 +3463,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.31,
+      "final_score": 3.3,
       "published_at": "2026-12-14T14:00:42+00:00"
     },
     {
@@ -3474,7 +3485,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.3,
+      "final_score": 3.29,
       "published_at": "2026-12-14T11:12:09+00:00"
     },
     {
