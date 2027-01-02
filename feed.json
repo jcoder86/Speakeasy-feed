@@ -1,6 +1,17 @@
 {
-  "generated_at": "2027-01-01T13:19:50.398848+00:00",
+  "generated_at": "2027-01-02T11:14:46.591410+00:00",
   "items": [
+    {
+      "id": "288c287d7a00b821",
+      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+      "summary_nl": "Razendsnelle code-sync zonder gedoe met mounts of VPN's: dat belooft Yonder. Het is een command-line tool die je lokale codewijzigingen in realtime synchroniseert naar een remote development box via een gewone SSH-verbinding, zodat je lokaal in je vertrouwde editor kunt blijven werken terwijl de code en build draaien op een krachtigere server. De slimme vondst is dat het geen netwerk-mounts of complexe infrastructuur nodig heeft; het bouwt voort op bestaande SSH-toegang en houdt bestanden razendsnel in sync, wat vooral handig is als je lokale machine te licht is voor zware builds of containers. Wat je nodig hebt: een remote machine met SSH-toegang, de Yonder-tool geïnstalleerd aan beide kanten, en basiskennis van de commandline; qua tijdsinvestering ben je zo aan de slag, zeker als je al met remote development werkt. Bron: https://github.com/calebj0seph/yonder",
+      "url": "https://github.com/calebj0seph/yonder",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 11,
+      "final_score": 10.92,
+      "published_at": "2027-01-01T17:07:50+00:00"
+    },
     {
       "id": "14c4b85d111e7fa0",
       "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
@@ -9,7 +20,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.83,
+      "final_score": 10.74,
       "published_at": "2026-12-30T20:18:17+00:00"
     },
     {
@@ -20,7 +31,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.72,
+      "final_score": 10.63,
       "published_at": "2026-12-29T18:22:09+00:00"
     },
     {
@@ -31,7 +42,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.15,
+      "final_score": 10.06,
       "published_at": "2026-12-24T01:17:11+00:00"
     },
     {
@@ -42,7 +53,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 10.0,
+      "final_score": 9.91,
       "published_at": "2026-12-22T13:28:59+00:00"
     },
     {
@@ -53,7 +64,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 10.0,
+      "final_score": 9.91,
       "published_at": "2027-01-01T12:46:10+00:00"
     },
     {
@@ -64,7 +75,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 9.95,
+      "final_score": 9.86,
       "published_at": "2026-12-22T00:48:53+00:00"
     },
     {
@@ -75,7 +86,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.88,
+      "final_score": 9.79,
       "published_at": "2026-12-31T07:55:34+00:00"
     },
     {
@@ -86,7 +97,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.85,
+      "final_score": 9.76,
       "published_at": "2026-12-31T02:09:50+00:00"
     },
     {
@@ -97,7 +108,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.47,
+      "final_score": 9.38,
       "published_at": "2026-12-27T06:47:44+00:00"
     },
     {
@@ -108,7 +119,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.43,
+      "final_score": 9.34,
       "published_at": "2026-12-26T21:03:07+00:00"
     },
     {
@@ -119,7 +130,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 9.42,
+      "final_score": 9.33,
       "published_at": "2026-12-16T17:40:07+00:00"
     },
     {
@@ -130,7 +141,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 11,
-      "final_score": 9.3,
+      "final_score": 9.21,
       "published_at": "2026-12-15T13:09:15+00:00"
     },
     {
@@ -141,7 +152,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.23,
+      "final_score": 9.14,
       "published_at": "2026-12-24T19:48:05+00:00"
     },
     {
@@ -152,7 +163,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.21,
+      "final_score": 9.12,
       "published_at": "2026-12-24T16:04:57+00:00"
     },
     {
@@ -163,7 +174,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.21,
+      "final_score": 9.12,
       "published_at": "2026-12-24T16:12:22+00:00"
     },
     {
@@ -174,7 +185,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.21,
+      "final_score": 9.12,
       "published_at": "2026-12-24T15:54:27+00:00"
     },
     {
@@ -185,7 +196,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.17,
+      "final_score": 9.08,
       "published_at": "2026-12-24T06:01:58+00:00"
     },
     {
@@ -196,7 +207,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.06,
+      "final_score": 8.97,
       "published_at": "2026-12-23T02:52:30+00:00"
     },
     {
@@ -207,7 +218,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.05,
+      "final_score": 8.96,
       "published_at": "2026-12-23T00:47:24+00:00"
     },
     {
@@ -218,8 +229,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 9.04,
+      "final_score": 8.94,
       "published_at": "2026-12-22T21:57:43+00:00"
+    },
+    {
+      "id": "39b322c0528b9fc1",
+      "title": "Show HN: Porthog – See what's running on your localhost ports",
+      "summary_nl": "Eindelijk inzicht in dat vage poortennummer dat je al weken op je Mac ziet staan. Porthog is een klein open-source tool dat laat zien welk proces er precies draait op welke localhost-poort, iets waar je anders voor moest grasduinen met commando's als lsof of netstat. Het idee is simpel maar nuttig: een overzichtelijke lijst in plaats van terminal-gefrutsel, wat vooral prettig is als je veel lokale projecten tegelijk open hebt staan. Wat je nodig hebt: basis command-line kennis om het te installeren en draaien, en een paar minuten om het uit te proberen naast je bestaande workflow. Zie de broncode en uitleg op GitHub: https://github.com/sutharjay1/porthog.",
+      "url": "https://github.com/sutharjay1/porthog",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 9,
+      "final_score": 8.9,
+      "published_at": "2027-01-01T12:16:18+00:00"
     },
     {
       "id": "f89f85bb9b2da748",
@@ -229,7 +251,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.96,
+      "final_score": 8.87,
       "published_at": "2026-12-22T03:39:25+00:00"
     },
     {
@@ -240,7 +262,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.95,
+      "final_score": 8.86,
       "published_at": "2027-01-01T01:48:44+00:00"
     },
     {
@@ -251,7 +273,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.95,
+      "final_score": 8.86,
       "published_at": "2027-01-01T01:13:03+00:00"
     },
     {
@@ -262,7 +284,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.91,
+      "final_score": 8.82,
       "published_at": "2026-12-31T14:51:14+00:00"
     },
     {
@@ -273,7 +295,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.9,
+      "final_score": 8.81,
       "published_at": "2026-12-31T14:04:36+00:00"
     },
     {
@@ -284,7 +306,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.9,
+      "final_score": 8.8,
       "published_at": "2026-12-31T12:15:39+00:00"
     },
     {
@@ -295,7 +317,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.85,
+      "final_score": 8.76,
       "published_at": "2026-12-21T01:59:29+00:00"
     },
     {
@@ -306,7 +328,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.82,
+      "final_score": 8.73,
       "published_at": "2026-12-30T19:16:35+00:00"
     },
     {
@@ -317,7 +339,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.8,
+      "final_score": 8.71,
       "published_at": "2026-12-20T13:51:21+00:00"
     },
     {
@@ -328,7 +350,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.73,
+      "final_score": 8.64,
       "published_at": "2026-12-29T19:53:18+00:00"
     },
     {
@@ -339,7 +361,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.72,
+      "final_score": 8.63,
       "published_at": "2026-12-19T18:23:00+00:00"
     },
     {
@@ -350,7 +372,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.71,
+      "final_score": 8.61,
       "published_at": "2026-12-29T14:34:56+00:00"
     },
     {
@@ -361,7 +383,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.69,
+      "final_score": 8.6,
       "published_at": "2026-12-29T12:02:46+00:00"
     },
     {
@@ -372,7 +394,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.69,
+      "final_score": 8.59,
       "published_at": "2026-12-29T09:47:29+00:00"
     },
     {
@@ -383,7 +405,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.68,
+      "final_score": 8.59,
       "published_at": "2026-12-29T08:28:27+00:00"
     },
     {
@@ -394,7 +416,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.65,
+      "final_score": 8.56,
       "published_at": "2026-12-29T02:07:31+00:00"
     },
     {
@@ -405,7 +427,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.63,
+      "final_score": 8.54,
       "published_at": "2026-12-28T20:35:45+00:00"
     },
     {
@@ -416,7 +438,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.61,
+      "final_score": 8.52,
       "published_at": "2026-12-18T16:38:12+00:00"
     },
     {
@@ -427,7 +449,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.6,
+      "final_score": 8.51,
       "published_at": "2026-12-28T12:43:26+00:00"
     },
     {
@@ -438,7 +460,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.55,
+      "final_score": 8.46,
       "published_at": "2026-12-28T01:59:43+00:00"
     },
     {
@@ -449,7 +471,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.45,
+      "final_score": 8.36,
       "published_at": "2026-12-27T02:28:47+00:00"
     },
     {
@@ -460,7 +482,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.44,
+      "final_score": 8.35,
       "published_at": "2026-12-16T22:33:43+00:00"
     },
     {
@@ -471,7 +493,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.42,
+      "final_score": 8.33,
       "published_at": "2026-12-26T18:11:13+00:00"
     },
     {
@@ -482,7 +504,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.4,
+      "final_score": 8.31,
       "published_at": "2026-12-16T12:56:18+00:00"
     },
     {
@@ -493,7 +515,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.37,
+      "final_score": 8.28,
       "published_at": "2026-12-26T06:40:48+00:00"
     },
     {
@@ -504,7 +526,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.36,
+      "final_score": 8.27,
       "published_at": "2026-12-16T04:43:43+00:00"
     },
     {
@@ -515,7 +537,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.36,
+      "final_score": 8.27,
       "published_at": "2026-12-16T04:35:52+00:00"
     },
     {
@@ -526,7 +548,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.35,
+      "final_score": 8.26,
       "published_at": "2026-12-26T01:53:14+00:00"
     },
     {
@@ -537,7 +559,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.32,
+      "final_score": 8.23,
       "published_at": "2026-12-25T17:48:18+00:00"
     },
     {
@@ -548,7 +570,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.31,
+      "final_score": 8.22,
       "published_at": "2026-12-15T16:19:24+00:00"
     },
     {
@@ -559,7 +581,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.27,
+      "final_score": 8.18,
       "published_at": "2026-12-15T07:17:07+00:00"
     },
     {
@@ -570,7 +592,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.26,
+      "final_score": 8.17,
       "published_at": "2026-12-25T03:05:17+00:00"
     },
     {
@@ -581,7 +603,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.24,
+      "final_score": 8.15,
       "published_at": "2026-12-24T22:23:31+00:00"
     },
     {
@@ -592,7 +614,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.23,
+      "final_score": 8.14,
       "published_at": "2026-12-24T21:12:20+00:00"
     },
     {
@@ -603,7 +625,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.19,
+      "final_score": 8.1,
       "published_at": "2026-12-24T11:50:49+00:00"
     },
     {
@@ -614,7 +636,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 10,
-      "final_score": 8.19,
+      "final_score": 8.1,
       "published_at": "2026-12-14T10:48:45+00:00"
     },
     {
@@ -625,7 +647,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.11,
+      "final_score": 8.02,
       "published_at": "2026-12-23T16:29:20+00:00"
     },
     {
@@ -636,7 +658,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.11,
+      "final_score": 8.01,
       "published_at": "2026-12-23T14:41:08+00:00"
     },
     {
@@ -647,7 +669,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.1,
+      "final_score": 8.01,
       "published_at": "2026-12-23T14:20:00+00:00"
     },
     {
@@ -658,7 +680,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.06,
+      "final_score": 7.97,
       "published_at": "2026-12-23T03:00:31+00:00"
     },
     {
@@ -669,7 +691,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.05,
+      "final_score": 7.96,
       "published_at": "2026-12-23T00:49:36+00:00"
     },
     {
@@ -680,8 +702,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.04,
+      "final_score": 7.95,
       "published_at": "2026-12-22T23:08:23+00:00"
+    },
+    {
+      "id": "0869366599d4b2be",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "summary_nl": "Spraakherkenning zonder neuraal netwerk: terug naar de basis\n\nEen onderzoeker laat zien dat je spraakdetectie kunt bouwen in slechts 18 kilobyte C-code, zonder machine learning of AI-modellen. Het systeem gebruikt klassieke signaalverwerkingstechnieken om te bepalen of er gesproken wordt in een audiofragment, in plaats van te leunen op getrainde neurale netwerken die doorgaans megabytes aan gewichten en flink wat rekenkracht vergen. Inspirerend omdat het laat zien dat niet elk probleem een zware AI-oplossing nodig heeft: voor simpele, afgebakende taken kan doordachte klassieke code sneller, zuiniger en makkelijker te doorgronden zijn, wat vooral relevant is voor embedded systemen met weinig geheugen of rekenkracht. Wat je nodig hebt: kennis van digitale signaalverwerking (filters, energie- en frequentieanalyse) en C-programmeerervaring; geen GPU of trainingsdata vereist, en het doorgronden van de aanpak kost een paar uur studie. Bron: https://arxiv.org/abs/2612.49265",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 8,
+      "final_score": 7.94,
+      "published_at": "2027-01-01T20:54:03+00:00"
     },
     {
       "id": "c020e87acbf16509",
@@ -691,7 +724,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 8.02,
+      "final_score": 7.93,
       "published_at": "2026-12-22T17:33:23+00:00"
     },
     {
@@ -702,7 +735,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.99,
+      "final_score": 7.89,
       "published_at": "2026-12-22T10:00:21+00:00"
     },
     {
@@ -713,7 +746,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.99,
+      "final_score": 7.89,
       "published_at": "2026-12-22T09:53:39+00:00"
     },
     {
@@ -724,7 +757,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.95,
+      "final_score": 7.86,
       "published_at": "2026-12-22T01:24:01+00:00"
     },
     {
@@ -735,7 +768,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.93,
+      "final_score": 7.83,
       "published_at": "2026-12-21T19:21:41+00:00"
     },
     {
@@ -746,7 +779,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.88,
+      "final_score": 7.79,
       "published_at": "2026-12-21T08:55:01+00:00"
     },
     {
@@ -757,7 +790,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.85,
+      "final_score": 7.76,
       "published_at": "2026-12-21T00:43:56+00:00"
     },
     {
@@ -768,7 +801,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.84,
+      "final_score": 7.75,
       "published_at": "2026-12-30T23:52:55+00:00"
     },
     {
@@ -779,7 +812,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.83,
+      "final_score": 7.74,
       "published_at": "2026-12-30T19:51:05+00:00"
     },
     {
@@ -790,7 +823,7 @@
       "source": "rss:fed_press",
       "category": "macro",
       "score": 8,
-      "final_score": 7.82,
+      "final_score": 7.73,
       "published_at": "2026-12-30T19:00:00+00:00"
     },
     {
@@ -801,7 +834,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.82,
+      "final_score": 7.73,
       "published_at": "2026-12-30T17:21:59+00:00"
     },
     {
@@ -812,7 +845,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.81,
+      "final_score": 7.72,
       "published_at": "2026-12-30T15:14:54+00:00"
     },
     {
@@ -823,7 +856,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.75,
+      "final_score": 7.66,
       "published_at": "2026-12-30T00:47:42+00:00"
     },
     {
@@ -834,7 +867,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.66,
+      "final_score": 7.57,
       "published_at": "2026-12-29T03:01:36+00:00"
     },
     {
@@ -845,7 +878,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.63,
+      "final_score": 7.54,
       "published_at": "2026-12-18T19:57:18+00:00"
     },
     {
@@ -856,7 +889,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.62,
+      "final_score": 7.53,
       "published_at": "2026-12-18T18:04:36+00:00"
     },
     {
@@ -867,7 +900,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.62,
+      "final_score": 7.53,
       "published_at": "2026-12-28T17:17:00+00:00"
     },
     {
@@ -878,7 +911,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.62,
+      "final_score": 7.53,
       "published_at": "2026-12-28T17:24:40+00:00"
     },
     {
@@ -889,7 +922,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.58,
+      "final_score": 7.49,
       "published_at": "2026-12-18T07:59:34+00:00"
     },
     {
@@ -900,7 +933,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.57,
+      "final_score": 7.48,
       "published_at": "2026-12-18T07:13:02+00:00"
     },
     {
@@ -911,7 +944,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.54,
+      "final_score": 7.45,
       "published_at": "2026-12-27T22:55:25+00:00"
     },
     {
@@ -922,7 +955,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.54,
+      "final_score": 7.45,
       "published_at": "2026-12-17T22:45:21+00:00"
     },
     {
@@ -933,7 +966,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.54,
+      "final_score": 7.45,
       "published_at": "2026-12-17T22:30:17+00:00"
     },
     {
@@ -944,7 +977,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.51,
+      "final_score": 7.42,
       "published_at": "2026-12-17T14:55:00+00:00"
     },
     {
@@ -955,7 +988,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.5,
+      "final_score": 7.41,
       "published_at": "2026-12-27T13:45:12+00:00"
     },
     {
@@ -966,7 +999,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.48,
+      "final_score": 7.39,
       "published_at": "2026-12-17T08:51:46+00:00"
     },
     {
@@ -977,7 +1010,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.48,
+      "final_score": 7.39,
       "published_at": "2026-12-17T07:47:07+00:00"
     },
     {
@@ -988,7 +1021,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.46,
+      "final_score": 7.37,
       "published_at": "2026-12-17T04:37:23+00:00"
     },
     {
@@ -999,7 +1032,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.46,
+      "final_score": 7.37,
       "published_at": "2026-12-27T04:11:48+00:00"
     },
     {
@@ -1010,7 +1043,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.44,
+      "final_score": 7.35,
       "published_at": "2026-12-16T22:18:39+00:00"
     },
     {
@@ -1021,7 +1054,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.44,
+      "final_score": 7.34,
       "published_at": "2026-12-16T21:50:17+00:00"
     },
     {
@@ -1032,7 +1065,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.42,
+      "final_score": 7.33,
       "published_at": "2026-12-16T18:14:11+00:00"
     },
     {
@@ -1043,7 +1076,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.39,
+      "final_score": 7.3,
       "published_at": "2026-12-16T11:04:37+00:00"
     },
     {
@@ -1054,7 +1087,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.33,
+      "final_score": 7.24,
       "published_at": "2026-12-25T19:40:55+00:00"
     },
     {
@@ -1065,7 +1098,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.32,
+      "final_score": 7.22,
       "published_at": "2026-12-25T17:03:56+00:00"
     },
     {
@@ -1076,7 +1109,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.3,
+      "final_score": 7.21,
       "published_at": "2026-12-15T14:07:37+00:00"
     },
     {
@@ -1087,7 +1120,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.28,
+      "final_score": 7.19,
       "published_at": "2026-12-25T08:06:54+00:00"
     },
     {
@@ -1098,7 +1131,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.27,
+      "final_score": 7.18,
       "published_at": "2026-12-25T05:34:38+00:00"
     },
     {
@@ -1109,7 +1142,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.26,
+      "final_score": 7.16,
       "published_at": "2026-12-15T02:48:19+00:00"
     },
     {
@@ -1120,7 +1153,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.24,
+      "final_score": 7.15,
       "published_at": "2026-12-24T23:08:09+00:00"
     },
     {
@@ -1131,7 +1164,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.2,
+      "final_score": 7.11,
       "published_at": "2026-12-14T14:10:09+00:00"
     },
     {
@@ -1142,7 +1175,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 9,
-      "final_score": 7.16,
+      "final_score": 7.07,
       "published_at": "2026-12-14T04:45:40+00:00"
     },
     {
@@ -1153,7 +1186,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.14,
+      "final_score": 7.05,
       "published_at": "2026-12-23T23:51:07+00:00"
     },
     {
@@ -1164,7 +1197,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.11,
+      "final_score": 7.02,
       "published_at": "2026-12-23T15:29:43+00:00"
     },
     {
@@ -1175,7 +1208,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.07,
+      "final_score": 6.98,
       "published_at": "2026-12-23T06:41:55+00:00"
     },
     {
@@ -1186,7 +1219,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.07,
+      "final_score": 6.98,
       "published_at": "2026-12-23T06:35:07+00:00"
     },
     {
@@ -1197,7 +1230,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.07,
+      "final_score": 6.98,
       "published_at": "2026-12-23T06:18:49+00:00"
     },
     {
@@ -1208,7 +1241,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.07,
+      "final_score": 6.98,
       "published_at": "2026-12-23T06:08:00+00:00"
     },
     {
@@ -1219,7 +1252,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.05,
+      "final_score": 6.96,
       "published_at": "2026-12-23T01:04:47+00:00"
     },
     {
@@ -1230,8 +1263,19 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.04,
+      "final_score": 6.95,
       "published_at": "2026-12-22T23:17:36+00:00"
+    },
+    {
+      "id": "a9bca1630468233a",
+      "title": "Momentumicompact/Lossless-Scaling-Desktop",
+      "summary_nl": "Lossless Scaling: eindelijk schaalwerk zonder kwaliteitsverlies. Deze desktoptoepassing vergroot of verkleint afbeeldingen en video's met behulp van meerdere algoritmen, zonder dat de scherpte of helderheid eronder lijdt, en werkt platformonafhankelijk. De slimme vondst zit in de keuze uit verschillende schalingsmethoden, zodat je per beeldtype (foto, illustratie, video) het beste resultaat kunt kiezen in plaats van genoegen te nemen met een standaardinterpolatie. Inspirerend omdat het laat zien dat je met open source software professionele schalingskwaliteit kunt benaderen zonder dure licenties. Wat je nodig hebt: een Windows-, macOS- of Linux-systeem, geen programmeerkennis, en een paar minuten om de tool te installeren en je eerste bestand te verwerken. Bron: https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+      "url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+      "source": "github",
+      "category": "ai_usecase",
+      "score": 7,
+      "final_score": 6.95,
+      "published_at": "2027-01-01T22:44:30+00:00"
     },
     {
       "id": "88ef07556c00ee50",
@@ -1241,7 +1285,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 7.02,
+      "final_score": 6.93,
       "published_at": "2026-12-22T17:30:00+00:00"
     },
     {
@@ -1252,7 +1296,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.91,
+      "final_score": 6.82,
       "published_at": "2026-12-31T15:09:57+00:00"
     },
     {
@@ -1263,7 +1307,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.9,
+      "final_score": 6.81,
       "published_at": "2026-12-21T13:58:01+00:00"
     },
     {
@@ -1274,7 +1318,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.9,
+      "final_score": 6.81,
       "published_at": "2026-12-21T13:49:52+00:00"
     },
     {
@@ -1285,7 +1329,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.83,
+      "final_score": 6.74,
       "published_at": "2026-12-20T20:53:11+00:00"
     },
     {
@@ -1296,7 +1340,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.82,
+      "final_score": 6.73,
       "published_at": "2026-12-20T17:54:24+00:00"
     },
     {
@@ -1307,7 +1351,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.76,
+      "final_score": 6.66,
       "published_at": "2026-12-20T02:43:03+00:00"
     },
     {
@@ -1318,7 +1362,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.74,
+      "final_score": 6.65,
       "published_at": "2026-12-19T22:27:57+00:00"
     },
     {
@@ -1329,7 +1373,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.74,
+      "final_score": 6.65,
       "published_at": "2026-12-19T22:28:04+00:00"
     },
     {
@@ -1340,7 +1384,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.73,
+      "final_score": 6.64,
       "published_at": "2026-12-19T21:14:14+00:00"
     },
     {
@@ -1351,7 +1395,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.72,
+      "final_score": 6.63,
       "published_at": "2026-12-19T17:41:33+00:00"
     },
     {
@@ -1362,7 +1406,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.71,
+      "final_score": 6.62,
       "published_at": "2026-12-29T16:30:26+00:00"
     },
     {
@@ -1373,7 +1417,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.71,
+      "final_score": 6.62,
       "published_at": "2026-12-29T16:44:30+00:00"
     },
     {
@@ -1384,7 +1428,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.71,
+      "final_score": 6.62,
       "published_at": "2026-12-19T16:13:11+00:00"
     },
     {
@@ -1395,7 +1439,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.71,
+      "final_score": 6.62,
       "published_at": "2026-12-29T15:45:09+00:00"
     },
     {
@@ -1406,7 +1450,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.71,
+      "final_score": 6.62,
       "published_at": "2026-12-19T14:56:00+00:00"
     },
     {
@@ -1417,7 +1461,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.7,
+      "final_score": 6.61,
       "published_at": "2026-12-19T12:36:07+00:00"
     },
     {
@@ -1428,7 +1472,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.69,
+      "final_score": 6.6,
       "published_at": "2026-12-29T11:48:32+00:00"
     },
     {
@@ -1439,7 +1483,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.68,
+      "final_score": 6.59,
       "published_at": "2026-12-29T07:39:35+00:00"
     },
     {
@@ -1450,7 +1494,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.64,
+      "final_score": 6.55,
       "published_at": "2026-12-18T22:32:29+00:00"
     },
     {
@@ -1461,7 +1505,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.63,
+      "final_score": 6.54,
       "published_at": "2026-12-18T20:56:56+00:00"
     },
     {
@@ -1472,7 +1516,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.63,
+      "final_score": 6.54,
       "published_at": "2026-12-28T20:36:38+00:00"
     },
     {
@@ -1483,7 +1527,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.61,
+      "final_score": 6.52,
       "published_at": "2026-12-28T16:52:49+00:00"
     },
     {
@@ -1494,7 +1538,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.61,
+      "final_score": 6.52,
       "published_at": "2026-12-18T15:17:01+00:00"
     },
     {
@@ -1505,7 +1549,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.6,
+      "final_score": 6.51,
       "published_at": "2026-12-18T13:52:56+00:00"
     },
     {
@@ -1516,7 +1560,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.56,
+      "final_score": 6.47,
       "published_at": "2026-12-18T03:26:32+00:00"
     },
     {
@@ -1527,7 +1571,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.52,
+      "final_score": 6.43,
       "published_at": "2026-12-17T19:02:31+00:00"
     },
     {
@@ -1538,7 +1582,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.51,
+      "final_score": 6.42,
       "published_at": "2026-12-17T15:08:05+00:00"
     },
     {
@@ -1549,7 +1593,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.51,
+      "final_score": 6.42,
       "published_at": "2026-12-17T15:01:06+00:00"
     },
     {
@@ -1560,7 +1604,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 8,
-      "final_score": 6.5,
+      "final_score": 6.41,
       "published_at": "2026-12-17T14:00:00+00:00"
     },
     {
@@ -1571,7 +1615,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 8,
-      "final_score": 6.5,
+      "final_score": 6.41,
       "published_at": "2026-12-17T13:15:00+00:00"
     },
     {
@@ -1582,7 +1626,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.47,
+      "final_score": 6.38,
       "published_at": "2026-12-17T05:47:05+00:00"
     },
     {
@@ -1593,7 +1637,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.46,
+      "final_score": 6.37,
       "published_at": "2026-12-17T04:27:51+00:00"
     },
     {
@@ -1604,7 +1648,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.44,
+      "final_score": 6.35,
       "published_at": "2026-12-17T00:04:32+00:00"
     },
     {
@@ -1615,7 +1659,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.44,
+      "final_score": 6.35,
       "published_at": "2026-12-16T22:04:09+00:00"
     },
     {
@@ -1626,7 +1670,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.42,
+      "final_score": 6.33,
       "published_at": "2026-12-26T17:35:31+00:00"
     },
     {
@@ -1637,7 +1681,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.41,
+      "final_score": 6.32,
       "published_at": "2026-12-16T16:47:29+00:00"
     },
     {
@@ -1648,7 +1692,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.41,
+      "final_score": 6.32,
       "published_at": "2026-12-16T15:26:50+00:00"
     },
     {
@@ -1659,7 +1703,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.41,
+      "final_score": 6.32,
       "published_at": "2026-12-16T14:54:00+00:00"
     },
     {
@@ -1670,7 +1714,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.41,
+      "final_score": 6.31,
       "published_at": "2026-12-16T14:46:24+00:00"
     },
     {
@@ -1681,7 +1725,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.38,
+      "final_score": 6.29,
       "published_at": "2026-12-16T08:59:17+00:00"
     },
     {
@@ -1692,7 +1736,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.35,
+      "final_score": 6.26,
       "published_at": "2026-12-16T00:47:17+00:00"
     },
     {
@@ -1703,7 +1747,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.34,
+      "final_score": 6.25,
       "published_at": "2026-12-25T22:36:33+00:00"
     },
     {
@@ -1714,7 +1758,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.31,
+      "final_score": 6.22,
       "published_at": "2026-12-15T16:42:00+00:00"
     },
     {
@@ -1725,7 +1769,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.31,
+      "final_score": 6.22,
       "published_at": "2026-12-25T14:59:10+00:00"
     },
     {
@@ -1736,7 +1780,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.3,
+      "final_score": 6.21,
       "published_at": "2026-12-25T14:02:29+00:00"
     },
     {
@@ -1747,7 +1791,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.3,
+      "final_score": 6.21,
       "published_at": "2026-12-25T13:50:14+00:00"
     },
     {
@@ -1758,7 +1802,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.25,
+      "final_score": 6.16,
       "published_at": "2026-12-15T01:24:02+00:00"
     },
     {
@@ -1769,7 +1813,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.21,
+      "final_score": 6.12,
       "published_at": "2026-12-14T16:01:18+00:00"
     },
     {
@@ -1780,7 +1824,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.2,
+      "final_score": 6.11,
       "published_at": "2026-12-14T13:04:46+00:00"
     },
     {
@@ -1791,7 +1835,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 8,
-      "final_score": 6.19,
+      "final_score": 6.1,
       "published_at": "2026-12-14T10:40:24+00:00"
     },
     {
@@ -1802,7 +1846,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.19,
+      "final_score": 6.1,
       "published_at": "2026-12-24T10:33:33+00:00"
     },
     {
@@ -1813,7 +1857,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.1,
+      "final_score": 6.01,
       "published_at": "2026-12-23T13:43:24+00:00"
     },
     {
@@ -1824,8 +1868,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.1,
+      "final_score": 6.0,
       "published_at": "2026-12-23T12:25:59+00:00"
+    },
+    {
+      "id": "f54d9626dd3dc6fe",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "summary_nl": "Een lettertype waar je de hele dag naar kijkt, mag best wat liefde krijgen: Maple Mono 8 is een gratis, open-source monospace font met afgeronde hoeken en variabel gewicht. Het is speciaal ontworpen voor code en terminal-gebruik, met aandacht voor leesbaarheid bij lange programmeersessies en ondersteuning voor ligaturen, die veelvoorkomende tekencombinaties zoals \"=>\" of \"!=\" visueel samenvoegen. Doordat het lettertype variabel gewicht ondersteunt, kun je zelf de dikte van de letters aanpassen aan je voorkeur of aan het kleurenschema van je editor. Wat je nodig hebt: een code-editor of terminal die custom fonts ondersteunt (zoals VS Code, iTerm of Windows Terminal), en een paar minuten om het font te installeren en in te stellen. Meer informatie en download via https://font.subf.dev/?v=8",
+      "url": "https://font.subf.dev/?v=8",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.99,
+      "published_at": "2027-01-02T08:15:53+00:00"
     },
     {
       "id": "2c3f3ae82138f379",
@@ -1835,8 +1890,30 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.06,
+      "final_score": 5.97,
       "published_at": "2026-12-23T04:44:21+00:00"
+    },
+    {
+      "id": "29e78be5269610a0",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "summary_nl": "Sneller dan Rusts standaard HashMap, met amper 300 regels C: hoe kan dat nou? De auteur bouwt een eigen hashmap-implementatie in C en laat zien dat met gerichte keuzes op het gebied van geheugenlayout en hashing je de ingebouwde, sterk geoptimaliseerde HashMap van Rust kunt verslaan in snelheid. Het stuk is vooral interessant omdat het de denkstappen blootlegt: welke aannames maakt een generieke implementatie die je kunt laten vallen als je specifieker weet wat je nodig hebt. Inspirerend omdat het laat zien dat \"simpeler en kleiner\" soms ook \"sneller\" betekent, zonder dat je een heel team aan compiler-engineers nodig hebt. Wat je nodig heb je: basiskennis van C en hashmaps, affiniteit met low-level performance-denken (cache-gedrag, geheugenallocatie), en een uurtje om de broncode rustig door te nemen (https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/).",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.95,
+      "published_at": "2027-01-01T23:40:58+00:00"
+    },
+    {
+      "id": "a96bccb46a8cb911",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "summary_nl": "",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.93,
+      "published_at": "2027-01-01T18:48:35+00:00"
     },
     {
       "id": "3e5bf4c21d6822ce",
@@ -1846,7 +1923,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.01,
+      "final_score": 5.92,
       "published_at": "2026-12-22T15:58:09+00:00"
     },
     {
@@ -1857,7 +1934,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 6.0,
+      "final_score": 5.91,
       "published_at": "2026-12-22T13:37:05+00:00"
     },
     {
@@ -1868,7 +1945,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.99,
+      "final_score": 5.9,
       "published_at": "2026-12-22T12:01:28+00:00"
     },
     {
@@ -1879,7 +1956,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.99,
+      "final_score": 5.9,
       "published_at": "2026-12-22T10:27:33+00:00"
     },
     {
@@ -1890,7 +1967,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.97,
+      "final_score": 5.88,
       "published_at": "2027-01-01T06:00:27+00:00"
     },
     {
@@ -1901,8 +1978,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.96,
+      "final_score": 5.87,
       "published_at": "2027-01-01T04:07:34+00:00"
+    },
+    {
+      "id": "eb1b9df5b09d11fa",
+      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+      "summary_nl": "Wiskundige bewijzen laten schrijven door AI-agents die openlijk meekijken: dat is het idee achter dit Show HN-project. De maker gebruikt Lean, een formele bewijsassistent, om stellingen uit minder bekende wiskundige deelgebieden te bewijzen, waarbij AI-agents publiekelijk hun redenatiestappen tonen tijdens het proces. Inspirerend omdat het laat zien hoe formele verificatie en AI-samenwerking elkaar kunnen versterken, juist bij niche-onderwerpen die anders weinig aandacht krijgen. Wat je nodig hebt: basiskennis van Lean of bereidheid om de syntax te leren, affiniteit met formele logica en wiskundige bewijs",
+      "url": "https://github.com/rubberduckmaths/octonary-cubic",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.86,
+      "published_at": "2027-01-01T01:32:26+00:00"
     },
     {
       "id": "6bcd3e2b131af787",
@@ -1912,7 +2000,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.91,
+      "final_score": 5.82,
       "published_at": "2026-12-21T15:26:51+00:00"
     },
     {
@@ -1923,8 +2011,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.91,
+      "final_score": 5.82,
       "published_at": "2026-12-21T15:01:32+00:00"
+    },
+    {
+      "id": "d413c58faba51849",
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "summary_nl": "Sociale media zonder algoritme: wat als je tijdlijn gewoon weer chronologisch en van jou is? Big Wide is een social network dat RSS-feeds als fundament gebruikt, waarmee gebruikers elkaar volgen en content delen zonder tussenkomst van een centraal platform dat bepaalt wat je te zien krijgt. Inspirerend omdat het laat zien dat je met een oude, beproefde technologie als RSS best een nieuw soort sociaal netwerk kunt bouwen, zonder advertenties of engagement-optimalisatie als verdienmodel. Wat je nodig hebt: geen technische voorkennis om het te gebruiken, wel nieuwsgierigheid naar een ander soort sociale-mediaervaring; bekijk het zelf via https://bigwide.net/.",
+      "url": "https://bigwide.net/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 6,
+      "final_score": 5.82,
+      "published_at": "2026-12-31T16:57:51+00:00"
     },
     {
       "id": "d2337fd2a3ce6577",
@@ -1934,7 +2033,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.89,
+      "final_score": 5.8,
       "published_at": "2026-12-31T11:12:50+00:00"
     },
     {
@@ -1945,7 +2044,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.87,
+      "final_score": 5.78,
       "published_at": "2026-12-31T07:01:02+00:00"
     },
     {
@@ -1956,7 +2055,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.87,
+      "final_score": 5.78,
       "published_at": "2026-12-31T05:17:39+00:00"
     },
     {
@@ -1967,7 +2066,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.84,
+      "final_score": 5.75,
       "published_at": "2026-12-30T22:37:27+00:00"
     },
     {
@@ -1978,7 +2077,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.83,
+      "final_score": 5.74,
       "published_at": "2026-12-20T20:36:23+00:00"
     },
     {
@@ -1989,7 +2088,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.82,
+      "final_score": 5.73,
       "published_at": "2026-12-30T18:58:40+00:00"
     },
     {
@@ -2000,7 +2099,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.81,
+      "final_score": 5.72,
       "published_at": "2026-12-20T16:38:28+00:00"
     },
     {
@@ -2011,7 +2110,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.81,
+      "final_score": 5.72,
       "published_at": "2026-12-30T16:38:29+00:00"
     },
     {
@@ -2022,7 +2121,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.72,
+      "final_score": 5.63,
       "published_at": "2026-12-19T18:19:54+00:00"
     },
     {
@@ -2033,7 +2132,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.69,
+      "final_score": 5.6,
       "published_at": "2026-12-29T11:30:35+00:00"
     },
     {
@@ -2044,7 +2143,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.68,
+      "final_score": 5.59,
       "published_at": "2026-12-19T09:16:20+00:00"
     },
     {
@@ -2055,7 +2154,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.65,
+      "final_score": 5.56,
       "published_at": "2026-12-29T02:15:00+00:00"
     },
     {
@@ -2066,7 +2165,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.65,
+      "final_score": 5.56,
       "published_at": "2026-12-29T01:30:04+00:00"
     },
     {
@@ -2077,7 +2176,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.64,
+      "final_score": 5.55,
       "published_at": "2026-12-18T23:17:24+00:00"
     },
     {
@@ -2088,7 +2187,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.63,
+      "final_score": 5.54,
       "published_at": "2026-12-18T20:56:48+00:00"
     },
     {
@@ -2099,7 +2198,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.62,
+      "final_score": 5.53,
       "published_at": "2026-12-18T18:23:16+00:00"
     },
     {
@@ -2110,7 +2209,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.62,
+      "final_score": 5.53,
       "published_at": "2026-12-28T18:16:03+00:00"
     },
     {
@@ -2121,7 +2220,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.6,
+      "final_score": 5.51,
       "published_at": "2026-12-28T14:07:39+00:00"
     },
     {
@@ -2132,7 +2231,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.6,
+      "final_score": 5.5,
       "published_at": "2026-12-28T12:22:57+00:00"
     },
     {
@@ -2143,7 +2242,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.59,
+      "final_score": 5.5,
       "published_at": "2026-12-28T10:07:35+00:00"
     },
     {
@@ -2154,7 +2253,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.58,
+      "final_score": 5.49,
       "published_at": "2026-12-28T09:43:40+00:00"
     },
     {
@@ -2165,7 +2264,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.57,
+      "final_score": 5.48,
       "published_at": "2026-12-18T07:08:15+00:00"
     },
     {
@@ -2176,7 +2275,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.56,
+      "final_score": 5.47,
       "published_at": "2026-12-18T04:02:07+00:00"
     },
     {
@@ -2187,7 +2286,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.53,
+      "final_score": 5.44,
       "published_at": "2026-12-17T20:44:55+00:00"
     },
     {
@@ -2198,7 +2297,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.53,
+      "final_score": 5.43,
       "published_at": "2026-12-17T19:35:30+00:00"
     },
     {
@@ -2209,7 +2308,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.51,
+      "final_score": 5.42,
       "published_at": "2026-12-27T16:51:00+00:00"
     },
     {
@@ -2220,7 +2319,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.48,
+      "final_score": 5.39,
       "published_at": "2026-12-17T08:01:56+00:00"
     },
     {
@@ -2231,7 +2330,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.47,
+      "final_score": 5.38,
       "published_at": "2026-12-27T07:18:43+00:00"
     },
     {
@@ -2242,7 +2341,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.46,
+      "final_score": 5.37,
       "published_at": "2026-12-27T03:57:34+00:00"
     },
     {
@@ -2253,7 +2352,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.45,
+      "final_score": 5.36,
       "published_at": "2026-12-17T01:12:08+00:00"
     },
     {
@@ -2264,7 +2363,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.43,
+      "final_score": 5.34,
       "published_at": "2026-12-16T19:56:01+00:00"
     },
     {
@@ -2275,7 +2374,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.43,
+      "final_score": 5.33,
       "published_at": "2026-12-16T19:34:37+00:00"
     },
     {
@@ -2286,7 +2385,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.42,
+      "final_score": 5.33,
       "published_at": "2026-12-16T19:19:40+00:00"
     },
     {
@@ -2297,7 +2396,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.42,
+      "final_score": 5.33,
       "published_at": "2026-12-16T17:54:12+00:00"
     },
     {
@@ -2308,7 +2407,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.39,
+      "final_score": 5.3,
       "published_at": "2026-12-16T10:19:51+00:00"
     },
     {
@@ -2319,7 +2418,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.38,
+      "final_score": 5.29,
       "published_at": "2026-12-16T08:37:07+00:00"
     },
     {
@@ -2330,7 +2429,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.35,
+      "final_score": 5.26,
       "published_at": "2026-12-16T01:42:12+00:00"
     },
     {
@@ -2341,7 +2440,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.34,
+      "final_score": 5.25,
       "published_at": "2026-12-15T23:47:48+00:00"
     },
     {
@@ -2352,7 +2451,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.33,
+      "final_score": 5.24,
       "published_at": "2026-12-25T20:55:43+00:00"
     },
     {
@@ -2363,7 +2462,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.33,
+      "final_score": 5.24,
       "published_at": "2026-12-15T19:40:08+00:00"
     },
     {
@@ -2374,7 +2473,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.31,
+      "final_score": 5.22,
       "published_at": "2026-12-15T15:21:50+00:00"
     },
     {
@@ -2385,7 +2484,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.31,
+      "final_score": 5.22,
       "published_at": "2026-12-15T15:13:59+00:00"
     },
     {
@@ -2396,7 +2495,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.24,
+      "final_score": 5.15,
       "published_at": "2026-12-15T00:03:35+00:00"
     },
     {
@@ -2407,7 +2506,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.22,
+      "final_score": 5.13,
       "published_at": "2026-12-14T18:00:33+00:00"
     },
     {
@@ -2418,7 +2517,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.22,
+      "final_score": 5.13,
       "published_at": "2026-12-14T17:23:32+00:00"
     },
     {
@@ -2429,7 +2528,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.21,
+      "final_score": 5.12,
       "published_at": "2026-12-14T15:48:09+00:00"
     },
     {
@@ -2440,7 +2539,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.21,
+      "final_score": 5.12,
       "published_at": "2026-12-14T15:39:14+00:00"
     },
     {
@@ -2451,7 +2550,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.2,
+      "final_score": 5.11,
       "published_at": "2026-12-14T14:02:47+00:00"
     },
     {
@@ -2462,7 +2561,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.2,
+      "final_score": 5.11,
       "published_at": "2026-12-14T13:59:18+00:00"
     },
     {
@@ -2473,7 +2572,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.19,
+      "final_score": 5.1,
       "published_at": "2026-12-24T11:07:04+00:00"
     },
     {
@@ -2484,7 +2583,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.15,
+      "final_score": 5.06,
       "published_at": "2026-12-24T00:32:37+00:00"
     },
     {
@@ -2495,7 +2594,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.13,
+      "final_score": 5.04,
       "published_at": "2026-12-23T19:56:25+00:00"
     },
     {
@@ -2506,7 +2605,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.07,
+      "final_score": 4.98,
       "published_at": "2026-12-23T07:02:00+00:00"
     },
     {
@@ -2517,7 +2616,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.07,
+      "final_score": 4.98,
       "published_at": "2026-12-23T06:36:28+00:00"
     },
     {
@@ -2528,7 +2627,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 7,
-      "final_score": 5.06,
+      "final_score": 4.97,
       "published_at": "2026-12-13T03:00:55+00:00"
     },
     {
@@ -2539,7 +2638,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.02,
+      "final_score": 4.92,
       "published_at": "2026-12-22T16:57:38+00:00"
     },
     {
@@ -2550,8 +2649,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 5.01,
+      "final_score": 4.92,
       "published_at": "2026-12-22T16:53:20+00:00"
+    },
+    {
+      "id": "7128eb069081aad5",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "summary_nl": "Kijken hoe een processor écht denkt: OoOpsie maakt out-of-order uitvoering zichtbaar. Het is een interactieve simulator waarmee je stap voor stap kunt volgen hoe instructies door een moderne CPU-pipeline reizen, inclusief de trucjes die processors gebruiken om sneller te rekenen dan de volgorde van de code doet vermoeden, zoals speculatieve uitvoering en reordering. Inspirerend omdat het abstracte computerarchitectuur-concepten tastbaar maakt zonder dat je er een studie voor hoeft te volgen. Wat je nodig hebt: een browser, basiskennis van hoe processors en instructies werken, en een uurtje om zelf te experimenteren met de simulator. Bron: https://ooopsie.dev/",
+      "url": "https://ooopsie.dev/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.91,
+      "published_at": "2027-01-01T13:29:19+00:00"
     },
     {
       "id": "2736e4b1813edf60",
@@ -2561,7 +2671,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 5.0,
+      "final_score": 4.9,
       "published_at": "2027-01-01T12:23:28+00:00"
     },
     {
@@ -2572,7 +2682,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.99,
+      "final_score": 4.9,
       "published_at": "2026-12-22T11:09:18+00:00"
     },
     {
@@ -2583,8 +2693,19 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.99,
+      "final_score": 4.9,
       "published_at": "2026-12-22T10:58:09+00:00"
+    },
+    {
+      "id": "c2c6c554baa61431",
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "summary_nl": "Je eigen dungeon master die nooit moe wordt: Open Game Master is een project dat je zelf kunt hosten om een D&D-sessie te draaien met een AI als spelleider. Het systeem regelt de rol van de dungeon master, inclusief verhaallijnen en reacties op spelersacties, terwijl jij en je medespelers gewoon aan tafel blijven zitten, fysiek of online. Inspirerend omdat het laat zien hoe AI een ondersteunende, creatieve rol kan spelen in plaats van alles te automatiseren, terwijl de controle over de server en data bij jou blijft. Wat je nodig hebt: een server of lokale machine om het zelf te hosten, basiskennis van softwareinstallatie, en natuurlijk een groep die zin heeft in een potje D&D. Bron: https://opengamemaster.com/",
+      "url": "https://opengamemaster.com/",
+      "source": "hn",
+      "category": "ai_usecase",
+      "score": 5,
+      "final_score": 4.86,
+      "published_at": "2027-01-01T01:22:38+00:00"
     },
     {
       "id": "f570ce67889e1ebd",
@@ -2594,7 +2715,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.94,
+      "final_score": 4.85,
       "published_at": "2026-12-21T22:14:26+00:00"
     },
     {
@@ -2605,7 +2726,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.94,
+      "final_score": 4.85,
       "published_at": "2026-12-31T22:05:10+00:00"
     },
     {
@@ -2616,7 +2737,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.93,
+      "final_score": 4.84,
       "published_at": "2026-12-21T20:41:55+00:00"
     },
     {
@@ -2627,7 +2748,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.92,
+      "final_score": 4.83,
       "published_at": "2026-12-31T18:35:42+00:00"
     },
     {
@@ -2638,7 +2759,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.9,
+      "final_score": 4.81,
       "published_at": "2026-12-21T13:45:26+00:00"
     },
     {
@@ -2649,7 +2770,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.9,
+      "final_score": 4.81,
       "published_at": "2026-12-31T13:55:13+00:00"
     },
     {
@@ -2660,7 +2781,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.84,
+      "final_score": 4.75,
       "published_at": "2026-12-30T22:34:47+00:00"
     },
     {
@@ -2671,7 +2792,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.81,
+      "final_score": 4.72,
       "published_at": "2026-12-30T16:34:35+00:00"
     },
     {
@@ -2682,7 +2803,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.77,
+      "final_score": 4.68,
       "published_at": "2026-12-30T06:35:19+00:00"
     },
     {
@@ -2693,7 +2814,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.75,
+      "final_score": 4.66,
       "published_at": "2026-12-30T02:15:00+00:00"
     },
     {
@@ -2704,7 +2825,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.75,
+      "final_score": 4.66,
       "published_at": "2026-12-30T02:00:08+00:00"
     },
     {
@@ -2715,7 +2836,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.75,
+      "final_score": 4.65,
       "published_at": "2026-12-20T00:19:07+00:00"
     },
     {
@@ -2726,7 +2847,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.73,
+      "final_score": 4.64,
       "published_at": "2026-12-19T20:49:45+00:00"
     },
     {
@@ -2737,7 +2858,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.64,
+      "final_score": 4.54,
       "published_at": "2026-12-18T21:51:46+00:00"
     },
     {
@@ -2748,7 +2869,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.64,
+      "final_score": 4.54,
       "published_at": "2026-12-18T21:51:21+00:00"
     },
     {
@@ -2759,7 +2880,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.62,
+      "final_score": 4.53,
       "published_at": "2026-12-18T18:11:44+00:00"
     },
     {
@@ -2770,7 +2891,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.61,
+      "final_score": 4.52,
       "published_at": "2026-12-18T14:57:47+00:00"
     },
     {
@@ -2781,7 +2902,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.59,
+      "final_score": 4.5,
       "published_at": "2026-12-18T10:45:00+00:00"
     },
     {
@@ -2792,7 +2913,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.59,
+      "final_score": 4.5,
       "published_at": "2026-12-28T10:30:31+00:00"
     },
     {
@@ -2803,7 +2924,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.58,
+      "final_score": 4.49,
       "published_at": "2026-12-18T09:22:35+00:00"
     },
     {
@@ -2814,7 +2935,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.56,
+      "final_score": 4.47,
       "published_at": "2026-12-28T03:11:20+00:00"
     },
     {
@@ -2825,7 +2946,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.56,
+      "final_score": 4.46,
       "published_at": "2026-12-28T02:42:00+00:00"
     },
     {
@@ -2836,7 +2957,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.55,
+      "final_score": 4.45,
       "published_at": "2026-12-28T00:21:13+00:00"
     },
     {
@@ -2847,7 +2968,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.54,
+      "final_score": 4.44,
       "published_at": "2026-12-17T21:44:11+00:00"
     },
     {
@@ -2858,7 +2979,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.52,
+      "final_score": 4.43,
       "published_at": "2026-12-17T18:33:57+00:00"
     },
     {
@@ -2869,7 +2990,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.52,
+      "final_score": 4.43,
       "published_at": "2026-12-17T17:43:42+00:00"
     },
     {
@@ -2880,7 +3001,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.5,
+      "final_score": 4.41,
       "published_at": "2026-12-17T14:22:02+00:00"
     },
     {
@@ -2891,7 +3012,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.48,
+      "final_score": 4.39,
       "published_at": "2026-12-17T09:18:12+00:00"
     },
     {
@@ -2902,7 +3023,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.48,
+      "final_score": 4.39,
       "published_at": "2026-12-17T09:02:00+00:00"
     },
     {
@@ -2913,7 +3034,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.46,
+      "final_score": 4.36,
       "published_at": "2026-12-27T02:35:48+00:00"
     },
     {
@@ -2924,7 +3045,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.43,
+      "final_score": 4.34,
       "published_at": "2026-12-26T20:01:22+00:00"
     },
     {
@@ -2935,7 +3056,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.42,
+      "final_score": 4.33,
       "published_at": "2026-12-16T19:01:09+00:00"
     },
     {
@@ -2946,7 +3067,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.42,
+      "final_score": 4.33,
       "published_at": "2026-12-16T18:45:47+00:00"
     },
     {
@@ -2957,7 +3078,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.4,
+      "final_score": 4.31,
       "published_at": "2026-12-16T12:38:48+00:00"
     },
     {
@@ -2968,7 +3089,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.35,
+      "final_score": 4.26,
       "published_at": "2026-12-16T01:37:29+00:00"
     },
     {
@@ -2979,7 +3100,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.35,
+      "final_score": 4.25,
       "published_at": "2026-12-26T00:25:10+00:00"
     },
     {
@@ -2990,7 +3111,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.33,
+      "final_score": 4.24,
       "published_at": "2026-12-25T21:23:34+00:00"
     },
     {
@@ -3001,7 +3122,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.31,
+      "final_score": 4.22,
       "published_at": "2026-12-15T15:10:39+00:00"
     },
     {
@@ -3012,7 +3133,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.3,
+      "final_score": 4.21,
       "published_at": "2026-12-15T13:41:54+00:00"
     },
     {
@@ -3023,7 +3144,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.3,
+      "final_score": 4.21,
       "published_at": "2026-12-25T13:35:44+00:00"
     },
     {
@@ -3034,7 +3155,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.26,
+      "final_score": 4.16,
       "published_at": "2026-12-15T02:43:15+00:00"
     },
     {
@@ -3045,7 +3166,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.26,
+      "final_score": 4.16,
       "published_at": "2026-12-25T02:49:27+00:00"
     },
     {
@@ -3056,7 +3177,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.24,
+      "final_score": 4.15,
       "published_at": "2026-12-14T22:23:08+00:00"
     },
     {
@@ -3067,7 +3188,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.22,
+      "final_score": 4.13,
       "published_at": "2026-12-14T18:45:56+00:00"
     },
     {
@@ -3078,7 +3199,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.22,
+      "final_score": 4.13,
       "published_at": "2026-12-14T17:25:06+00:00"
     },
     {
@@ -3089,7 +3210,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.21,
+      "final_score": 4.12,
       "published_at": "2026-12-14T15:50:47+00:00"
     },
     {
@@ -3100,7 +3221,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.21,
+      "final_score": 4.12,
       "published_at": "2026-12-24T15:38:57+00:00"
     },
     {
@@ -3111,7 +3232,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.21,
+      "final_score": 4.11,
       "published_at": "2026-12-14T14:47:50+00:00"
     },
     {
@@ -3122,7 +3243,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.2,
+      "final_score": 4.11,
       "published_at": "2026-12-14T13:06:50+00:00"
     },
     {
@@ -3133,7 +3254,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.2,
+      "final_score": 4.11,
       "published_at": "2026-12-24T13:12:45+00:00"
     },
     {
@@ -3144,7 +3265,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 6,
-      "final_score": 4.2,
+      "final_score": 4.11,
       "published_at": "2026-12-14T12:55:19+00:00"
     },
     {
@@ -3155,7 +3276,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.2,
+      "final_score": 4.1,
       "published_at": "2026-12-24T12:09:19+00:00"
     },
     {
@@ -3166,7 +3287,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.18,
+      "final_score": 4.09,
       "published_at": "2026-12-24T08:12:25+00:00"
     },
     {
@@ -3177,7 +3298,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.13,
+      "final_score": 4.04,
       "published_at": "2026-12-23T20:41:53+00:00"
     },
     {
@@ -3188,7 +3309,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.12,
+      "final_score": 4.03,
       "published_at": "2026-12-23T17:46:50+00:00"
     },
     {
@@ -3199,7 +3320,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.08,
+      "final_score": 3.99,
       "published_at": "2026-12-23T08:34:17+00:00"
     },
     {
@@ -3210,7 +3331,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.08,
+      "final_score": 3.99,
       "published_at": "2026-12-23T07:51:23+00:00"
     },
     {
@@ -3221,7 +3342,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.05,
+      "final_score": 3.96,
       "published_at": "2026-12-23T01:01:59+00:00"
     },
     {
@@ -3232,7 +3353,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.05,
+      "final_score": 3.96,
       "published_at": "2026-12-23T00:58:40+00:00"
     },
     {
@@ -3243,7 +3364,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.02,
+      "final_score": 3.93,
       "published_at": "2026-12-22T18:58:47+00:00"
     },
     {
@@ -3254,7 +3375,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.01,
+      "final_score": 3.92,
       "published_at": "2026-12-22T15:53:07+00:00"
     },
     {
@@ -3265,7 +3386,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 4.01,
+      "final_score": 3.92,
       "published_at": "2026-12-22T15:01:42+00:00"
     },
     {
@@ -3276,7 +3397,7 @@
       "source": "rss:fed_press",
       "category": "macro",
       "score": 5,
-      "final_score": 3.93,
+      "final_score": 3.84,
       "published_at": "2026-12-21T21:00:00+00:00"
     },
     {
@@ -3287,7 +3408,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.93,
+      "final_score": 3.84,
       "published_at": "2026-12-21T19:52:37+00:00"
     },
     {
@@ -3298,7 +3419,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.92,
+      "final_score": 3.83,
       "published_at": "2026-12-21T18:24:44+00:00"
     },
     {
@@ -3309,7 +3430,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 3.89,
+      "final_score": 3.8,
       "published_at": "2026-12-21T11:00:00+00:00"
     },
     {
@@ -3320,7 +3441,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 3.89,
+      "final_score": 3.8,
       "published_at": "2026-12-21T11:00:00+00:00"
     },
     {
@@ -3331,7 +3452,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.8,
+      "final_score": 3.71,
       "published_at": "2026-12-20T12:37:23+00:00"
     },
     {
@@ -3342,7 +3463,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.76,
+      "final_score": 3.66,
       "published_at": "2026-12-20T02:44:21+00:00"
     },
     {
@@ -3353,7 +3474,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.74,
+      "final_score": 3.65,
       "published_at": "2026-12-19T22:47:07+00:00"
     },
     {
@@ -3364,7 +3485,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.68,
+      "final_score": 3.58,
       "published_at": "2026-12-19T07:25:36+00:00"
     },
     {
@@ -3375,7 +3496,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.66,
+      "final_score": 3.57,
       "published_at": "2026-12-19T03:32:27+00:00"
     },
     {
@@ -3386,7 +3507,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.6,
+      "final_score": 3.51,
       "published_at": "2026-12-18T14:10:45+00:00"
     },
     {
@@ -3397,7 +3518,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.6,
+      "final_score": 3.51,
       "published_at": "2026-12-18T13:13:40+00:00"
     },
     {
@@ -3408,7 +3529,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 3.58,
+      "final_score": 3.49,
       "published_at": "2026-12-18T09:00:00+00:00"
     },
     {
@@ -3419,7 +3540,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.56,
+      "final_score": 3.47,
       "published_at": "2026-12-18T04:32:10+00:00"
     },
     {
@@ -3430,7 +3551,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.53,
+      "final_score": 3.44,
       "published_at": "2026-12-17T21:24:34+00:00"
     },
     {
@@ -3441,7 +3562,7 @@
       "source": "rss:google_ai",
       "category": "ai_release",
       "score": 5,
-      "final_score": 3.52,
+      "final_score": 3.42,
       "published_at": "2026-12-17T17:00:00+00:00"
     },
     {
@@ -3452,7 +3573,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.49,
+      "final_score": 3.4,
       "published_at": "2026-12-17T11:48:51+00:00"
     },
     {
@@ -3463,7 +3584,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.48,
+      "final_score": 3.38,
       "published_at": "2026-12-17T07:36:27+00:00"
     },
     {
@@ -3474,7 +3595,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.45,
+      "final_score": 3.35,
       "published_at": "2026-12-17T00:17:40+00:00"
     },
     {
@@ -3485,7 +3606,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.43,
+      "final_score": 3.34,
       "published_at": "2026-12-16T20:07:25+00:00"
     },
     {
@@ -3496,7 +3617,7 @@
       "source": "devto",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.41,
+      "final_score": 3.32,
       "published_at": "2026-12-16T15:30:02+00:00"
     },
     {
@@ -3507,7 +3628,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.41,
+      "final_score": 3.31,
       "published_at": "2026-12-16T14:40:51+00:00"
     },
     {
@@ -3518,7 +3639,7 @@
       "source": "github",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.4,
+      "final_score": 3.31,
       "published_at": "2026-12-16T14:01:50+00:00"
     },
     {
@@ -3529,7 +3650,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.39,
+      "final_score": 3.3,
       "published_at": "2026-12-16T10:14:21+00:00"
     },
     {
@@ -3540,7 +3661,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.33,
+      "final_score": 3.24,
       "published_at": "2026-12-15T20:18:04+00:00"
     },
     {
@@ -3551,7 +3672,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.32,
+      "final_score": 3.23,
       "published_at": "2026-12-15T18:36:08+00:00"
     },
     {
@@ -3562,7 +3683,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.31,
+      "final_score": 3.22,
       "published_at": "2026-12-15T15:44:26+00:00"
     },
     {
@@ -3573,7 +3694,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.31,
+      "final_score": 3.22,
       "published_at": "2026-12-15T14:53:59+00:00"
     },
     {
@@ -3584,7 +3705,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.29,
+      "final_score": 3.2,
       "published_at": "2026-12-15T11:35:41+00:00"
     },
     {
@@ -3595,7 +3716,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.23,
+      "final_score": 3.14,
       "published_at": "2026-12-14T20:43:21+00:00"
     },
     {
@@ -3606,7 +3727,7 @@
       "source": "rss:openai_news",
       "category": "ai_release",
       "score": 5,
-      "final_score": 3.22,
+      "final_score": 3.13,
       "published_at": "2026-12-14T18:00:00+00:00"
     },
     {
@@ -3617,7 +3738,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 5,
-      "final_score": 3.21,
+      "final_score": 3.12,
       "published_at": "2026-12-14T15:00:00+00:00"
     },
     {
@@ -3628,7 +3749,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.2,
+      "final_score": 3.11,
       "published_at": "2026-12-14T14:04:36+00:00"
     },
     {
@@ -3639,7 +3760,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.2,
+      "final_score": 3.11,
       "published_at": "2026-12-14T14:00:42+00:00"
     },
     {
@@ -3650,7 +3771,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.2,
+      "final_score": 3.1,
       "published_at": "2026-12-14T12:20:10+00:00"
     },
     {
@@ -3661,7 +3782,7 @@
       "source": "hn",
       "category": "ai_usecase",
       "score": 5,
-      "final_score": 3.19,
+      "final_score": 3.1,
       "published_at": "2026-12-14T11:12:09+00:00"
     },
     {
@@ -3672,7 +3793,7 @@
       "source": "rss:ecb_press",
       "category": "macro",
       "score": 4,
-      "final_score": 3.17,
+      "final_score": 3.08,
       "published_at": "2026-12-24T07:00:00+00:00"
     }
   ]
